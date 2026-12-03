@@ -145,7 +145,7 @@ small 24-stock baselines of experiment 12.
 | `t17_compare.py`, `t17_rollcmp.py`, `t17_valcheck.py` | the comparisons of the validation-day proof |
 
 Changes made for this repository on 3 December 2026. The pre-registration and the access log are as they
-were. The job list with cost estimates (`JOBS.md`, `jobs.tsv`, `t17_jobs.py`), which the pre-registration
+were. The job list (`JOBS.md`, `jobs.tsv`, `t17_jobs.py`), which the pre-registration
 mentions, is not included. The name of the private storage bucket was replaced by a placeholder in
 `t17_run.sh` (now read from the variable `HF_BUCKET`) and in a comment of `t17_gpu.sh`, `t17_prep.sh` and
 `t17_score.sh`, and the driver's sub-command for the job list was removed. These four scripts therefore no

@@ -8,7 +8,7 @@ scratch directory with the LOB-Bench interpreter (`~/venvs/lobbench`); it reads 
 Measured:
 
 - 52 score sets (42 simulators, 10 day pairs), 1,188 s in all, 22 to 24 s each.
-- The L1 it gives equals the exact distance of `analyze.py` (`runs/returns_exact.json`) to the last digit in all 52.
+- The L1 it gives equals the exact distance of `rulers/analyze.py` (`rulers/runs/returns_exact.json`) to the last digit in all 52.
 - L1 changes in 16 of the 52: the 7 simulators and the 9 day pairs whose stored score had collapsed to one bin. In the
   other 36 it is unchanged to the last digit.
 - The Wasserstein distance is unchanged in all 52.

@@ -85,7 +85,7 @@ All numbers are floors on the 17 stocks, mean of two sampler seeds, from `tables
 | `..._c64`, `..._c256` | rollouts started with 64 or 256 real messages in view in place of half a window |
 | `dbn_L_old3d`, `dbn_L_dec3d` | experiment 13: the 31.2 million model on three older days, and on three December 2019 days |
 | `std_L_c2048_dec8` | 31.2 million, window 2,048, trained on the eight December 2019 days |
-| `std_XXL_c2048_13d_p50` | 215.8 million, window 2,048, five days plus the eight December days, the checkpoint at half of training (the run stopped there at the compute budget) |
+| `std_XXL_c2048_13d_p50` | 215.8 million, window 2,048, five days plus the eight December days, the checkpoint saved at half of training (the run stopped at the compute budget and was not finished) |
 | `..._tiltfit` | with the clock repair fitted on a training day |
 | `..._tiltORACLE`, `..._longfit`, `..._longORACLE` | other forms of the repair, tried on the 7.6 million model only. ORACLE means fitted on the validation day itself: it is an upper bound, not a result |
 | `fsq11_*` | models of experiment 11 (INTC only) |

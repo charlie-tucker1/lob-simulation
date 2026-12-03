@@ -179,9 +179,9 @@ runs use the December 2019 vendor days of `experiments/13_dbn_days`; the day lis
 **The half-trained 216 million model.** `std_XXL_c2048_13d` was planned for 253,932 steps on 13
 days (the five older days and the eight December days). It stopped at the compute budget. No
 whole-day bits exist for it. Stored here are `config.json`, `init.json` and a `progress.json`
-copied while it was running: step 86,297, with 16 validation checks, the last at step 84,640
-(panel `val_bpm` 14.61, the model's part of the bits only). Its partly trained weights were scored
-on the simulation scorecard under the labels `std_XXL_c2048_13d_p50_*` in
+copied while it was running: step 86,297 of 253,932 (the run went on after this copy), with 16 validation checks, the last at step 84,640
+(panel `val_bpm` 14.61, the model's part of the bits only). The checkpoint saved at half of training was scored
+on the simulation scorecard under the labels `std_XXL_c2048_13d_p50_*` (no stored file records its step) in
 `experiments/12_sim_scorecard/results.json`. Its twin `std_XXL_c8192_13d` stopped at step 69,631
 of 211,610 in the stored `progress.json` and was not scored.
 
