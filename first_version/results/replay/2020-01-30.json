@@ -1,0 +1,93 @@
+{
+  "date": "2020-01-30",
+  "K": 15,
+  "window": [
+    35100.0,
+    56700.0
+  ],
+  "mapped": {
+    "messages": 1517199,
+    "compared_rows": 1432902,
+    "replace_pairs": 84297,
+    "mismatch_rows": 4356,
+    "classes": {
+      "deepest_visible_level_only": 4356,
+      "depth_beyond_the_seed_snapshot": 0,
+      "execution_not_at_engine_touch": 0,
+      "level_unknown_to_engine": 0,
+      "beyond_K_message": 0,
+      "off_grid_price": 0,
+      "other": 0
+    },
+    "by_event_type": {
+      "1": 6,
+      "2": 0,
+      "3": 1410,
+      "4": 2940
+    },
+    "first_diff_level": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 4356
+    },
+    "engine_counters": {
+      "offset_beyond_k": 66732,
+      "cancel_at_empty": 4700,
+      "cancel_clipped": 51
+    },
+    "reseeds": 4356,
+    "wall_s": 26.44,
+    "messages_per_s": 57382.7,
+    "match_fraction": 0.9969600154092882
+  },
+  "raw_types_first_10000": {
+    "messages": 10000,
+    "compared_rows": 10000,
+    "replace_pairs": 0,
+    "mismatch_rows": 4721,
+    "classes": {
+      "deepest_visible_level_only": 254,
+      "depth_beyond_the_seed_snapshot": 0,
+      "execution_not_at_engine_touch": 0,
+      "level_unknown_to_engine": 0,
+      "beyond_K_message": 0,
+      "off_grid_price": 0,
+      "other": 4467
+    },
+    "by_event_type": {
+      "1": 372,
+      "2": 0,
+      "3": 4265,
+      "4": 84
+    },
+    "first_diff_level": {
+      "0": 3106,
+      "1": 438,
+      "2": 132,
+      "3": 204,
+      "4": 200,
+      "5": 100,
+      "6": 84,
+      "7": 89,
+      "8": 114,
+      "9": 254
+    },
+    "engine_counters": {
+      "offset_beyond_k": 847,
+      "cancel_at_empty": 56
+    },
+    "reseeds": 4721,
+    "wall_s": 0.27,
+    "messages_per_s": 37037.0,
+    "match_fraction": 0.5279
+  },
+  "written": "Mon Nov 09 21:07:53 EST 2026",
+  "written_utc": "Tue Nov 10 02:07:53 UTC 2026"
+}

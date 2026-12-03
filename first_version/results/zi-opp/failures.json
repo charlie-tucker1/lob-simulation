@@ -1,0 +1,37 @@
+{
+  "n_rollouts": 200,
+  "counters": {
+    "steps": 81373,
+    "samples": 81373,
+    "invalid": 1472,
+    "invalid_cancel_at_empty": 1472,
+    "invalid_market_at_empty": 0,
+    "invalid_offset_beyond_k": 0,
+    "invalid_crossing": 0,
+    "crossing_attempts": 0,
+    "empty_touch_steps": 0,
+    "cancel_clipped": 1880,
+    "skipped_steps": 1472,
+    "market_exhausted": 0,
+    "messages_written": 80000
+  },
+  "invalid_rate": 0.018089538298944368,
+  "invalid_rate_by_reason": {
+    "invalid_cancel_at_empty": 0.018089538298944368,
+    "invalid_market_at_empty": 0.0,
+    "invalid_offset_beyond_k": 0.0,
+    "invalid_crossing": 0.0
+  },
+  "crossing_attempts": 0,
+  "applied_crossed_books": 0,
+  "empty_touch_steps": 0,
+  "cancel_clipped": 1880,
+  "skipped_steps": 1472,
+  "skipped_rate": 0.018089538298944368,
+  "exhausted_book": 0,
+  "latency": {
+    "wall_s_total": 1.8712091445922852,
+    "messages": 80000,
+    "note": "measured wall-clock per generated message is wall_s_total / messages; batch size stated in the manifest"
+  }
+}

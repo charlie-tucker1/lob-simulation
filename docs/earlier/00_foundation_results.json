@@ -1,0 +1,322 @@
+{
+ "mpid_check": [
+  {
+   "date": "2019-07-30",
+   "names": 104,
+   "indices_used": 70,
+   "counts_match": true
+  },
+  {
+   "date": "2019-08-30",
+   "names": 103,
+   "indices_used": 71,
+   "counts_match": true
+  },
+  {
+   "date": "2019-10-30",
+   "names": 103,
+   "indices_used": 69,
+   "counts_match": true
+  },
+  {
+   "date": "2019-12-30",
+   "names": 96,
+   "indices_used": 68,
+   "counts_match": true
+  },
+  {
+   "date": "2020-01-30",
+   "names": 94,
+   "indices_used": 66,
+   "counts_match": true
+  }
+ ],
+ "lobster": [
+  {
+   "date": "2019-07-30",
+   "lobster_rows": 833004,
+   "rows_compared": 833004,
+   "book_rows_equal": 833004,
+   "book_rows_differ": 0,
+   "book_cells_differ": 0,
+   "message_rows_differ": 0,
+   "time_rows_differ": 0,
+   "stream_messages_in_window": 796628,
+   "rows_without_stream_message": 2805,
+   "first_differing_row": -1,
+   "distinct_timestamps": 774010,
+   "last_row_per_timestamp_equal": 774010
+  },
+  {
+   "date": "2019-08-30",
+   "lobster_rows": 1008121,
+   "rows_compared": 1008121,
+   "book_rows_equal": 1008121,
+   "book_rows_differ": 0,
+   "book_cells_differ": 0,
+   "message_rows_differ": 0,
+   "time_rows_differ": 0,
+   "stream_messages_in_window": 954644,
+   "rows_without_stream_message": 2345,
+   "first_differing_row": -1,
+   "distinct_timestamps": 929239,
+   "last_row_per_timestamp_equal": 929239
+  },
+  {
+   "date": "2019-10-30",
+   "lobster_rows": 974889,
+   "rows_compared": 974889,
+   "book_rows_equal": 974889,
+   "book_rows_differ": 0,
+   "book_cells_differ": 0,
+   "message_rows_differ": 0,
+   "time_rows_differ": 0,
+   "stream_messages_in_window": 918885,
+   "rows_without_stream_message": 3324,
+   "first_differing_row": -1,
+   "distinct_timestamps": 898360,
+   "last_row_per_timestamp_equal": 898360
+  },
+  {
+   "date": "2019-12-30",
+   "lobster_rows": 784055,
+   "rows_compared": 784055,
+   "book_rows_equal": 784055,
+   "book_rows_differ": 0,
+   "book_cells_differ": 0,
+   "message_rows_differ": 0,
+   "time_rows_differ": 0,
+   "stream_messages_in_window": 740569,
+   "rows_without_stream_message": 3341,
+   "first_differing_row": -1,
+   "distinct_timestamps": 723436,
+   "last_row_per_timestamp_equal": 723436
+  },
+  {
+   "date": "2020-01-30",
+   "lobster_rows": 1683269,
+   "rows_compared": 1683269,
+   "book_rows_equal": 1683269,
+   "book_rows_differ": 0,
+   "book_cells_differ": 0,
+   "message_rows_differ": 0,
+   "time_rows_differ": 0,
+   "stream_messages_in_window": 1586140,
+   "rows_without_stream_message": 4417,
+   "first_differing_row": -1,
+   "distinct_timestamps": 1562923,
+   "last_row_per_timestamp_equal": 1562923
+  }
+ ],
+ "throughput": {
+  "INTC 2020-01-30": {
+   "n": 1596912,
+   "replay (apply_message only)": {
+    "seconds": 0.07798777000061818,
+    "msg_per_s": 20476441.37006792,
+    "ns_per_msg": 48.83661090944158
+   },
+   "encode_canonical": {
+    "seconds": 0.10724609800308826,
+    "msg_per_s": 14890164.11537896,
+    "ns_per_msg": 67.15842701607117
+   },
+   "decode_canonical price, with ids": {
+    "seconds": 0.08877759499955573,
+    "msg_per_s": 17987781.714609317,
+    "ns_per_msg": 55.59329192814365
+   },
+   "decode_canonical relative, no ids": {
+    "seconds": 0.08260476800205652,
+    "msg_per_s": 19331959.14260353,
+    "ns_per_msg": 51.72781468362472
+   },
+   "book_features K=10": {
+    "seconds": 0.14636246300142375,
+    "msg_per_s": 10910666.350186154,
+    "ns_per_msg": 91.65343049674857
+   },
+   "relabel_ids": {
+    "seconds": 0.09375107099913293,
+    "msg_per_s": 17033533.409071874,
+    "ns_per_msg": 58.7077252842567
+   },
+   "check_derivable": {
+    "seconds": 0.07309525500022573,
+    "msg_per_s": 21846999.507629715,
+    "ns_per_msg": 45.772876025871014
+   }
+  },
+  "SPY 2020-01-30": {
+   "n": 4456521,
+   "replay (apply_message only)": {
+    "seconds": 0.2931572170018626,
+    "msg_per_s": 15201812.343482867,
+    "ns_per_msg": 65.78163033493225
+   },
+   "encode_canonical": {
+    "seconds": 0.36010214899943094,
+    "msg_per_s": 12375713.425711999,
+    "ns_per_msg": 80.80342244531798
+   },
+   "decode_canonical price, with ids": {
+    "seconds": 0.33286948000022676,
+    "msg_per_s": 13388193.474502271,
+    "ns_per_msg": 74.69267619298255
+   },
+   "decode_canonical relative, no ids": {
+    "seconds": 0.31499376699866843,
+    "msg_per_s": 14147965.664408969,
+    "ns_per_msg": 70.68153992737125
+   },
+   "book_features K=10": {
+    "seconds": 0.5034934100003738,
+    "msg_per_s": 8851200.257013673,
+    "ns_per_msg": 112.97902781123972
+   },
+   "relabel_ids": {
+    "seconds": 0.34925322300114203,
+    "msg_per_s": 12760142.803278947,
+    "ns_per_msg": 78.36902889072934
+   },
+   "check_derivable": {
+    "seconds": 0.3042667709996749,
+    "msg_per_s": 14646755.494719341,
+    "ns_per_msg": 68.27450627960127
+   }
+  },
+  "AMZN 2020-01-30": {
+   "n": 638044,
+   "replay (apply_message only)": {
+    "seconds": 0.2974898309985292,
+    "msg_per_s": 2144759.0254039792,
+    "ns_per_msg": 466.2528461963896
+   },
+   "encode_canonical": {
+    "seconds": 0.3118064099980984,
+    "msg_per_s": 2046282.4994646236,
+    "ns_per_msg": 488.691077728336
+   },
+   "decode_canonical price, with ids": {
+    "seconds": 0.3089764229989669,
+    "msg_per_s": 2065024.8773257802,
+    "ns_per_msg": 484.2556673191298
+   },
+   "decode_canonical relative, no ids": {
+    "seconds": 0.3015125249985431,
+    "msg_per_s": 2116144.2630056017,
+    "ns_per_msg": 472.5575743969743
+   },
+   "book_features K=10": {
+    "seconds": 0.3309395800024504,
+    "msg_per_s": 1927977.3062964415,
+    "ns_per_msg": 518.678304321411
+   },
+   "relabel_ids": {
+    "seconds": 0.30547161000140477,
+    "msg_per_s": 2088717.8353401346,
+    "ns_per_msg": 478.7626088504943
+   },
+   "check_derivable": {
+    "seconds": 0.2981740049981454,
+    "msg_per_s": 2139837.7769516446,
+    "ns_per_msg": 467.3251452848791
+   }
+  },
+  "SIRI 2020-01-30": {
+   "n": 180051,
+   "replay (apply_message only)": {
+    "seconds": 0.005034019999584416,
+    "msg_per_s": 35766842.407234006,
+    "ns_per_msg": 27.9588560995741
+   },
+   "encode_canonical": {
+    "seconds": 0.006647104997682618,
+    "msg_per_s": 27087130.421856016,
+    "ns_per_msg": 36.917901026279324
+   },
+   "decode_canonical price, with ids": {
+    "seconds": 0.006235804001335055,
+    "msg_per_s": 28873742.657955892,
+    "ns_per_msg": 34.63354272586687
+   },
+   "decode_canonical relative, no ids": {
+    "seconds": 0.005740985998272663,
+    "msg_per_s": 31362382.708157346,
+    "ns_per_msg": 31.88533247953448
+   },
+   "book_features K=10": {
+    "seconds": 0.013065381001069909,
+    "msg_per_s": 13780769.19343231,
+    "ns_per_msg": 72.56488995379037
+   },
+   "relabel_ids": {
+    "seconds": 0.007238163998408709,
+    "msg_per_s": 24875230.796039402,
+    "ns_per_msg": 40.20063203430533
+   },
+   "check_derivable": {
+    "seconds": 0.0056289359999937005,
+    "msg_per_s": 31986684.5173229,
+    "ns_per_msg": 31.26300881413433
+   }
+  },
+  "replay_ns_per_msg_2020-01-30": {
+   "AAPL": 266.54348755320177,
+   "AMD": 44.57339946392914,
+   "AMZN": 476.1733704931009,
+   "BAC": 28.343362621612957,
+   "BKNG": 118.29239533765958,
+   "CSCO": 41.46431405096956,
+   "F": 27.40459914080347,
+   "FB": 217.83322059949086,
+   "GE": 27.517939199207913,
+   "GOOGL": 174.2296549171015,
+   "INTC": 41.728105868589985,
+   "IWM": 38.09091644662698,
+   "JPM": 46.974042453965254,
+   "MSFT": 127.74912199842471,
+   "MU": 56.048534061145865,
+   "NFLX": 192.46399502406365,
+   "NVDA": 230.1603201635396,
+   "PFE": 28.470136253653497,
+   "QCOM": 80.04767187714681,
+   "QQQ": 83.03629214700861,
+   "SIRI": 27.97671771861148,
+   "SPY": 65.26882987833973,
+   "T": 30.091177353005957,
+   "TSLA": 453.38998323930525
+  },
+  "coder_ns": {
+   "encode_bit p=0.5": 3.9127014002588116,
+   "decode_bit p=0.5": 1.481970100212493,
+   "abit_encode p=0.5": 4.479791800258681,
+   "cbit_encode p=0.5": 5.150684900218039,
+   "encode_bit p=0.1": 1.753531300346367,
+   "decode_bit p=0.1": 1.9110858000203732,
+   "abit_encode p=0.1": 2.295892400070443,
+   "cbit_encode p=0.1": 4.129653199925087,
+   "encode_bit p=0.001": 1.0409550999611383,
+   "decode_bit p=0.001": 1.436314500097069,
+   "abit_encode p=0.001": 1.817624499744852,
+   "cbit_encode p=0.001": 3.7536089999775872,
+   "uint_encode geometric(0.01), ns per value": 56.37416149875207,
+   "uint_decode geometric(0.01), ns per value": 47.33147899969481,
+   "tree_encode 3 bits, ns per symbol": 17.795796500649885
+  }
+ },
+ "ac_overhead_bytes": {
+  "short_messages": {
+   "runs": 3000,
+   "min": 0.0,
+   "mean": 0.6401624169201077,
+   "max": 1.1249201991472333
+  },
+  "million_bit_messages": {
+   "runs": 40,
+   "min": 0.0,
+   "max": 1.0837324672247632
+  }
+ },
+ "wall_seconds": 66.0
+}

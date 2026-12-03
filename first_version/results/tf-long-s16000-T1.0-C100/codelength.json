@@ -1,0 +1,115 @@
+{
+  "variant": "tf-long-s16000-T1.0-C100",
+  "run": "long",
+  "step": 16000,
+  "temperature": 1.0,
+  "context_messages": 100,
+  "no_prefix": false,
+  "checkpoint": "results/train/long/ckpt-16000.pt",
+  "days": {
+    "2019-12-30": {
+      "role": "val",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 6.8763095534915735,
+        "se_bits_per_message": 0.02854837758283597,
+        "per_field_bits": {
+          "type": 0.937191636539374,
+          "side": 0.660880089316653,
+          "offset": 1.3591434194780132,
+          "size": 1.2990209660419145,
+          "dt": 2.620073442115619
+        },
+        "per_message_perplexity": 117.48311012793849
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 6.919049802449405,
+          "se_bits_per_message": 0.020293784130475404,
+          "per_field_bits": {
+            "type": 0.9305080569595008,
+            "side": 0.6569309086919173,
+            "offset": 1.3771626722306487,
+            "size": 1.337448819587359,
+            "dt": 2.6169993449799804
+          },
+          "per_message_perplexity": 121.01564838389437
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 6.921714013236015,
+          "se_bits_per_message": 0.020297536808663814,
+          "per_field_bits": {
+            "type": 0.9308671557243844,
+            "side": 0.657139708933617,
+            "offset": 1.3777668523767175,
+            "size": 1.3382322964224131,
+            "dt": 2.617707999778882
+          },
+          "per_message_perplexity": 121.23933326999962
+        }
+      }
+    },
+    "2020-01-30": {
+      "role": "test",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 6.528658078097498,
+        "se_bits_per_message": 0.026784355642788426,
+        "per_field_bits": {
+          "type": 0.9349710474872424,
+          "side": 0.6661110292958635,
+          "offset": 1.270817005181256,
+          "size": 1.007030512807732,
+          "dt": 2.6497284833254047
+        },
+        "per_message_perplexity": 92.32555200678395
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 6.595707319480678,
+          "se_bits_per_message": 0.01932718554843887,
+          "per_field_bits": {
+            "type": 0.9436982662852819,
+            "side": 0.6707695209618849,
+            "offset": 1.2605220198609062,
+            "size": 1.0558958126773665,
+            "dt": 2.6648216996952385
+          },
+          "per_message_perplexity": 96.71765224625626
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 6.597637957291992,
+          "se_bits_per_message": 0.019330553492408042,
+          "per_field_bits": {
+            "type": 0.9440124347121865,
+            "side": 0.6709559898093873,
+            "offset": 1.2608655059784233,
+            "size": 1.0564681025248541,
+            "dt": 2.6653359242671413
+          },
+          "per_message_perplexity": 96.84716801173995
+        }
+      }
+    }
+  },
+  "check_against_training": {
+    "perplexity_json_per_message": 121.2393332478816,
+    "recomputed_per_message": 121.23933326999962,
+    "relative_difference": 1.824326748650857e-10
+  },
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "wall_s": 14.94,
+  "definition": "last_message: bits of the last message of each window of `context` messages under softmax(logits / temperature) restricted to each position's field, the distribution lobfid.sample.ModelBatchSampler draws from; all_positions: every message of the 400 windows of lobfid.train.evaluate",
+  "written": "Tue Nov 24 15:28:35 EST 2026",
+  "written_utc": "Tue Nov 24 20:28:35 UTC 2026",
+  "checkpoint_sha": "fefcffe2ab625fdf7f81fd3699d4a7cdfdeee0211bf409395f5865db9f68f320"
+}

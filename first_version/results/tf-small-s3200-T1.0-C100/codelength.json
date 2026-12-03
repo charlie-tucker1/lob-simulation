@@ -1,0 +1,115 @@
+{
+  "variant": "tf-small-s3200-T1.0-C100",
+  "run": "small",
+  "step": 3200,
+  "temperature": 1.0,
+  "context_messages": 100,
+  "no_prefix": false,
+  "checkpoint": "results/train/small/ckpt-3200.pt",
+  "days": {
+    "2019-12-30": {
+      "role": "val",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 8.75507871007639,
+        "se_bits_per_message": 0.025621459405111804,
+        "per_field_bits": {
+          "type": 1.0404691809293638,
+          "side": 0.8546337639459858,
+          "offset": 1.9163568749398794,
+          "size": 1.7703398880365195,
+          "dt": 3.173279002224642
+        },
+        "per_message_perplexity": 432.0572590118548
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 8.467724976069075,
+          "se_bits_per_message": 0.018409488656482013,
+          "per_field_bits": {
+            "type": 1.036532277391528,
+            "side": 0.804082667111461,
+            "offset": 1.8835296499322973,
+            "size": 1.690823786140495,
+            "dt": 3.0527565954932943
+          },
+          "per_message_perplexity": 354.0293052570042
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 8.475335377070893,
+          "se_bits_per_message": 0.01841728441735001,
+          "per_field_bits": {
+            "type": 1.0372452603520086,
+            "side": 0.8048617364854046,
+            "offset": 1.8852068682971774,
+            "size": 1.6925104841071301,
+            "dt": 3.0555110278291715
+          },
+          "per_message_perplexity": 355.90178961223864
+        }
+      }
+    },
+    "2020-01-30": {
+      "role": "test",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 7.930181920018753,
+        "se_bits_per_message": 0.024440484369121277,
+        "per_field_bits": {
+          "type": 1.0289419038676861,
+          "side": 0.8289000102328692,
+          "offset": 1.6541879710446135,
+          "size": 1.289002256840781,
+          "dt": 3.129149778032804
+        },
+        "per_message_perplexity": 243.90608147026558
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 7.68908962705017,
+          "se_bits_per_message": 0.017864692693355968,
+          "per_field_bits": {
+            "type": 1.02042222801706,
+            "side": 0.7894762170902307,
+            "offset": 1.59750817559827,
+            "size": 1.261166433971548,
+            "dt": 3.020516572373061
+          },
+          "per_message_perplexity": 206.37002514753038
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 7.695151425155245,
+          "se_bits_per_message": 0.017869856355241544,
+          "per_field_bits": {
+            "type": 1.0211246171011985,
+            "side": 0.7902142729030928,
+            "offset": 1.5991772705357612,
+            "size": 1.2623069102972926,
+            "dt": 3.0223283543179003
+          },
+          "per_message_perplexity": 207.23895807898523
+        }
+      }
+    }
+  },
+  "check_against_training": {
+    "perplexity_json_per_message": 355.9017768850486,
+    "recomputed_per_message": 355.90178961223864,
+    "relative_difference": 3.576040038640086e-08
+  },
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "wall_s": 2.73,
+  "definition": "last_message: bits of the last message of each window of `context` messages under softmax(logits / temperature) restricted to each position's field, the distribution lobfid.sample.ModelBatchSampler draws from; all_positions: every message of the 400 windows of lobfid.train.evaluate",
+  "written": "Tue Nov 24 15:34:26 EST 2026",
+  "written_utc": "Tue Nov 24 20:34:26 UTC 2026",
+  "checkpoint_sha": "2e348d3b1c29c7ed7fae35de413d793a9d15332577d373a279abde896b3af335"
+}

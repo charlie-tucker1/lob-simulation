@@ -1,0 +1,1081 @@
+{
+ "result": {
+  "name": "q_M_v2_1x_s1",
+  "size": "M",
+  "universe": 24,
+  "train_days": [
+   "2019-07-30",
+   "2019-08-30",
+   "2019-10-30"
+  ],
+  "message_steps": 8144250,
+  "steps": 1988,
+  "batch": 32,
+  "n_ctx": 128,
+  "lr": 0.0006,
+  "warmup": 100,
+  "seed": 1,
+  "keep": "final",
+  "checks": 12,
+  "amp": "bf16",
+  "schema": "v2",
+  "variant": "pcl",
+  "pos": "index",
+  "params": 7599606,
+  "train_messages": 57168853,
+  "train_symbol_days": 72,
+  "left_out_of_the_pool": {},
+  "data_on": "memory-mapped (11.5 GB)",
+  "compiled": false,
+  "passes_over_data": 0.1424,
+  "curve": [
+   {
+    "step": 165,
+    "train_bpm": 20.8526,
+    "val_bpm": 20.1984,
+    "val_intc_bpm": 18.581,
+    "trainday_panel_bpm": 20.1298,
+    "sec": 20.8
+   },
+   {
+    "step": 330,
+    "train_bpm": 19.369,
+    "val_bpm": 19.6099,
+    "val_intc_bpm": 18.0258,
+    "trainday_panel_bpm": 19.5041,
+    "sec": 32.3
+   },
+   {
+    "step": 495,
+    "train_bpm": 18.9685,
+    "val_bpm": 19.2747,
+    "val_intc_bpm": 17.761,
+    "trainday_panel_bpm": 19.1371,
+    "sec": 43.9
+   },
+   {
+    "step": 660,
+    "train_bpm": 18.5832,
+    "val_bpm": 19.0706,
+    "val_intc_bpm": 17.5691,
+    "trainday_panel_bpm": 18.8558,
+    "sec": 55.7
+   },
+   {
+    "step": 825,
+    "train_bpm": 18.4177,
+    "val_bpm": 18.9173,
+    "val_intc_bpm": 17.402,
+    "trainday_panel_bpm": 18.6755,
+    "sec": 67.5
+   },
+   {
+    "step": 990,
+    "train_bpm": 18.1972,
+    "val_bpm": 18.7796,
+    "val_intc_bpm": 17.31,
+    "trainday_panel_bpm": 18.5129,
+    "sec": 79.0
+   },
+   {
+    "step": 1155,
+    "train_bpm": 18.1119,
+    "val_bpm": 18.6868,
+    "val_intc_bpm": 17.2478,
+    "trainday_panel_bpm": 18.4107,
+    "sec": 90.7
+   },
+   {
+    "step": 1320,
+    "train_bpm": 18.0924,
+    "val_bpm": 18.6022,
+    "val_intc_bpm": 17.17,
+    "trainday_panel_bpm": 18.2818,
+    "sec": 102.4
+   },
+   {
+    "step": 1485,
+    "train_bpm": 17.9898,
+    "val_bpm": 18.5447,
+    "val_intc_bpm": 17.0982,
+    "trainday_panel_bpm": 18.2049,
+    "sec": 114.0
+   },
+   {
+    "step": 1650,
+    "train_bpm": 17.9002,
+    "val_bpm": 18.5015,
+    "val_intc_bpm": 17.0611,
+    "trainday_panel_bpm": 18.15,
+    "sec": 125.9
+   },
+   {
+    "step": 1815,
+    "train_bpm": 17.7994,
+    "val_bpm": 18.4627,
+    "val_intc_bpm": 17.0272,
+    "trainday_panel_bpm": 18.1042,
+    "sec": 137.7
+   },
+   {
+    "step": 1980,
+    "train_bpm": 17.7759,
+    "val_bpm": 18.4337,
+    "val_intc_bpm": 17.0232,
+    "trainday_panel_bpm": 18.0736,
+    "sec": 149.4
+   },
+   {
+    "step": 1988,
+    "train_bpm": 17.8003,
+    "val_bpm": 18.4361,
+    "val_intc_bpm": 17.0274,
+    "trainday_panel_bpm": 18.071,
+    "sec": 151.7
+   }
+  ],
+  "best_val_subset": 18.433690865834553,
+  "final_val_subset": 18.4361,
+  "kept": "final weights",
+  "steps_done": 1988,
+  "train_sec": 151.7,
+  "calls": 1,
+  "messages_seen": 8142848,
+  "curve_columns": {
+   "val_bpm": "validation day, panel spans (model part only, bf16): decides which weights are kept",
+   "trainday_panel_bpm": "the same spans rule on the panel symbols of train day 2019-10-30"
+  },
+  "peak_vram_gb": 0.86,
+  "eval_sec": 7.5,
+  "val": {
+   "all": {
+    "n": 749489,
+    "groups": {
+     "time": 19.3727,
+     "type": 1.0786,
+     "side": 0.2941,
+     "price": 0.9243,
+     "size": 1.5734,
+     "ref": 2.5013,
+     "misc": 0.0023,
+     "id": 0.0
+    },
+    "total": 25.7467
+   },
+   "rth": {
+    "n": 740569,
+    "groups": {
+     "time": 19.4565,
+     "type": 1.0905,
+     "side": 0.2973,
+     "price": 0.9322,
+     "size": 1.5906,
+     "ref": 2.4572,
+     "misc": 0.002,
+     "id": 0.0
+    },
+    "total": 25.8262
+   },
+   "outside_rth": {
+    "n": 8920,
+    "groups": {
+     "time": 12.411,
+     "type": 0.0976,
+     "side": 0.0249,
+     "price": 0.2675,
+     "size": 0.1445,
+     "ref": 6.1622,
+     "misc": 0.0354,
+     "id": 0.0
+    },
+    "total": 19.143
+   },
+   "by_class": {
+    "add": {
+     "n": 351663,
+     "groups": {
+      "time": 19.5091,
+      "type": 0.9569,
+      "side": 0.6267,
+      "price": 1.8847,
+      "size": 3.1661,
+      "ref": 0.0,
+      "misc": 0.0038,
+      "id": 0.0
+     },
+     "total": 26.1472
+    },
+    "delete": {
+     "n": 336548,
+     "groups": {
+      "time": 20.3564,
+      "type": 0.9256,
+      "side": 0.0,
+      "price": 0.0,
+      "size": 0.0,
+      "ref": 4.8676,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "total": 26.1496
+    },
+    "cancel": {
+     "n": 1722,
+     "groups": {
+      "time": 26.1355,
+      "type": 7.6531,
+      "side": 0.0,
+      "price": 0.0,
+      "size": 1.7149,
+      "ref": 5.7116,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "total": 41.2151
+    },
+    "exec": {
+     "n": 19405,
+     "groups": {
+      "time": 8.6137,
+      "type": 2.4324,
+      "side": 0.0,
+      "price": 0.0065,
+      "size": 2.0577,
+      "ref": 1.6048,
+      "misc": 0.0225,
+      "id": 0.0
+     },
+     "total": 14.7376
+    },
+    "replace": {
+     "n": 40151,
+     "groups": {
+      "time": 14.8421,
+      "type": 2.492,
+      "side": 0.0,
+      "price": 0.7427,
+      "size": 0.5715,
+      "ref": 4.8696,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "total": 23.5179
+    }
+   },
+   "touch_change": {
+    "n": 8430,
+    "groups": {
+     "time": 13.4757,
+     "type": 1.2767,
+     "side": 0.4053,
+     "price": 1.4775,
+     "size": 1.355,
+     "ref": 1.5792,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "total": 19.5693
+   }
+  },
+  "val_slot_bpm": {
+   "type": 1.0785,
+   "dt_oct": 3.3527,
+   "dt_m1": 3.7376,
+   "dt_m2": 3.8699,
+   "side": 0.2941,
+   "ptr": 1.2667,
+   "rside": 0.1417,
+   "level": 0.4978,
+   "lcache": 0.0289,
+   "lesc": 0.0116,
+   "rank": 0.5276,
+   "resc": 0.0018,
+   "szeq": 0.0221,
+   "size": 1.2627,
+   "size_m": 0.1379,
+   "pmove": 0.038,
+   "poff": 0.8455,
+   "pcache": 0.0074,
+   "pesc": 0.0068,
+   "pcents": 0.0178,
+   "sub": 0.0001,
+   "mpid": 0.0018,
+   "print": 0.0006
+  },
+  "accounting": "ideal codelength, Track B, frozen weights, bf16, INTC 2019-12-30 whole day",
+  "init_sha256": "85721ab3cd5e63c0e21f539369391db29ede28102e4c00a7de7cdb8f335520af",
+  "code": {
+   "sha256": "81262ea205b4d6c7f25527335e7eb5fb56a789b117f3e662636a8a078ad5eea2",
+   "modules": 20
+  },
+  "machine": {
+   "python": "3.12.14",
+   "torch": "2.14.1+cu130",
+   "numpy": "2.5.5",
+   "cpus": 24,
+   "cuda": true,
+   "ram_gb": 93.6,
+   "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+   "vram_gb": 7.6,
+   "cuda_runtime": "13.0",
+   "driver": "615.71.09"
+  }
+ },
+ "score": {
+  "per_symbol": {
+   "INTC": {
+    "n_day": 749489,
+    "n": 196608,
+    "groups": {
+     "time": 18.88083,
+     "type": 1.07734,
+     "side": 0.29392,
+     "price": 1.04274,
+     "size": 1.77817,
+     "ref": 2.37662,
+     "misc": 0.00674,
+     "id": 0.0
+    },
+    "total": 25.45634,
+    "rth_n": 196310,
+    "rth_total": 25.42718,
+    "raw_groups": {
+     "time": 8.22184,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.02244,
+     "size": 0.15979,
+     "ref": 0.0244,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 8.42847,
+    "sec": 1.9
+   },
+   "CSCO": {
+    "n_day": 548014,
+    "n": 147456,
+    "groups": {
+     "time": 18.73429,
+     "type": 1.00243,
+     "side": 0.26149,
+     "price": 1.09946,
+     "size": 1.74175,
+     "ref": 2.5739,
+     "misc": 0.0058,
+     "id": 0.0
+    },
+    "total": 25.41913,
+    "rth_n": 135787,
+    "rth_total": 25.57404,
+    "raw_groups": {
+     "time": 8.4071,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.01562,
+     "size": 0.0533,
+     "ref": 0.02898,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 8.50499,
+    "sec": 0.9
+   },
+   "MU": {
+    "n_day": 799360,
+    "n": 209536,
+    "groups": {
+     "time": 18.7847,
+     "type": 1.08929,
+     "side": 0.27811,
+     "price": 1.13662,
+     "size": 1.32311,
+     "ref": 2.66196,
+     "misc": 0.00518,
+     "id": 0.0
+    },
+    "total": 25.27897,
+    "rth_n": 194951,
+    "rth_total": 25.5787,
+    "raw_groups": {
+     "time": 8.21434,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.02438,
+     "size": 0.02275,
+     "ref": 0.05645,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 8.31791,
+    "sec": 1.8
+   },
+   "AMD": {
+    "n_day": 1506800,
+    "n": 376832,
+    "groups": {
+     "time": 19.24871,
+     "type": 1.22647,
+     "side": 0.29215,
+     "price": 1.53266,
+     "size": 1.40835,
+     "ref": 2.78898,
+     "misc": 0.00293,
+     "id": 0.0
+    },
+    "total": 26.50023,
+    "rth_n": 370353,
+    "rth_total": 26.38332,
+    "raw_groups": {
+     "time": 8.04812,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.01129,
+     "size": 0.02402,
+     "ref": 0.05035,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 8.13378,
+    "sec": 11.0
+   },
+   "BAC": {
+    "n_day": 448681,
+    "n": 114688,
+    "groups": {
+     "time": 20.31417,
+     "type": 1.07403,
+     "side": 0.277,
+     "price": 0.82975,
+     "size": 2.0373,
+     "ref": 2.37609,
+     "misc": 0.00608,
+     "id": 0.0
+    },
+    "total": 26.91444,
+    "rth_n": 108682,
+    "rth_total": 26.69196,
+    "raw_groups": {
+     "time": 9.18054,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.05293,
+     "size": 0.02075,
+     "ref": 0.00152,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.25575,
+    "sec": 1.2
+   },
+   "F": {
+    "n_day": 160792,
+    "n": 49152,
+    "groups": {
+     "time": 21.73772,
+     "type": 1.09772,
+     "side": 0.31892,
+     "price": 0.78029,
+     "size": 2.91601,
+     "ref": 2.16535,
+     "misc": 0.01494,
+     "id": 0.0
+    },
+    "total": 29.03095,
+    "rth_n": 48628,
+    "rth_total": 28.90471,
+    "raw_groups": {
+     "time": 10.53361,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.0131,
+     "size": 0.28573,
+     "ref": 0.00187,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 10.83431,
+    "sec": 0.4
+   },
+   "GE": {
+    "n_day": 219096,
+    "n": 65536,
+    "groups": {
+     "time": 21.35156,
+     "type": 1.01646,
+     "side": 0.32419,
+     "price": 0.60615,
+     "size": 2.94035,
+     "ref": 1.85577,
+     "misc": 0.01065,
+     "id": 0.0
+    },
+    "total": 28.10513,
+    "rth_n": 64940,
+    "rth_total": 27.99311,
+    "raw_groups": {
+     "time": 10.06577,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.01151,
+     "size": 0.25745,
+     "ref": 0.00107,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 10.33578,
+    "sec": 0.8
+   },
+   "T": {
+    "n_day": 300064,
+    "n": 81920,
+    "groups": {
+     "time": 22.10514,
+     "type": 1.04721,
+     "side": 0.3074,
+     "price": 0.95845,
+     "size": 1.92651,
+     "ref": 2.05024,
+     "misc": 0.01005,
+     "id": 0.0
+    },
+    "total": 28.40499,
+    "rth_n": 69888,
+    "rth_total": 27.38947,
+    "raw_groups": {
+     "time": 10.96815,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.05265,
+     "size": 0.13348,
+     "ref": 0.00234,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 11.15663,
+    "sec": 0.9
+   },
+   "PFE": {
+    "n_day": 333502,
+    "n": 87742,
+    "groups": {
+     "time": 20.43404,
+     "type": 1.05589,
+     "side": 0.26589,
+     "price": 0.78547,
+     "size": 1.1544,
+     "ref": 2.27116,
+     "misc": 0.00774,
+     "id": 0.0
+    },
+    "total": 25.97459,
+    "rth_n": 84329,
+    "rth_total": 25.56289,
+    "raw_groups": {
+     "time": 9.23354,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.01093,
+     "size": 0.03633,
+     "ref": 0.00197,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.28277,
+    "sec": 1.0
+   },
+   "SIRI": {
+    "n_day": 69941,
+    "n": 20789,
+    "groups": {
+     "time": 19.47356,
+     "type": 0.93401,
+     "side": 0.29448,
+     "price": 1.39252,
+     "size": 3.08242,
+     "ref": 2.74954,
+     "misc": 0.04087,
+     "id": 0.0
+    },
+    "total": 27.9674,
+    "rth_n": 18437,
+    "rth_total": 28.27189,
+    "raw_groups": {
+     "time": 8.81519,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.02708,
+     "size": 0.44403,
+     "ref": 0.0191,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.3054,
+    "sec": 0.2
+   },
+   "MSFT": {
+    "n_day": 1215912,
+    "n": 311296,
+    "groups": {
+     "time": 20.17358,
+     "type": 1.17867,
+     "side": 0.36114,
+     "price": 1.33735,
+     "size": 1.23775,
+     "ref": 2.79748,
+     "misc": 0.00249,
+     "id": 0.0
+    },
+    "total": 27.08846,
+    "rth_n": 303363,
+    "rth_total": 27.05981,
+    "raw_groups": {
+     "time": 9.27313,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.02138,
+     "size": 0.02333,
+     "ref": 0.06192,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.37975,
+    "sec": 3.6
+   },
+   "AAPL": {
+    "n_day": 1512179,
+    "n": 381683,
+    "groups": {
+     "time": 20.46985,
+     "type": 1.30642,
+     "side": 0.3856,
+     "price": 2.09426,
+     "size": 1.18178,
+     "ref": 3.2045,
+     "misc": 0.00133,
+     "id": 0.0
+    },
+    "total": 28.64374,
+    "rth_n": 369741,
+    "rth_total": 28.59569,
+    "raw_groups": {
+     "time": 9.39319,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.02808,
+     "size": 0.01259,
+     "ref": 0.13945,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.57331,
+    "sec": 4.4
+   },
+   "FB": {
+    "n_day": 538044,
+    "n": 144828,
+    "groups": {
+     "time": 19.07575,
+     "type": 1.1225,
+     "side": 0.3203,
+     "price": 2.04163,
+     "size": 1.7068,
+     "ref": 2.95271,
+     "misc": 0.00678,
+     "id": 0.0
+    },
+    "total": 27.22645,
+    "rth_n": 128018,
+    "rth_total": 28.21724,
+    "raw_groups": {
+     "time": 8.95642,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.07783,
+     "size": 0.02684,
+     "ref": 0.18855,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.24964,
+    "sec": 1.6
+   },
+   "NVDA": {
+    "n_day": 451865,
+    "n": 114688,
+    "groups": {
+     "time": 20.26826,
+     "type": 1.23731,
+     "side": 0.33909,
+     "price": 2.83969,
+     "size": 2.21709,
+     "ref": 2.70493,
+     "misc": 0.0088,
+     "id": 0.0
+    },
+    "total": 29.61516,
+    "rth_n": 113406,
+    "rth_total": 29.51245,
+    "raw_groups": {
+     "time": 10.10374,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.13415,
+     "size": 0.05058,
+     "ref": 0.11753,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 10.406,
+    "sec": 1.3
+   },
+   "QCOM": {
+    "n_day": 409593,
+    "n": 114681,
+    "groups": {
+     "time": 18.99439,
+     "type": 1.10997,
+     "side": 0.29113,
+     "price": 1.49813,
+     "size": 1.07302,
+     "ref": 2.72433,
+     "misc": 0.00928,
+     "id": 0.0
+    },
+    "total": 25.70024,
+    "rth_n": 105961,
+    "rth_total": 26.21102,
+    "raw_groups": {
+     "time": 8.66291,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.04308,
+     "size": 0.03462,
+     "ref": 0.06286,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 8.80346,
+    "sec": 1.3
+   },
+   "JPM": {
+    "n_day": 625793,
+    "n": 163840,
+    "groups": {
+     "time": 21.67673,
+     "type": 1.13489,
+     "side": 0.35093,
+     "price": 1.45493,
+     "size": 0.73739,
+     "ref": 2.62058,
+     "misc": 0.00443,
+     "id": 0.0
+    },
+    "total": 27.97987,
+    "rth_n": 155714,
+    "rth_total": 27.82191,
+    "raw_groups": {
+     "time": 10.33647,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.00688,
+     "size": 0.00176,
+     "ref": 0.00225,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 10.34737,
+    "sec": 1.9
+   },
+   "AMZN": {
+    "n_day": 524554,
+    "n": 131338,
+    "groups": {
+     "time": 22.35029,
+     "type": 1.28588,
+     "side": 0.36071,
+     "price": 4.52018,
+     "size": 1.22824,
+     "ref": 3.1138,
+     "misc": 0.00381,
+     "id": 0.0
+    },
+    "total": 32.86292,
+    "rth_n": 121199,
+    "rth_total": 32.73035,
+    "raw_groups": {
+     "time": 11.44512,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.25484,
+     "size": 0.00208,
+     "ref": 0.29682,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 11.99886,
+    "sec": 1.5
+   },
+   "GOOGL": {
+    "n_day": 776152,
+    "n": 196608,
+    "groups": {
+     "time": 22.71209,
+     "type": 1.20661,
+     "side": 0.29624,
+     "price": 3.9048,
+     "size": 1.2658,
+     "ref": 2.34934,
+     "misc": 0.00205,
+     "id": 0.0
+    },
+    "total": 31.73693,
+    "rth_n": 181752,
+    "rth_total": 31.22003,
+    "raw_groups": {
+     "time": 11.65246,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.06608,
+     "size": 0.00021,
+     "ref": 0.04025,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 11.75899,
+    "sec": 2.3
+   },
+   "TSLA": {
+    "n_day": 527741,
+    "n": 134525,
+    "groups": {
+     "time": 21.83783,
+     "type": 1.40748,
+     "side": 0.35555,
+     "price": 3.49079,
+     "size": 1.79391,
+     "ref": 2.99578,
+     "misc": 0.00604,
+     "id": 0.0
+    },
+    "total": 31.88738,
+    "rth_n": 118588,
+    "rth_total": 31.39374,
+    "raw_groups": {
+     "time": 10.88458,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.1154,
+     "size": 0.01014,
+     "ref": 0.20252,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 11.21264,
+    "sec": 1.5
+   },
+   "NFLX": {
+    "n_day": 314560,
+    "n": 81920,
+    "groups": {
+     "time": 19.99685,
+     "type": 1.22512,
+     "side": 0.33,
+     "price": 3.12047,
+     "size": 1.7734,
+     "ref": 2.60579,
+     "misc": 0.01193,
+     "id": 0.0
+    },
+    "total": 29.06357,
+    "rth_n": 78804,
+    "rth_total": 28.79237,
+    "raw_groups": {
+     "time": 9.97222,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.22352,
+     "size": 0.01642,
+     "ref": 0.06912,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 10.28127,
+    "sec": 0.9
+   },
+   "BKNG": {
+    "n_day": 74731,
+    "n": 25579,
+    "groups": {
+     "time": 20.8579,
+     "type": 1.24017,
+     "side": 0.19992,
+     "price": 4.73876,
+     "size": 1.10776,
+     "ref": 2.72247,
+     "misc": 0.03639,
+     "id": 0.0
+    },
+    "total": 30.90335,
+    "rth_n": 24049,
+    "rth_total": 31.35804,
+    "raw_groups": {
+     "time": 10.18941,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.78725,
+     "size": 0.00219,
+     "ref": 0.04124,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 11.02009,
+    "sec": 0.2
+   },
+   "SPY": {
+    "n_day": 2132141,
+    "n": 540672,
+    "groups": {
+     "time": 20.36606,
+     "type": 1.29303,
+     "side": 0.36046,
+     "price": 1.09882,
+     "size": 1.09952,
+     "ref": 2.71945,
+     "misc": 0.0001,
+     "id": 0.0
+    },
+    "total": 26.93743,
+    "rth_n": 508119,
+    "rth_total": 26.79851,
+    "raw_groups": {
+     "time": 9.02348,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.00091,
+     "size": 0.01013,
+     "ref": 0.01693,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.05145,
+    "sec": 6.4
+   },
+   "QQQ": {
+    "n_day": 2373946,
+    "n": 604474,
+    "groups": {
+     "time": 20.22905,
+     "type": 1.24965,
+     "side": 0.35922,
+     "price": 1.08405,
+     "size": 1.32156,
+     "ref": 2.51926,
+     "misc": 0.00096,
+     "id": 0.0
+    },
+    "total": 26.76374,
+    "rth_n": 557056,
+    "rth_total": 26.43874,
+    "raw_groups": {
+     "time": 8.84259,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.01717,
+     "size": 0.01162,
+     "ref": 0.00873,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 8.88012,
+    "sec": 4.4
+   },
+   "IWM": {
+    "n_day": 1938573,
+    "n": 491520,
+    "groups": {
+     "time": 20.86654,
+     "type": 1.1421,
+     "side": 0.38899,
+     "price": 0.93061,
+     "size": 0.9364,
+     "ref": 2.3738,
+     "misc": 4e-05,
+     "id": 0.0
+    },
+    "total": 26.63849,
+    "rth_n": 472875,
+    "rth_total": 26.43446,
+    "raw_groups": {
+     "time": 9.45036,
+     "type": 0.0,
+     "side": 0.0,
+     "price": 0.00019,
+     "size": 0.00727,
+     "ref": 5e-05,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "raw_total": 9.45787,
+    "sec": 3.7
+   }
+  },
+  "checkpoint": "data/08_bucket/runs/q_M_v2_1x_s1/q_M_v2_1x_s1.pt",
+  "tag": "q_M_v2_1x_s1",
+  "date": "2019-12-30",
+  "mode": "frozen",
+  "every": 4,
+  "schema": "v2",
+  "variant": "pcl",
+  "pos": "index",
+  "accounting": "ideal codelength, Track B, frozen weights, bf16 autocast with TF32 matrix products (the arithmetic of experiments/09_tokenization/gpu_score.py); one block of 16,384 messages in 4",
+  "groups_note": "groups = bits per message by reporting group (model bits of the schema's slots plus raw bits); raw_groups = the raw part alone, the bits the tokenizer sends unmodelled",
+  "panel": {
+   "symbols": 24,
+   "n": 4787911,
+   "groups": {
+    "time": 20.34002,
+    "type": 1.19432,
+    "side": 0.33681,
+    "price": 1.60703,
+    "size": 1.37172,
+    "ref": 2.64646,
+    "misc": 0.0038,
+    "id": 0.0
+   },
+   "total": 27.50014,
+   "raw_groups": {
+    "time": 9.30512,
+    "type": 0.0,
+    "side": 0.0,
+    "price": 0.03987,
+    "size": 0.03235,
+    "ref": 0.05371,
+    "misc": 0.0,
+    "id": 0.0
+   },
+   "raw_total": 9.43105
+  },
+  "intc_whole_day_bf16": {
+   "n": 749489,
+   "total": 25.7467,
+   "accounting": "whole day, bf16 autocast, as gpu_train.py scores a finished run"
+  },
+  "machine": {
+   "python": "3.12.14",
+   "torch": "2.14.1+cu130",
+   "numpy": "2.5.5",
+   "cpus": 24,
+   "cuda": true,
+   "ram_gb": 93.6,
+   "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+   "vram_gb": 7.6,
+   "cuda_runtime": "13.0",
+   "driver": "615.71.09"
+  },
+  "code": {
+   "sha256": "5bebc1dd24d116782dda7746cc0f442a868e7adea0f3769d8f828a2c0d4de2ff",
+   "modules": 19
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "rule": "Written 2026-11-17 22:40 EST, before any universal model had coded the validation day: use the 2^22 table (the frozen default, the same decoder memory as the other accountings) unless the 2^24 table is better on the validation day, Track B, by more than 0.01 bits per message.",
+ "why_the_rule_was_needed": "Four priming jobs (2 table sizes x 2 tracks) were started; the machine was oversubscribed, so the Track A job with the 2^24 table was stopped at 22:37 after the Track B jobs had shown nearly identical codelengths for both table sizes while priming (for example CSCO 2019-10-30: 25.8091 against 25.8084 bpm).",
+ "chosen": "universal22",
+ "decided": "2026-11-17 23:10:18 by decide.py, on the validation day only, before any universal model coded the test day",
+ "validation_track_B_bpm": {
+  "universal22": 26.798545866018657,
+  "universal24": 26.798446251555735
+ },
+ "gain_of_the_larger_table_bpm": 9.961446292194864e-05,
+ "threshold_bpm": 0.01
+}

@@ -1,0 +1,72 @@
+{
+ "step": 4000,
+ "steps": 4000,
+ "train_sec": 545.0,
+ "calls": 1,
+ "curve": [
+  {
+   "step": 500,
+   "train_bpm": 18.3378,
+   "val_bpm": 19.1616,
+   "val_intc_bpm": 17.7249,
+   "trainday_panel_bpm": 19.0582,
+   "sec": 71.0
+  },
+  {
+   "step": 1000,
+   "train_bpm": 17.226,
+   "val_bpm": 18.3469,
+   "val_intc_bpm": 17.0132,
+   "trainday_panel_bpm": 18.1182,
+   "sec": 137.7
+  },
+  {
+   "step": 1500,
+   "train_bpm": 16.638,
+   "val_bpm": 17.9072,
+   "val_intc_bpm": 16.6178,
+   "trainday_panel_bpm": 17.6065,
+   "sec": 204.1
+  },
+  {
+   "step": 2000,
+   "train_bpm": 16.2624,
+   "val_bpm": 17.6228,
+   "val_intc_bpm": 16.3415,
+   "trainday_panel_bpm": 17.2685,
+   "sec": 270.8
+  },
+  {
+   "step": 2500,
+   "train_bpm": 16.0248,
+   "val_bpm": 17.4298,
+   "val_intc_bpm": 16.2313,
+   "trainday_panel_bpm": 17.0407,
+   "sec": 343.8
+  },
+  {
+   "step": 3000,
+   "train_bpm": 15.8857,
+   "val_bpm": 17.308,
+   "val_intc_bpm": 16.1476,
+   "trainday_panel_bpm": 16.8748,
+   "sec": 410.4
+  },
+  {
+   "step": 3500,
+   "train_bpm": 15.7652,
+   "val_bpm": 17.2182,
+   "val_intc_bpm": 16.0694,
+   "trainday_panel_bpm": 16.7693,
+   "sec": 477.7
+  },
+  {
+   "step": 4000,
+   "train_bpm": 15.7071,
+   "val_bpm": 17.1779,
+   "val_intc_bpm": 16.0461,
+   "trainday_panel_bpm": 16.7095,
+   "sec": 545.0
+  }
+ ]
+}

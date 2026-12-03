@@ -1,0 +1,27 @@
+{
+ "name": "pace_H",
+ "size": "M",
+ "universe": 9000,
+ "train_days": [
+  "2019-01-30",
+  "2019-03-27",
+  "2019-07-30",
+  "2019-08-30",
+  "2019-10-30"
+ ],
+ "message_steps": 3245042370,
+ "steps": 198061,
+ "batch": 8,
+ "n_ctx": 2048,
+ "lr": 0.001,
+ "warmup": 2000,
+ "seed": 0,
+ "keep": "best-panel",
+ "checks": 48,
+ "amp": "bf16",
+ "schema": "v2",
+ "variant": "pcl",
+ "pos": "count",
+ "anchor": true,
+ "censor": 21
+}

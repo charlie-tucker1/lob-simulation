@@ -1,0 +1,30 @@
+# Environment of the simulator code (lobzip/, tests/, experiments/01 to 17).
+# Python 3.12 on Linux x86_64 (the project's environment was Python 3.12.14).
+# first_version/ has its own environment: see first_version/README.md.
+#
+# Install with uv (torch comes from the PyTorch index, everything else from PyPI; without
+# --index-strategy uv stops at the first index that has a package of that name):
+#
+#   uv venv --python 3.12 .venv
+#   uv pip install --python .venv/bin/python --index-strategy unsafe-best-match -r requirements.txt
+#
+# The first block is the pinned set every training and scoring job ran with
+# (the same pins as experiments/08_scale_up/requirements.txt).
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+torch==2.14.1+cu130      # brings its own CUDA 13.0 runtime libraries; a GPU is needed only for training and sampling
+numpy==2.5.5
+numba==0.68.1            # with llvmlite 0.50.0
+itch-book==0.2.1         # the Nasdaq ITCH parser (itch_book.Feed) and the itch2parquet command
+pyarrow==26.0.1          # Parquet tables written by itch2parquet
+zstandard==0.25.0        # the packed streams (lobzip.scale.wide)
+tzdata==2026.6           # zoneinfo("America/New_York") on a machine without system time-zone files
+
+# Tests and figures (versions of the project's environment)
+pytest==9.2.0
+hypothesis==6.170.15
+matplotlib==3.11.2
+
+# Only for the vendor days of experiment 13 (lobzip/scale/dbn.py); tests that need them are skipped without them
+databento-dbn==0.75.0
+databento==0.91.0

@@ -1,0 +1,27 @@
+{
+  "content_length_listed": 3524013057,
+  "correction": "wall_s and MB/s recomputed 2026-10-27 as end_epoch - start_epoch; an earlier 153 s figure measured start-to-check",
+  "end_epoch": 1793150969,
+  "end_local": "Tue Oct 27 09:29:29 PM EDT 2026",
+  "end_utc": "Wed Oct 28 01:29:29 AM UTC 2026",
+  "exit": 0,
+  "file": "12302019.NASDAQ_ITCH50.gz",
+  "files": {
+    "log.txt": "74cf24e0de7828a68f46bac49f023954c3f1f1bbd09259391a31d6c4d59ed77b",
+    "verify.txt": "0eed978d74095e997f4d0c3d5673eff3bc7344fbce698fe1799144b6ef0daad5"
+  },
+  "gzip_t": "exit 0, 23 s",
+  "job": "fetch-12302019",
+  "md5_computed": "23514ef98821448a3f8f4c5b4095f3f5",
+  "md5_published": "not fetchable on 2026-10-27 (HTTP 404)",
+  "measured_MB_per_s": 33.6,
+  "method": "curl -C - (itch2parquet fetch unavailable: no lobfid venv yet)",
+  "pid": 553373,
+  "received_bytes": 3524013057,
+  "sha256_computed": "ef03df46a27e6bda4dead017f84c2e3979df7211f02c7868b51d53fceb99c689",
+  "start_epoch": 1793150864,
+  "start_local": "Tue Oct 27 09:27:44 PM EDT 2026",
+  "start_utc": "Wed Oct 28 01:27:44 AM UTC 2026",
+  "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/12302019.NASDAQ_ITCH50.gz",
+  "wall_s": 105
+}

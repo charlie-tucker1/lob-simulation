@@ -1,0 +1,23 @@
+{
+ "name": "dbn_L_dec3d",
+ "size": "L",
+ "universe": 9000,
+ "train_days": [
+  "2019-12-23",
+  "2019-12-26",
+  "2019-12-27"
+ ],
+ "message_steps": 1216781168,
+ "steps": 74266,
+ "batch": 128,
+ "n_ctx": 128,
+ "lr": 0.0006,
+ "warmup": 2000,
+ "seed": 0,
+ "keep": "best-panel",
+ "checks": 48,
+ "amp": "bf16",
+ "schema": "v2",
+ "variant": "pcl",
+ "pos": "count"
+}

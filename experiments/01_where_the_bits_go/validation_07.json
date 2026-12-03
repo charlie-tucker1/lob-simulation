@@ -1,0 +1,279 @@
+{
+ "source": "experiments/07_validation_01_05/results.json",
+ "section_2b": {
+  "compressions": {
+   "compressions": 480,
+   "decompressed_equal_to_input": 480,
+   "with_a_recorded_counterpart": 312,
+   "same_size_as_recorded": 312,
+   "different": []
+  },
+  "best_tool_bpm": {
+   "NVDA 2019-12-30": {
+    "csv": 73.84633906144535,
+    "packed": 70.05356024476337,
+    "columns": 55.894924369004016,
+    "delta": 57.56990251513173,
+    "canonB": 37.204315448198024,
+    "canonA": 42.08304692773284,
+    "stateless_plus": 51.48927223838979,
+    "order_table": 41.77040487756299
+   },
+   "BAC 2019-12-30": {
+    "csv": 65.7498400868323,
+    "packed": 63.66828994318904,
+    "columns": 48.45455902968924,
+    "delta": 48.539501338367344,
+    "canonB": 32.3515370608517,
+    "canonA": 36.07437801021216,
+    "stateless_plus": 43.28069162723628,
+    "order_table": 36.279583936025816
+   },
+   "INTC 2019-08-30": {
+    "csv": 63.35468392671618,
+    "packed": 62.12981899394862,
+    "columns": 47.48827769843582,
+    "delta": 47.148733040014086,
+    "canonB": 31.85517044676441,
+    "canonA": 35.55419730370075,
+    "stateless_plus": 42.16228661333652,
+    "order_table": 35.781952525940014
+   },
+   "QCOM 2020-01-30": {
+    "csv": 68.203576185614,
+    "packed": 67.06366260480004,
+    "columns": 52.23964188680712,
+    "delta": 52.51929239433435,
+    "canonB": 34.3116531644049,
+    "canonA": 38.95381201883839,
+    "stateless_plus": 47.033589010701704,
+    "order_table": 38.85595977939436
+   }
+  },
+  "steps_bpm": {
+   "NVDA 2019-12-30": {
+    "book_aware_transform_at_equal_information": 15.486855587398892,
+    "of_which_closed_by_stateless_plus": 6.0806302767419425,
+    "of_which_closed_by_order_table": 15.799497637568741,
+    "left_for_the_book_after_an_order_table": -0.31264205016984903
+   },
+   "BAC 2019-12-30": {
+    "book_aware_transform_at_equal_information": 12.465123328155187,
+    "of_which_closed_by_stateless_plus": 5.2588097111310645,
+    "of_which_closed_by_order_table": 12.259917402341529,
+    "left_for_the_book_after_an_order_table": 0.20520592581365804
+   },
+   "INTC 2019-08-30": {
+    "book_aware_transform_at_equal_information": 11.59453573631334,
+    "of_which_closed_by_stateless_plus": 4.986446426677567,
+    "of_which_closed_by_order_table": 11.366780514074073,
+    "left_for_the_book_after_an_order_table": 0.22775522223926714
+   },
+   "QCOM 2020-01-30": {
+    "book_aware_transform_at_equal_information": 13.565480375495959,
+    "of_which_closed_by_stateless_plus": 5.4857033836326465,
+    "of_which_closed_by_order_table": 13.66333261493999,
+    "left_for_the_book_after_an_order_table": -0.09785223944403043
+   }
+  },
+  "share_closed_by_stateless_plus": {
+   "NVDA 2019-12-30": 0.392631689656197,
+   "BAC 2019-12-30": 0.4218818837718919,
+   "INTC 2019-08-30": 0.4300686582094303,
+   "QCOM 2020-01-30": 0.4043869610059487
+  },
+  "share_closed_by_order_table": {
+   "NVDA 2019-12-30": 1.0201875744501832,
+   "BAC 2019-12-30": 0.9835375936192982,
+   "INTC 2019-08-30": 0.9803566759878145,
+   "QCOM 2020-01-30": 1.0072133265269976
+  },
+  "about": 0.3,
+  "ladder_gain_of_the_referenced_order_state": 0.87
+ },
+ "section_4": [
+  {
+   "symbol_day": "AMZN 2019-10-30",
+   "gaps_millions": 0.400356,
+   "gaps_thousands": 400.356,
+   "raw_bits_per_message": 9.511647134050696,
+   "raw_largest_deficit_bpm": 0.004395091666156341,
+   "first_position_indistinguishable": 12,
+   "top8_largest_deficit_bpm": 0.27622828779839953,
+   "top8_held_out_saving_bpm": 0.21871555833543024,
+   "top8_ladder4_saves_bpm": 0.16450518137274628,
+   "noise_bpm": 16.332759712880996,
+   "mixture_gain_bpm": {
+    "same_event": 0.004471397225348174,
+    "since_add": 0.004402289427252008,
+    "touch": -0.0007816985769143911,
+    "gap": -0.0005772988956649751
+   },
+   "oracle_gain_bpm": {
+    "same_event": 0.07666395988142642,
+    "since_add": 0.07530831536556835,
+    "touch": 0.04611736213248306,
+    "gap": 0.10846776897599354
+   },
+   "clock_adaptive_loss_bpm": {
+    "microsecond": 0.010384371242906058,
+    "millisecond": 0.007483547112996183,
+    "250 ms": 0.0018631602211031631,
+    "second": 0.0026343690888001657
+   },
+   "deletes_within_10_us_of_30_ms": 0.024477141749903116
+  },
+  {
+   "symbol_day": "INTC 2019-12-30",
+   "gaps_millions": 0.749489,
+   "gaps_thousands": 749.489,
+   "raw_bits_per_message": 8.412370294960963,
+   "raw_largest_deficit_bpm": 0.001646870039206752,
+   "first_position_indistinguishable": 14,
+   "top8_largest_deficit_bpm": 0.217324494875707,
+   "top8_held_out_saving_bpm": 0.18814085376720704,
+   "top8_ladder4_saves_bpm": 0.13058447031746123,
+   "noise_bpm": 15.962132441783803,
+   "mixture_gain_bpm": {
+    "same_event": -8.847736051071014e-05,
+    "since_add": -9.281291882094036e-05,
+    "touch": -0.0012625399435776503,
+    "gap": -0.00023264796567454282
+   },
+   "oracle_gain_bpm": {
+    "same_event": 0.04226684870604834,
+    "since_add": 0.04162819038024917,
+    "touch": 0.017079429647075994,
+    "gap": 0.15946812559532625
+   },
+   "clock_adaptive_loss_bpm": {
+    "microsecond": 0.006312108328168908,
+    "millisecond": 0.003445478311692048,
+    "250 ms": 0.0001645917110388653,
+    "second": 0.0006782237023216801
+   },
+   "deletes_within_10_us_of_30_ms": 0.009300307831275181
+  },
+  {
+   "symbol_day": "MSFT 2019-10-30",
+   "gaps_millions": 1.234471,
+   "gaps_thousands": 1234.471,
+   "raw_bits_per_message": 9.29724149048459,
+   "raw_largest_deficit_bpm": 0.0011060849347091734,
+   "first_position_indistinguishable": 9,
+   "top8_largest_deficit_bpm": 0.20254102490181994,
+   "top8_held_out_saving_bpm": 0.1742104240172444,
+   "top8_ladder4_saves_bpm": 0.10775324692858401,
+   "noise_bpm": 16.82197149908619,
+   "mixture_gain_bpm": {
+    "same_event": 0.00026257527614869313,
+    "since_add": 0.0002538180821426015,
+    "touch": -0.0010798890766726948,
+    "gap": -0.00023909972406163917
+   },
+   "oracle_gain_bpm": {
+    "same_event": 0.041074568948064466,
+    "since_add": 0.03985301470903836,
+    "touch": 0.040011759288745175,
+    "gap": 0.17349747005647692
+   },
+   "clock_adaptive_loss_bpm": {
+    "microsecond": 0.0040773612473468685,
+    "millisecond": 0.002983500823333084,
+    "250 ms": 0.0003952796604918858,
+    "second": 0.00028866989731977943
+   },
+   "deletes_within_10_us_of_30_ms": 0.012028671432964046
+  },
+  {
+   "symbol_day": "SIRI 2019-07-30",
+   "gaps_millions": 0.1351,
+   "gaps_thousands": 135.1,
+   "raw_bits_per_message": 9.821924500370095,
+   "raw_largest_deficit_bpm": 0.010387361949813566,
+   "first_position_indistinguishable": 11,
+   "top8_largest_deficit_bpm": 0.30718357399899454,
+   "top8_held_out_saving_bpm": 0.2269763335890076,
+   "top8_ladder4_saves_bpm": 0.18999071107458398,
+   "noise_bpm": 17.19234270283298,
+   "mixture_gain_bpm": {
+    "same_event": 0.0013171501467511952,
+    "since_add": 0.0012916857567871964,
+    "touch": -0.00130660883145733,
+    "gap": -0.0003509396847355704
+   },
+   "oracle_gain_bpm": {
+    "same_event": 0.04297974667665001,
+    "since_add": 0.04153930918040087,
+    "touch": 0.0075781404934423,
+    "gap": 0.14301623882033485
+   },
+   "clock_adaptive_loss_bpm": {
+    "microsecond": 0.025859673516265513,
+    "millisecond": 0.018795288246306,
+    "250 ms": 0.001118237427205791,
+    "second": 0.006843672550203958
+   },
+   "deletes_within_10_us_of_30_ms": 0.004275456919060052
+  },
+  {
+   "symbol_day": "SPY 2019-08-30",
+   "gaps_millions": 2.972003,
+   "gaps_thousands": 2972.003,
+   "raw_bits_per_message": 8.654275584513208,
+   "raw_largest_deficit_bpm": 0.00034584134370894043,
+   "first_position_indistinguishable": 9,
+   "top8_largest_deficit_bpm": 0.1351068309188394,
+   "top8_held_out_saving_bpm": 0.11967641513650204,
+   "top8_ladder4_saves_bpm": 0.06942060964602437,
+   "noise_bpm": 16.3972139641813,
+   "mixture_gain_bpm": {
+    "same_event": -0.00011573931715646857,
+    "since_add": -0.00012155860375171497,
+    "touch": -0.0010641856316217062,
+    "gap": -0.0001634979539877434
+   },
+   "oracle_gain_bpm": {
+    "same_event": 0.040015525796935736,
+    "since_add": 0.03930771823136743,
+    "touch": 0.040341161050872903,
+    "gap": 0.18257802408529716
+   },
+   "clock_adaptive_loss_bpm": {
+    "microsecond": 0.0019237436046304023,
+    "millisecond": 0.0011529013504925304,
+    "250 ms": 6.20381589679998e-05,
+    "second": 0.0003923801652993275
+   },
+   "deletes_within_10_us_of_30_ms": 0.005896681885399403
+  }
+ ],
+ "section_4_quoted": {
+  "panel_noise": 17.0,
+  "tenth": 0.1,
+  "timer_ms": 30,
+  "comb_ns": 250,
+  "ranges": [
+   8.4,
+   9.8,
+   0.0003,
+   0.01,
+   0.14,
+   0.31,
+   0.12,
+   0.23,
+   0.07,
+   0.19,
+   16.0,
+   17.2,
+   0.0045,
+   0.0013,
+   0.18,
+   0.0001,
+   0.026,
+   0.4,
+   2.4,
+   3.0
+  ]
+ }
+}

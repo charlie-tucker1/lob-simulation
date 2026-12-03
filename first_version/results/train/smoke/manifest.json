@@ -1,0 +1,201 @@
+{
+  "run": "smoke",
+  "config": {
+    "train_dates": [
+      "2019-07-30",
+      "2019-08-30",
+      "2019-10-30"
+    ],
+    "val_date": "2019-12-30",
+    "test_date": "2020-01-30",
+    "K": 15,
+    "ctx_msgs": 100,
+    "steps": 300,
+    "ckpt_every": 100,
+    "lr": 0.0003,
+    "warmup": 100,
+    "batch": 32,
+    "seed": 20261030,
+    "run": "smoke",
+    "resume": false,
+    "probe_batch": false,
+    "no_prefix": false,
+    "build_only": false,
+    "rebuild": false
+  },
+  "git_sha": "afc3b3bda0b8135d3e71d66097b0e2eb535e2980",
+  "git_dirty": true,
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "device": "cuda",
+  "vram_total_gib": 7.61627197265625,
+  "n_params_non_embedding": 4739072,
+  "vocab": 69,
+  "dataset": {
+    "2019-07-30": {
+      "rows": 691654,
+      "kept": 661212,
+      "clipped_beyond_k": 24889,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 5552,
+      "no_pre_state": 1,
+      "replace_pairs": 28993,
+      "pre_states_rebuilt": 24150,
+      "tokenize_wall_s": 7.4
+    },
+    "2019-08-30": {
+      "rows": 860660,
+      "kept": 822778,
+      "clipped_beyond_k": 29893,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 7988,
+      "no_pre_state": 1,
+      "replace_pairs": 45858,
+      "pre_states_rebuilt": 38718,
+      "tokenize_wall_s": 9.4
+    },
+    "2019-10-30": {
+      "rows": 862534,
+      "kept": 754830,
+      "clipped_beyond_k": 98916,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 8787,
+      "no_pre_state": 1,
+      "replace_pairs": 47695,
+      "pre_states_rebuilt": 36756,
+      "tokenize_wall_s": 9.0
+    },
+    "2019-12-30": {
+      "rows": 662733,
+      "kept": 639446,
+      "clipped_beyond_k": 15765,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 7521,
+      "no_pre_state": 1,
+      "replace_pairs": 33616,
+      "pre_states_rebuilt": 28407,
+      "tokenize_wall_s": 7.0
+    },
+    "2020-01-30": {
+      "rows": 1517200,
+      "kept": 1438917,
+      "clipped_beyond_k": 66732,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 11550,
+      "no_pre_state": 1,
+      "replace_pairs": 84297,
+      "pre_states_rebuilt": 67197,
+      "tokenize_wall_s": 16.2
+    }
+  },
+  "dataset_files": {
+    "tokens-2019-07-30.npy": "2c6a81a4f16a75cc2fd20dc38b66e96f5a648236204bbbef3a10a2d40a6b4ca9",
+    "prefix-2019-07-30.npy": "8151b6a344ecbd3ab5504b03e2717a5498dd9978666b2e8bc8fc4a3d97d6abc9",
+    "keep-2019-07-30.npy": "2705495a5ddb23eab103db318ce305b72ec9cb90670e2d3009e6a11d6ee6e576",
+    "tokens-2019-08-30.npy": "ad6397aab71b527771af022a43e4c01c386712e34fb05c8f98ddc73594838a2e",
+    "prefix-2019-08-30.npy": "c985663059459815e38feade00a522d365ed44dc38eb80a48d7ffb9b1dc15985",
+    "keep-2019-08-30.npy": "f221ed1cb5f22a395d9a5821c9da8ce586941143f57d0757305df94088cdad78",
+    "tokens-2019-10-30.npy": "29e71d40e0a5d04366e20ce25c90c127341a481f3f378d2c219bdb5d68fa029c",
+    "prefix-2019-10-30.npy": "1cdbda96666903545a1e53514fc95bdedb495de1e2fd82a3b9a187004709df1c",
+    "keep-2019-10-30.npy": "7b43d8ec668d56e7edbd7ace2c7908bf575ecd0a05769d528403f6faba2ed842",
+    "tokens-2019-12-30.npy": "4f1b8bc2f59635e439795b474e483bb6bd86766c5c790cd7d0b53b94682c716f",
+    "prefix-2019-12-30.npy": "11e7842bc32be42eb629b14e56c29f16d7121f2446409568fa0db52e11f41ac3",
+    "keep-2019-12-30.npy": "5289d92dd308f57ce01601b54afd91c23b7a739b3f8215f39bfa03f5b1f40a6b",
+    "tokens-2020-01-30.npy": "be7ba0af3979aa3899f323b653ad5a7c82ced342eaf639f5170487131d48c4cc",
+    "prefix-2020-01-30.npy": "2d68a58f28f2bb5630f65215a15c76104aed52efb89c16d97458ff214b5c868f",
+    "keep-2020-01-30.npy": "4b24cbaf15459e2879576d898527d5080dfc3ffc46b7d0ce014585fb64f790e3",
+    "bins.pkl": "337b910c5e33443adcc9f30d2011f4d49b8af218490bda0a887fd111854e0359"
+  },
+  "bin_edges": {
+    "size": [
+      13.6542315226956,
+      20.358132124461797,
+      30.35348733527426,
+      45.25632252408872,
+      67.47609280546065,
+      100.60523803867818,
+      150.0,
+      223.64640687346485,
+      333.45143538274255,
+      497.1681026009981,
+      741.265731725409,
+      1105.2094495921162,
+      1647.8408149591771,
+      2456.891182433747,
+      3663.165900202706
+    ],
+    "dt": [
+      0.5,
+      642.6913624146733,
+      1803.7213420193402,
+      5062.166492221977,
+      14207.033535615938,
+      39872.2172003317,
+      111901.87596058931,
+      314054.0136151481,
+      881396.514769065,
+      2473650.3358274023,
+      6942330.587207106,
+      19483737.56954233,
+      54681353.02838042,
+      153463900.7706879,
+      430698355.75451374
+    ]
+  },
+  "train_windows_available": 2238523,
+  "started_step": 0,
+  "checkpoints": {
+    "100": {
+      "path": "results/train/smoke/ckpt-100.pt",
+      "sha256": "49769970e97644942d1940bead83f61965d8a73af680dfc60baa9f8cd095f84e",
+      "val_perplexity": {
+        "token_level": 4.144247509911193,
+        "type": 2.208219070780175,
+        "side": 1.9197248343984155,
+        "offset": 4.784643815789047,
+        "size": 3.9432639783889436,
+        "dt": 15.284167001080363,
+        "per_message": 1222.4424594952466,
+        "n_windows": 400
+      },
+      "loss": 1.4320284128189087
+    },
+    "200": {
+      "path": "results/train/smoke/ckpt-200.pt",
+      "sha256": "3e6d23fea23c7edb223ed5814f657d4b032105eb7972aad307b067e513199db8",
+      "val_perplexity": {
+        "token_level": 3.71558096241752,
+        "type": 2.1714763624932285,
+        "side": 1.8399646327371495,
+        "offset": 4.322243979233134,
+        "size": 3.7322012444992074,
+        "dt": 10.98739552993495,
+        "per_message": 708.163673432274,
+        "n_windows": 400
+      },
+      "loss": 1.2748955488204956
+    },
+    "300": {
+      "path": "results/train/smoke/ckpt-300.pt",
+      "sha256": "4b48aa5ab0d0a94d4e2c0aacc6ab00f2ad08ad68ea133dd0ca10880e7865b4f0",
+      "val_perplexity": {
+        "token_level": 3.533210070634371,
+        "type": 2.1295380626981677,
+        "side": 1.7980183540660644,
+        "offset": 4.009207697543675,
+        "size": 3.6790719116814095,
+        "dt": 9.749244262896724,
+        "per_message": 550.6140614854195,
+        "n_windows": 400
+      },
+      "loss": 1.2450898885726929
+    }
+  },
+  "started": "2026-11-09 20:53:49 EST",
+  "started_utc": "2026-11-10 01:53:49",
+  "steps_done": 300,
+  "wall_s": 13.4,
+  "steps_per_s": 22.415,
+  "peak_vram_gib": 1.3539834022521973,
+  "ended": "2026-11-09 20:54:02 EST"
+}

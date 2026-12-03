@@ -1,0 +1,12 @@
+{
+  "exploratory": "EXPLORATORY: added 2026-12-01 after the registered analysis; enters no registered correlation",
+  "files": {
+    "2019-12-30.json": "8460b09613fe23c9d2ebb8df58611575df50e5d4684be7982341d01f6ec31d5a",
+    "2019-12-30.md": "0c681271639fa2bb2320ef738843faa234197f16d8e339e2a0da2316e5eb6568",
+    "onestep-2019-12-30.json": "25dc3374b6218c6c642dccf98af29e3eb2514102d9c8003fccb67283e45b0b81",
+    "test-2020-01-30.json": "f99a04309b187ec50bf19fde6cf9035bcb201817cc6c32a04cfdb2013fba8cd7",
+    "test-2020-01-30.md": "6ab329916fa48fd444bcd8eaf60251b1786a32da9b7982020e23c630dd7095e3"
+  },
+  "written": "Tue Dec 01 09:19:06 EST 2026",
+  "written_utc": "Tue Dec 01 14:19:06 UTC 2026"
+}

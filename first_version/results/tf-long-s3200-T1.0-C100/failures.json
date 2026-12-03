@@ -1,0 +1,56 @@
+{
+  "n_rollouts": 200,
+  "counters": {
+    "steps": 79827,
+    "samples": 81369,
+    "invalid": 1553,
+    "invalid_cancel_at_empty": 298,
+    "invalid_market_at_empty": 0,
+    "invalid_offset_beyond_k": 0,
+    "invalid_crossing": 1255,
+    "crossing_attempts": 1255,
+    "empty_touch_steps": 0,
+    "cancel_clipped": 444,
+    "skipped_steps": 11,
+    "market_exhausted": 0,
+    "messages_written": 80000
+  },
+  "invalid_rate": 0.01908589266182453,
+  "invalid_rate_by_reason": {
+    "invalid_cancel_at_empty": 0.0036623284051665868,
+    "invalid_market_at_empty": 0.0,
+    "invalid_offset_beyond_k": 0.0,
+    "invalid_crossing": 0.01542356425665794
+  },
+  "crossing_attempts": 1255,
+  "applied_crossed_books": 0,
+  "empty_touch_steps": 0,
+  "cancel_clipped": 444,
+  "skipped_steps": 11,
+  "skipped_rate": 0.00013779798814937303,
+  "exhausted_book": 0,
+  "latency": {
+    "wall_s_total": 150.51,
+    "messages": 80000,
+    "batch_windows": 200,
+    "note": "measured wall-clock for all windows advanced in one batch; per generated message = wall_s_total / messages"
+  },
+  "drift_ticks_by_message_horizon": {
+    "50": {
+      "mean_abs_ticks": 0.3575,
+      "n_windows": 200
+    },
+    "100": {
+      "mean_abs_ticks": 0.6125,
+      "n_windows": 200
+    },
+    "200": {
+      "mean_abs_ticks": 0.9725,
+      "n_windows": 200
+    },
+    "400": {
+      "mean_abs_ticks": 1.5025,
+      "n_windows": 200
+    }
+  }
+}

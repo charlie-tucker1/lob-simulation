@@ -1,0 +1,40 @@
+{
+ "what": "SHA-256 and MD5 of the five raw Nasdaq TotalView-ITCH day files on the laptop (measured 2026-11-19 with sha256sum and md5sum). `job.py fetch` prints the same numbers for what it downloads; Nasdaq publishes an .md5sum file next to each day file.",
+ "files": {
+  "07302019.NASDAQ_ITCH50.gz": {
+   "date": "2019-07-30",
+   "role": "train",
+   "bytes": 3662140094,
+   "sha256": "c65784c48c28735901ae442dc00e215834218a359bc12a139ab4eec209bc2d4a",
+   "md5": "8744aba2ea125bfdde1a340ee2cea924"
+  },
+  "08302019.NASDAQ_ITCH50.gz": {
+   "date": "2019-08-30",
+   "role": "train",
+   "bytes": 4075649457,
+   "sha256": "2f6639a37487f377851883ed54171f5565f164556c1855a28abc8475ce408b47",
+   "md5": "5c8db179e4ea46ed26a93a6b3f9f5805"
+  },
+  "10302019.NASDAQ_ITCH50.gz": {
+   "date": "2019-10-30",
+   "role": "train",
+   "bytes": 3872931242,
+   "sha256": "0ad86b61a0eb7f1bce2cffca0e08c8658026451c68657ea6b06f61ff3710b999",
+   "md5": "7da6127eb5082e322206fd83914e19bc"
+  },
+  "12302019.NASDAQ_ITCH50.gz": {
+   "date": "2019-12-30",
+   "role": "validation",
+   "bytes": 3524013057,
+   "sha256": "ef03df46a27e6bda4dead017f84c2e3979df7211f02c7868b51d53fceb99c689",
+   "md5": "23514ef98821448a3f8f4c5b4095f3f5"
+  },
+  "01302020.NASDAQ_ITCH50.gz": {
+   "date": "2020-01-30",
+   "role": "test",
+   "bytes": 5597158940,
+   "sha256": "8f5399155242f8d84338c36fdd78a47c0b0aa3df5707829b20c5158c258364c6",
+   "md5": "baa0a7dfbf4384841a01594cd931e5c0"
+  }
+ }
+}

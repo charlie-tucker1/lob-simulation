@@ -1,0 +1,22 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+.pytest_cache/
+.hypothesis/
+.ipynb_checkpoints/
+
+# data and large binaries: raw and processed data live under data/ in the repository root and are rebuilt from the raw day files
+/data/
+*.npy
+*.npz
+*.parquet
+*.pack
+*.pt
+*.ckpt
+*.safetensors
+*.dbn.zst
+*.log

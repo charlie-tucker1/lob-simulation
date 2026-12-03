@@ -1,0 +1,23 @@
+{
+ "name": "dbn_L_old3d",
+ "size": "L",
+ "universe": 9000,
+ "train_days": [
+  "2019-07-30",
+  "2019-08-30",
+  "2019-10-30"
+ ],
+ "message_steps": 1216781168,
+ "steps": 74266,
+ "batch": 128,
+ "n_ctx": 128,
+ "lr": 0.0006,
+ "warmup": 2000,
+ "seed": 0,
+ "keep": "best-panel",
+ "checks": 48,
+ "amp": "bf16",
+ "schema": "v2",
+ "variant": "pcl",
+ "pos": "count"
+}

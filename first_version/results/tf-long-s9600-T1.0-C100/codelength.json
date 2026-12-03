@@ -1,0 +1,115 @@
+{
+  "variant": "tf-long-s9600-T1.0-C100",
+  "run": "long",
+  "step": 9600,
+  "temperature": 1.0,
+  "context_messages": 100,
+  "no_prefix": false,
+  "checkpoint": "results/train/long/ckpt-9600.pt",
+  "days": {
+    "2019-12-30": {
+      "role": "val",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 6.879765762369051,
+        "se_bits_per_message": 0.02798158957591694,
+        "per_field_bits": {
+          "type": 0.9492892640125685,
+          "side": 0.6685304428789817,
+          "offset": 1.3499904232296205,
+          "size": 1.2989645738085862,
+          "dt": 2.612991058439294
+        },
+        "per_message_perplexity": 117.76489728312976
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 6.938196477732039,
+          "se_bits_per_message": 0.01983006828362555,
+          "per_field_bits": {
+            "type": 0.9400530419101571,
+            "side": 0.6621375249075793,
+            "offset": 1.3838226922744277,
+            "size": 1.3494972059638066,
+            "dt": 2.602686012676068
+          },
+          "per_message_perplexity": 122.63240785595981
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 6.940874755787297,
+          "se_bits_per_message": 0.01983287131287627,
+          "per_field_bits": {
+            "type": 0.9404001167054826,
+            "side": 0.6624024881052641,
+            "offset": 1.3844314397855821,
+            "size": 1.3501060183441629,
+            "dt": 2.6035346928468046
+          },
+          "per_message_perplexity": 122.86027912077648
+        }
+      }
+    },
+    "2020-01-30": {
+      "role": "test",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 6.543654308757822,
+        "se_bits_per_message": 0.026345474039846956,
+        "per_field_bits": {
+          "type": 0.9447298121476401,
+          "side": 0.6743451260267251,
+          "offset": 1.2723307249364133,
+          "size": 0.9971985255651904,
+          "dt": 2.655050120081854
+        },
+        "per_message_perplexity": 93.29024383253649
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 6.621432453802154,
+          "se_bits_per_message": 0.018922873032897764,
+          "per_field_bits": {
+            "type": 0.9468775877855254,
+            "side": 0.6734659003776552,
+            "offset": 1.2784563634486426,
+            "size": 1.0433048432904384,
+            "dt": 2.679327758899893
+          },
+          "per_message_perplexity": 98.45772188752993
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 6.623473919076205,
+          "se_bits_per_message": 0.018925845193164443,
+          "per_field_bits": {
+            "type": 0.9471858215542887,
+            "side": 0.6737199615309554,
+            "offset": 1.27881361585982,
+            "size": 1.043848905877281,
+            "dt": 2.6799056142538595
+          },
+          "per_message_perplexity": 98.59714171729505
+        }
+      }
+    }
+  },
+  "check_against_training": {
+    "perplexity_json_per_message": 122.860277439137,
+    "recomputed_per_message": 122.86027912077648,
+    "relative_difference": 1.3687414061277629e-08
+  },
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "wall_s": 15.01,
+  "definition": "last_message: bits of the last message of each window of `context` messages under softmax(logits / temperature) restricted to each position's field, the distribution lobfid.sample.ModelBatchSampler draws from; all_positions: every message of the 400 windows of lobfid.train.evaluate",
+  "written": "Tue Nov 24 15:29:20 EST 2026",
+  "written_utc": "Tue Nov 24 20:29:20 UTC 2026",
+  "checkpoint_sha": "59ae74913895a94883baa3b89c46942b423c447d1ebd1d62e89d5f28756247b4"
+}

@@ -1,0 +1,27 @@
+{
+  "K": 15,
+  "bucket_rule": "size / resting level-1 queue at t0-: 0 = <= 50 %, 1 = 50-100 %, 2 = > 100 % (G4 default, not frozen)",
+  "files": {
+    "books.json": "528d66b63e618079042480c836517de7a2ca670b8e2c8ba69449e6e0b8e528bb",
+    "scores.json": "2e073dff17fb5291464d5cea90719c7f5be82f37b08f3504924ef4cbe269b951"
+  },
+  "job": "J5 bracket reference books",
+  "merged_market_orders_on_the_day": 13972,
+  "min_gap_s": 60.0,
+  "moment_rule": "every merged market order (SPEC S-5), taken in time order, at least min_gap after the previous kept one, with t0 + max tau inside the window",
+  "moments_by_bucket": {
+    "0": 125,
+    "1": 211,
+    "2": 0
+  },
+  "n_moments": 336,
+  "tau_grid": [
+    1.0,
+    10.0,
+    60.0
+  ],
+  "test_date": "2020-01-30",
+  "variant": "never-refills",
+  "written": "Mon Nov 09 20:50:16 EST 2026",
+  "written_utc": "Tue Nov 10 01:50:16 UTC 2026"
+}

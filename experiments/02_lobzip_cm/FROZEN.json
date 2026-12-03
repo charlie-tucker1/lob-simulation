@@ -1,0 +1,37 @@
+{
+ "what": "The design of lobzip.cm is frozen: the kernel (model.py, mix.py), the file format and the parameters in codec.DEFAULTS.",
+ "frozen_at": "2026-11-17 22:05 EST (when the universal priming and the validation runs were started)",
+ "written_at": "2026-11-17 22:11:06",
+ "cm_hash": "00f44fe96535466418a508d6c168e6f15efa4eee77de7257ebfac04c97ce8d25",
+ "files_sha256": {
+  "__init__.py": "d3a3f2918d8e2b3a74817ec3f04f13a0b7bd152594568e947cde836cd1460e22",
+  "_jit.py": "f2e7badb4ccf825eaf7bf0c2bb5bfeed754d0e65e537ff9b6f30bcb64dfc9b22",
+  "codec.py": "0859c0c223aabf8def38c3203a962b844f8d4939646d219b4b5ada9390df5d02",
+  "gen.py": "35f33cd39af4c0b99a8575bb010f248d7529bc6053754bf7c96b788d792de84c",
+  "mix.py": "e5beff6a81018cd82b15f86f74c5f5ca345cae6d917906c4f2205e0a5bbd2aab",
+  "model.py": "8842870b0e8945065470f5d8e101dd57c2bdfc5f806b77251f564720a8db7861"
+ },
+ "defaults": {
+  "tbits": 22,
+  "lr": 600,
+  "lr2": 100,
+  "lrboost": 16,
+  "limit": 127,
+  "w0": 0.1,
+  "nsel": 3,
+  "napm": 2,
+  "apmmix": 1,
+  "apmrate": 7,
+  "conf": 1,
+  "ladder": 6,
+  "ptr": 1,
+  "hits": 1,
+  "mant": 4,
+  "nomix": 0,
+  "diag": 0,
+  "single": null,
+  "mask": null
+ },
+ "tuned_on": "INTC 2019-12-30 (validation day) and train-day statistics of INTC, AMZN, BKNG, SPY (2019-10-30); nothing was fitted on 2020-01-30",
+ "still_open_when_frozen": "which table size the universal model uses (22 or 24 bits): decided on the validation day before the test day is run"
+}

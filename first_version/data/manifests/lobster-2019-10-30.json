@@ -1,0 +1,24 @@
+{
+  "command": ".venv/bin/itch2parquet lobster data/raw/10302019.NASDAQ_ITCH50.gz data/lobster/2019-10-30 --symbols INTC --levels 10",
+  "date": "2019-10-30",
+  "files": {
+    "INTC_2019-10-30_34200000_57600000_message_10.csv": {
+      "bytes": 39954576,
+      "rows": 974889,
+      "sha256": "4891f83b3c4c04800fb699d6daa553b25580654f39ab40504c092fd2addc55f1"
+    },
+    "INTC_2019-10-30_34200000_57600000_orderbook_10.csv": {
+      "bytes": 228325045,
+      "rows": 974889,
+      "sha256": "16424609d27b397ab2ca3656281e53b74f87bd1be0607fc0dce3423421e2d9a3"
+    }
+  },
+  "raw": "data/raw/10302019.NASDAQ_ITCH50.gz",
+  "raw_sha256": "0ad86b61a0eb7f1bce2cffca0e08c8658026451c68657ea6b06f61ff3710b999",
+  "stdout_tail": "     974,889 rows  data/lobster/2019-10-30/INTC_2019-10-30_34200000_57600000_message_10.csv\n     974,889 rows  data/lobster/2019-10-30/INTC_2019-10-30_34200000_57600000_orderbook_10.csv\n1 symbols in 40.6s\n",
+  "tool": "itch-book (itch2parquet)",
+  "tool_version": "itch-book 0.2.1",
+  "wall_s": 40.79,
+  "written": "Wed Oct 28 07:37:04 EDT 2026",
+  "written_utc": "Wed Oct 28 11:37:04 UTC 2026"
+}

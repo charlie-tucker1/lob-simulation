@@ -1,0 +1,20 @@
+# Everything in this folder is part of the hand-in, whatever the ignore rules of the repository root say
+# (the root ignores data/, and the manifests under data/manifests/ must be kept).
+!*
+!*/
+# caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+# rebuilt from the raw files or by the heavy commands of README.md; never committed
+/data/raw/
+/data/lobster/
+/data/segments/
+/data/bench/
+/external/
+/.venv/
+/.venv-lobbench/
+*.pt
+*.ckpt
+*.npy

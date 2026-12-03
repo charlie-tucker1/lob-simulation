@@ -1,0 +1,41 @@
+{
+  "exploratory": "EXPLORATORY: added 2026-12-01 after the registered analysis; enters no registered correlation",
+  "source_dataset": "results/train/dataset",
+  "source_manifest_sha256": "f4ccf98d628c01b15c8d5b36c5f618764762c6d1201c05b78a0e3a70d470feb7",
+  "days": {
+    "2019-07-30": {
+      "rows": 661212,
+      "aligned_with_tokens": true,
+      "dt_zero_share": 0.05016545374252131,
+      "size_100_share": 0.5699473088812665,
+      "size_round_lot_share": 0.8862603824491994
+    },
+    "2019-08-30": {
+      "rows": 822778,
+      "aligned_with_tokens": true,
+      "dt_zero_share": 0.05980957196230332,
+      "size_100_share": 0.5641266538483042,
+      "size_round_lot_share": 0.9114718672594552
+    },
+    "2019-10-30": {
+      "rows": 754830,
+      "aligned_with_tokens": true,
+      "dt_zero_share": 0.06271213385795477,
+      "size_100_share": 0.6600532570247606,
+      "size_round_lot_share": 0.9225573970297948
+    },
+    "2019-12-30": {
+      "rows": 639446,
+      "aligned_with_tokens": true,
+      "dt_zero_share": 0.058474054103082984,
+      "size_100_share": 0.6491384729906826,
+      "size_round_lot_share": 0.8800352179855687
+    }
+  },
+  "files": {
+    "exact-2019-07-30.npy": "69a989024c754bdc1f8c19c32f9523058cc5a5d6664aa038cca3da35ff899fe4",
+    "exact-2019-08-30.npy": "b9159d2196240630eb56da70d5b77afd9ccb758b2d80df9d7a285c3238779c14",
+    "exact-2019-10-30.npy": "e4b6919433677105cebf860450a524b943757c99e4239ff2dbd6413b391d865c",
+    "exact-2019-12-30.npy": "c0f962199c8398ef1b0cb8fe9f7c3fc8f10f606e981dcf7c4154c79fcf481999"
+  }
+}

@@ -1,0 +1,1614 @@
+{
+ "symbol": "AAPL",
+ "date": "2019-12-30",
+ "n_windows": 200,
+ "context_rows": 100,
+ "generate_rows": 400,
+ "book_levels": 10,
+ "stream_messages": 1512179,
+ "day_rows_0945_1545": 1328247,
+ "stride_rows": 6641,
+ "rule": "n = min(200, rows // 900) windows, window k starts at row k * (rows // n)",
+ "windows": [
+  {
+   "real_id": 1,
+   "seg_row": 0,
+   "c0": 160841,
+   "g0": 160902,
+   "t0_ns": 35100257252439,
+   "split_replace": false
+  },
+  {
+   "real_id": 2,
+   "seg_row": 6641,
+   "c0": 166929,
+   "g0": 167024,
+   "t0_ns": 35152106067201,
+   "split_replace": false
+  },
+  {
+   "real_id": 3,
+   "seg_row": 13282,
+   "c0": 173129,
+   "g0": 173222,
+   "t0_ns": 35196307422999,
+   "split_replace": false
+  },
+  {
+   "real_id": 4,
+   "seg_row": 19923,
+   "c0": 179346,
+   "g0": 179443,
+   "t0_ns": 35232094829203,
+   "split_replace": false
+  },
+  {
+   "real_id": 5,
+   "seg_row": 26564,
+   "c0": 185521,
+   "g0": 185613,
+   "t0_ns": 35280562955311,
+   "split_replace": false
+  },
+  {
+   "real_id": 6,
+   "seg_row": 33205,
+   "c0": 191634,
+   "g0": 191726,
+   "t0_ns": 35317718056788,
+   "split_replace": false
+  },
+  {
+   "real_id": 7,
+   "seg_row": 39846,
+   "c0": 197806,
+   "g0": 197903,
+   "t0_ns": 35361986106312,
+   "split_replace": false
+  },
+  {
+   "real_id": 8,
+   "seg_row": 46487,
+   "c0": 203957,
+   "g0": 204050,
+   "t0_ns": 35405804953935,
+   "split_replace": false
+  },
+  {
+   "real_id": 9,
+   "seg_row": 53128,
+   "c0": 210144,
+   "g0": 210238,
+   "t0_ns": 35433882824799,
+   "split_replace": false
+  },
+  {
+   "real_id": 10,
+   "seg_row": 59769,
+   "c0": 216331,
+   "g0": 216425,
+   "t0_ns": 35469081414889,
+   "split_replace": false
+  },
+  {
+   "real_id": 11,
+   "seg_row": 66410,
+   "c0": 222598,
+   "g0": 222693,
+   "t0_ns": 35516797533207,
+   "split_replace": false
+  },
+  {
+   "real_id": 12,
+   "seg_row": 73051,
+   "c0": 228847,
+   "g0": 228946,
+   "t0_ns": 35567633317680,
+   "split_replace": true
+  },
+  {
+   "real_id": 13,
+   "seg_row": 79692,
+   "c0": 235122,
+   "g0": 235219,
+   "t0_ns": 35622725920790,
+   "split_replace": false
+  },
+  {
+   "real_id": 14,
+   "seg_row": 86333,
+   "c0": 241367,
+   "g0": 241461,
+   "t0_ns": 35683976137654,
+   "split_replace": false
+  },
+  {
+   "real_id": 15,
+   "seg_row": 92974,
+   "c0": 247602,
+   "g0": 247693,
+   "t0_ns": 35748728193200,
+   "split_replace": false
+  },
+  {
+   "real_id": 16,
+   "seg_row": 99615,
+   "c0": 253841,
+   "g0": 253938,
+   "t0_ns": 35790162361468,
+   "split_replace": false
+  },
+  {
+   "real_id": 17,
+   "seg_row": 106256,
+   "c0": 260000,
+   "g0": 260092,
+   "t0_ns": 35839767559108,
+   "split_replace": false
+  },
+  {
+   "real_id": 18,
+   "seg_row": 112897,
+   "c0": 266214,
+   "g0": 266308,
+   "t0_ns": 35899749067274,
+   "split_replace": false
+  },
+  {
+   "real_id": 19,
+   "seg_row": 119538,
+   "c0": 272509,
+   "g0": 272599,
+   "t0_ns": 35960746812489,
+   "split_replace": false
+  },
+  {
+   "real_id": 20,
+   "seg_row": 126179,
+   "c0": 278597,
+   "g0": 278686,
+   "t0_ns": 36010130522493,
+   "split_replace": false
+  },
+  {
+   "real_id": 21,
+   "seg_row": 132820,
+   "c0": 284807,
+   "g0": 284902,
+   "t0_ns": 36060372921963,
+   "split_replace": false
+  },
+  {
+   "real_id": 22,
+   "seg_row": 139461,
+   "c0": 291026,
+   "g0": 291121,
+   "t0_ns": 36111702502924,
+   "split_replace": false
+  },
+  {
+   "real_id": 23,
+   "seg_row": 146102,
+   "c0": 297184,
+   "g0": 297276,
+   "t0_ns": 36163623209193,
+   "split_replace": false
+  },
+  {
+   "real_id": 24,
+   "seg_row": 152743,
+   "c0": 303452,
+   "g0": 303540,
+   "t0_ns": 36225397821770,
+   "split_replace": false
+  },
+  {
+   "real_id": 25,
+   "seg_row": 159384,
+   "c0": 309667,
+   "g0": 309763,
+   "t0_ns": 36283823510118,
+   "split_replace": false
+  },
+  {
+   "real_id": 26,
+   "seg_row": 166025,
+   "c0": 315935,
+   "g0": 316030,
+   "t0_ns": 36323050666334,
+   "split_replace": false
+  },
+  {
+   "real_id": 27,
+   "seg_row": 172666,
+   "c0": 322147,
+   "g0": 322239,
+   "t0_ns": 36374609106065,
+   "split_replace": false
+  },
+  {
+   "real_id": 28,
+   "seg_row": 179307,
+   "c0": 328388,
+   "g0": 328484,
+   "t0_ns": 36431544624212,
+   "split_replace": true
+  },
+  {
+   "real_id": 29,
+   "seg_row": 185948,
+   "c0": 334630,
+   "g0": 334727,
+   "t0_ns": 36504753835735,
+   "split_replace": false
+  },
+  {
+   "real_id": 30,
+   "seg_row": 192589,
+   "c0": 340908,
+   "g0": 341004,
+   "t0_ns": 36572072691760,
+   "split_replace": false
+  },
+  {
+   "real_id": 31,
+   "seg_row": 199230,
+   "c0": 347223,
+   "g0": 347321,
+   "t0_ns": 36646531005948,
+   "split_replace": false
+  },
+  {
+   "real_id": 32,
+   "seg_row": 205871,
+   "c0": 353484,
+   "g0": 353576,
+   "t0_ns": 36700957940692,
+   "split_replace": false
+  },
+  {
+   "real_id": 33,
+   "seg_row": 212512,
+   "c0": 359687,
+   "g0": 359782,
+   "t0_ns": 36744794665018,
+   "split_replace": false
+  },
+  {
+   "real_id": 34,
+   "seg_row": 219153,
+   "c0": 366003,
+   "g0": 366101,
+   "t0_ns": 36780494167821,
+   "split_replace": false
+  },
+  {
+   "real_id": 35,
+   "seg_row": 225794,
+   "c0": 372341,
+   "g0": 372436,
+   "t0_ns": 36816841970973,
+   "split_replace": false
+  },
+  {
+   "real_id": 36,
+   "seg_row": 232435,
+   "c0": 378559,
+   "g0": 378654,
+   "t0_ns": 36853190540786,
+   "split_replace": false
+  },
+  {
+   "real_id": 37,
+   "seg_row": 239076,
+   "c0": 384780,
+   "g0": 384874,
+   "t0_ns": 36902860568043,
+   "split_replace": false
+  },
+  {
+   "real_id": 38,
+   "seg_row": 245717,
+   "c0": 391025,
+   "g0": 391115,
+   "t0_ns": 36959410956986,
+   "split_replace": false
+  },
+  {
+   "real_id": 39,
+   "seg_row": 252358,
+   "c0": 397153,
+   "g0": 397243,
+   "t0_ns": 37006751811734,
+   "split_replace": false
+  },
+  {
+   "real_id": 40,
+   "seg_row": 258999,
+   "c0": 403390,
+   "g0": 403481,
+   "t0_ns": 37080004802773,
+   "split_replace": false
+  },
+  {
+   "real_id": 41,
+   "seg_row": 265640,
+   "c0": 409620,
+   "g0": 409715,
+   "t0_ns": 37162640835348,
+   "split_replace": false
+  },
+  {
+   "real_id": 42,
+   "seg_row": 272281,
+   "c0": 415834,
+   "g0": 415925,
+   "t0_ns": 37246512829146,
+   "split_replace": false
+  },
+  {
+   "real_id": 43,
+   "seg_row": 278922,
+   "c0": 422051,
+   "g0": 422147,
+   "t0_ns": 37308799259233,
+   "split_replace": false
+  },
+  {
+   "real_id": 44,
+   "seg_row": 285563,
+   "c0": 428257,
+   "g0": 428351,
+   "t0_ns": 37407977845589,
+   "split_replace": false
+  },
+  {
+   "real_id": 45,
+   "seg_row": 292204,
+   "c0": 434432,
+   "g0": 434520,
+   "t0_ns": 37466797136640,
+   "split_replace": false
+  },
+  {
+   "real_id": 46,
+   "seg_row": 298845,
+   "c0": 440580,
+   "g0": 440669,
+   "t0_ns": 37541092898555,
+   "split_replace": false
+  },
+  {
+   "real_id": 47,
+   "seg_row": 305486,
+   "c0": 446691,
+   "g0": 446788,
+   "t0_ns": 37620386410988,
+   "split_replace": false
+  },
+  {
+   "real_id": 48,
+   "seg_row": 312127,
+   "c0": 452884,
+   "g0": 452978,
+   "t0_ns": 37709677245968,
+   "split_replace": false
+  },
+  {
+   "real_id": 49,
+   "seg_row": 318768,
+   "c0": 459093,
+   "g0": 459183,
+   "t0_ns": 37778976918941,
+   "split_replace": false
+  },
+  {
+   "real_id": 50,
+   "seg_row": 325409,
+   "c0": 465251,
+   "g0": 465346,
+   "t0_ns": 37835502830123,
+   "split_replace": false
+  },
+  {
+   "real_id": 51,
+   "seg_row": 332050,
+   "c0": 471503,
+   "g0": 471596,
+   "t0_ns": 37938799911398,
+   "split_replace": false
+  },
+  {
+   "real_id": 52,
+   "seg_row": 338691,
+   "c0": 477790,
+   "g0": 477884,
+   "t0_ns": 38027866159122,
+   "split_replace": false
+  },
+  {
+   "real_id": 53,
+   "seg_row": 345332,
+   "c0": 484026,
+   "g0": 484124,
+   "t0_ns": 38095137309644,
+   "split_replace": false
+  },
+  {
+   "real_id": 54,
+   "seg_row": 351973,
+   "c0": 490264,
+   "g0": 490357,
+   "t0_ns": 38167643988148,
+   "split_replace": false
+  },
+  {
+   "real_id": 55,
+   "seg_row": 358614,
+   "c0": 496466,
+   "g0": 496559,
+   "t0_ns": 38244398970108,
+   "split_replace": false
+  },
+  {
+   "real_id": 56,
+   "seg_row": 365255,
+   "c0": 502651,
+   "g0": 502744,
+   "t0_ns": 38325342452905,
+   "split_replace": true
+  },
+  {
+   "real_id": 57,
+   "seg_row": 371896,
+   "c0": 508883,
+   "g0": 508978,
+   "t0_ns": 38398722175409,
+   "split_replace": false
+  },
+  {
+   "real_id": 58,
+   "seg_row": 378537,
+   "c0": 515139,
+   "g0": 515226,
+   "t0_ns": 38483152156073,
+   "split_replace": false
+  },
+  {
+   "real_id": 59,
+   "seg_row": 385178,
+   "c0": 521320,
+   "g0": 521416,
+   "t0_ns": 38553133161972,
+   "split_replace": false
+  },
+  {
+   "real_id": 60,
+   "seg_row": 391819,
+   "c0": 527558,
+   "g0": 527655,
+   "t0_ns": 38637601895017,
+   "split_replace": false
+  },
+  {
+   "real_id": 61,
+   "seg_row": 398460,
+   "c0": 533803,
+   "g0": 533898,
+   "t0_ns": 38745903829335,
+   "split_replace": false
+  },
+  {
+   "real_id": 62,
+   "seg_row": 405101,
+   "c0": 540079,
+   "g0": 540172,
+   "t0_ns": 38855217426745,
+   "split_replace": false
+  },
+  {
+   "real_id": 63,
+   "seg_row": 411742,
+   "c0": 546358,
+   "g0": 546457,
+   "t0_ns": 38969202817017,
+   "split_replace": false
+  },
+  {
+   "real_id": 64,
+   "seg_row": 418383,
+   "c0": 552626,
+   "g0": 552722,
+   "t0_ns": 39098726034770,
+   "split_replace": false
+  },
+  {
+   "real_id": 65,
+   "seg_row": 425024,
+   "c0": 558912,
+   "g0": 559009,
+   "t0_ns": 39220207346445,
+   "split_replace": false
+  },
+  {
+   "real_id": 66,
+   "seg_row": 431665,
+   "c0": 565147,
+   "g0": 565242,
+   "t0_ns": 39339784947403,
+   "split_replace": false
+  },
+  {
+   "real_id": 67,
+   "seg_row": 438306,
+   "c0": 571378,
+   "g0": 571468,
+   "t0_ns": 39433944265558,
+   "split_replace": false
+  },
+  {
+   "real_id": 68,
+   "seg_row": 444947,
+   "c0": 577554,
+   "g0": 577649,
+   "t0_ns": 39534067397926,
+   "split_replace": false
+  },
+  {
+   "real_id": 69,
+   "seg_row": 451588,
+   "c0": 583806,
+   "g0": 583902,
+   "t0_ns": 39633526711815,
+   "split_replace": false
+  },
+  {
+   "real_id": 70,
+   "seg_row": 458229,
+   "c0": 590056,
+   "g0": 590147,
+   "t0_ns": 39735472910896,
+   "split_replace": false
+  },
+  {
+   "real_id": 71,
+   "seg_row": 464870,
+   "c0": 596267,
+   "g0": 596364,
+   "t0_ns": 39823508933161,
+   "split_replace": false
+  },
+  {
+   "real_id": 72,
+   "seg_row": 471511,
+   "c0": 602464,
+   "g0": 602559,
+   "t0_ns": 39921067734951,
+   "split_replace": false
+  },
+  {
+   "real_id": 73,
+   "seg_row": 478152,
+   "c0": 608667,
+   "g0": 608759,
+   "t0_ns": 39998799674272,
+   "split_replace": false
+  },
+  {
+   "real_id": 74,
+   "seg_row": 484793,
+   "c0": 614878,
+   "g0": 614971,
+   "t0_ns": 40074654979160,
+   "split_replace": false
+  },
+  {
+   "real_id": 75,
+   "seg_row": 491434,
+   "c0": 621134,
+   "g0": 621228,
+   "t0_ns": 40200018855756,
+   "split_replace": false
+  },
+  {
+   "real_id": 76,
+   "seg_row": 498075,
+   "c0": 627379,
+   "g0": 627476,
+   "t0_ns": 40299575908294,
+   "split_replace": false
+  },
+  {
+   "real_id": 77,
+   "seg_row": 504716,
+   "c0": 633617,
+   "g0": 633708,
+   "t0_ns": 40385896547761,
+   "split_replace": false
+  },
+  {
+   "real_id": 78,
+   "seg_row": 511357,
+   "c0": 639770,
+   "g0": 639865,
+   "t0_ns": 40469806790573,
+   "split_replace": false
+  },
+  {
+   "real_id": 79,
+   "seg_row": 517998,
+   "c0": 645997,
+   "g0": 646087,
+   "t0_ns": 40565406121833,
+   "split_replace": false
+  },
+  {
+   "real_id": 80,
+   "seg_row": 524639,
+   "c0": 652194,
+   "g0": 652290,
+   "t0_ns": 40675143809280,
+   "split_replace": false
+  },
+  {
+   "real_id": 81,
+   "seg_row": 531280,
+   "c0": 658372,
+   "g0": 658466,
+   "t0_ns": 40772284911831,
+   "split_replace": false
+  },
+  {
+   "real_id": 82,
+   "seg_row": 537921,
+   "c0": 664546,
+   "g0": 664640,
+   "t0_ns": 40859425720531,
+   "split_replace": false
+  },
+  {
+   "real_id": 83,
+   "seg_row": 544562,
+   "c0": 670731,
+   "g0": 670823,
+   "t0_ns": 40944281715888,
+   "split_replace": false
+  },
+  {
+   "real_id": 84,
+   "seg_row": 551203,
+   "c0": 676945,
+   "g0": 677042,
+   "t0_ns": 41022949701420,
+   "split_replace": false
+  },
+  {
+   "real_id": 85,
+   "seg_row": 557844,
+   "c0": 683192,
+   "g0": 683288,
+   "t0_ns": 41131456962074,
+   "split_replace": false
+  },
+  {
+   "real_id": 86,
+   "seg_row": 564485,
+   "c0": 689470,
+   "g0": 689566,
+   "t0_ns": 41237606294735,
+   "split_replace": false
+  },
+  {
+   "real_id": 87,
+   "seg_row": 571126,
+   "c0": 695760,
+   "g0": 695856,
+   "t0_ns": 41343023690890,
+   "split_replace": false
+  },
+  {
+   "real_id": 88,
+   "seg_row": 577767,
+   "c0": 701987,
+   "g0": 702078,
+   "t0_ns": 41437919623786,
+   "split_replace": false
+  },
+  {
+   "real_id": 89,
+   "seg_row": 584408,
+   "c0": 708226,
+   "g0": 708318,
+   "t0_ns": 41543137804391,
+   "split_replace": false
+  },
+  {
+   "real_id": 90,
+   "seg_row": 591049,
+   "c0": 714495,
+   "g0": 714588,
+   "t0_ns": 41645151375776,
+   "split_replace": false
+  },
+  {
+   "real_id": 91,
+   "seg_row": 597690,
+   "c0": 720714,
+   "g0": 720808,
+   "t0_ns": 41718343747972,
+   "split_replace": false
+  },
+  {
+   "real_id": 92,
+   "seg_row": 604331,
+   "c0": 726913,
+   "g0": 727007,
+   "t0_ns": 41824048701177,
+   "split_replace": false
+  },
+  {
+   "real_id": 93,
+   "seg_row": 610972,
+   "c0": 733144,
+   "g0": 733234,
+   "t0_ns": 41928080419937,
+   "split_replace": false
+  },
+  {
+   "real_id": 94,
+   "seg_row": 617613,
+   "c0": 739392,
+   "g0": 739489,
+   "t0_ns": 42060151247284,
+   "split_replace": false
+  },
+  {
+   "real_id": 95,
+   "seg_row": 624254,
+   "c0": 745628,
+   "g0": 745723,
+   "t0_ns": 42187299764384,
+   "split_replace": false
+  },
+  {
+   "real_id": 96,
+   "seg_row": 630895,
+   "c0": 751859,
+   "g0": 751958,
+   "t0_ns": 42286780270569,
+   "split_replace": false
+  },
+  {
+   "real_id": 97,
+   "seg_row": 637536,
+   "c0": 758082,
+   "g0": 758174,
+   "t0_ns": 42344763764230,
+   "split_replace": false
+  },
+  {
+   "real_id": 98,
+   "seg_row": 644177,
+   "c0": 764306,
+   "g0": 764402,
+   "t0_ns": 42433690813301,
+   "split_replace": false
+  },
+  {
+   "real_id": 99,
+   "seg_row": 650818,
+   "c0": 770548,
+   "g0": 770641,
+   "t0_ns": 42558063392000,
+   "split_replace": false
+  },
+  {
+   "real_id": 100,
+   "seg_row": 657459,
+   "c0": 776788,
+   "g0": 776882,
+   "t0_ns": 42680824768531,
+   "split_replace": false
+  },
+  {
+   "real_id": 101,
+   "seg_row": 664100,
+   "c0": 782999,
+   "g0": 783091,
+   "t0_ns": 42810965657962,
+   "split_replace": false
+  },
+  {
+   "real_id": 102,
+   "seg_row": 670741,
+   "c0": 789201,
+   "g0": 789297,
+   "t0_ns": 42908844629758,
+   "split_replace": false
+  },
+  {
+   "real_id": 103,
+   "seg_row": 677382,
+   "c0": 795405,
+   "g0": 795501,
+   "t0_ns": 43032079440389,
+   "split_replace": false
+  },
+  {
+   "real_id": 104,
+   "seg_row": 684023,
+   "c0": 801637,
+   "g0": 801728,
+   "t0_ns": 43132577755183,
+   "split_replace": false
+  },
+  {
+   "real_id": 105,
+   "seg_row": 690664,
+   "c0": 807903,
+   "g0": 807997,
+   "t0_ns": 43256683569328,
+   "split_replace": false
+  },
+  {
+   "real_id": 106,
+   "seg_row": 697305,
+   "c0": 814127,
+   "g0": 814216,
+   "t0_ns": 43381267319241,
+   "split_replace": false
+  },
+  {
+   "real_id": 107,
+   "seg_row": 703946,
+   "c0": 820293,
+   "g0": 820389,
+   "t0_ns": 43452642536441,
+   "split_replace": false
+  },
+  {
+   "real_id": 108,
+   "seg_row": 710587,
+   "c0": 826477,
+   "g0": 826572,
+   "t0_ns": 43542744180258,
+   "split_replace": false
+  },
+  {
+   "real_id": 109,
+   "seg_row": 717228,
+   "c0": 832661,
+   "g0": 832751,
+   "t0_ns": 43627881508526,
+   "split_replace": false
+  },
+  {
+   "real_id": 110,
+   "seg_row": 723869,
+   "c0": 838808,
+   "g0": 838900,
+   "t0_ns": 43722273939397,
+   "split_replace": false
+  },
+  {
+   "real_id": 111,
+   "seg_row": 730510,
+   "c0": 845048,
+   "g0": 845136,
+   "t0_ns": 43828076584823,
+   "split_replace": true
+  },
+  {
+   "real_id": 112,
+   "seg_row": 737151,
+   "c0": 851354,
+   "g0": 851453,
+   "t0_ns": 43970645549017,
+   "split_replace": false
+  },
+  {
+   "real_id": 113,
+   "seg_row": 743792,
+   "c0": 857648,
+   "g0": 857742,
+   "t0_ns": 44123320599558,
+   "split_replace": false
+  },
+  {
+   "real_id": 114,
+   "seg_row": 750433,
+   "c0": 863872,
+   "g0": 863970,
+   "t0_ns": 44225426286470,
+   "split_replace": false
+  },
+  {
+   "real_id": 115,
+   "seg_row": 757074,
+   "c0": 870148,
+   "g0": 870241,
+   "t0_ns": 44347630880619,
+   "split_replace": false
+  },
+  {
+   "real_id": 116,
+   "seg_row": 763715,
+   "c0": 876395,
+   "g0": 876492,
+   "t0_ns": 44453169327377,
+   "split_replace": false
+  },
+  {
+   "real_id": 117,
+   "seg_row": 770356,
+   "c0": 882660,
+   "g0": 882743,
+   "t0_ns": 44593426001299,
+   "split_replace": false
+  },
+  {
+   "real_id": 118,
+   "seg_row": 776997,
+   "c0": 888930,
+   "g0": 889024,
+   "t0_ns": 44748079251601,
+   "split_replace": false
+  },
+  {
+   "real_id": 119,
+   "seg_row": 783638,
+   "c0": 895169,
+   "g0": 895268,
+   "t0_ns": 44865662285476,
+   "split_replace": false
+  },
+  {
+   "real_id": 120,
+   "seg_row": 790279,
+   "c0": 901490,
+   "g0": 901580,
+   "t0_ns": 45028450984407,
+   "split_replace": false
+  },
+  {
+   "real_id": 121,
+   "seg_row": 796920,
+   "c0": 907747,
+   "g0": 907841,
+   "t0_ns": 45160551761509,
+   "split_replace": false
+  },
+  {
+   "real_id": 122,
+   "seg_row": 803561,
+   "c0": 913980,
+   "g0": 914075,
+   "t0_ns": 45297340279517,
+   "split_replace": false
+  },
+  {
+   "real_id": 123,
+   "seg_row": 810202,
+   "c0": 920231,
+   "g0": 920324,
+   "t0_ns": 45441677221931,
+   "split_replace": false
+  },
+  {
+   "real_id": 124,
+   "seg_row": 816843,
+   "c0": 926470,
+   "g0": 926561,
+   "t0_ns": 45575796598082,
+   "split_replace": false
+  },
+  {
+   "real_id": 125,
+   "seg_row": 823484,
+   "c0": 932786,
+   "g0": 932877,
+   "t0_ns": 45748511536475,
+   "split_replace": false
+  },
+  {
+   "real_id": 126,
+   "seg_row": 830125,
+   "c0": 939028,
+   "g0": 939122,
+   "t0_ns": 45880643356399,
+   "split_replace": false
+  },
+  {
+   "real_id": 127,
+   "seg_row": 836766,
+   "c0": 945286,
+   "g0": 945379,
+   "t0_ns": 46011087310851,
+   "split_replace": false
+  },
+  {
+   "real_id": 128,
+   "seg_row": 843407,
+   "c0": 951551,
+   "g0": 951645,
+   "t0_ns": 46152587331975,
+   "split_replace": false
+  },
+  {
+   "real_id": 129,
+   "seg_row": 850048,
+   "c0": 957799,
+   "g0": 957895,
+   "t0_ns": 46271910116719,
+   "split_replace": false
+  },
+  {
+   "real_id": 130,
+   "seg_row": 856689,
+   "c0": 964054,
+   "g0": 964153,
+   "t0_ns": 46429054930002,
+   "split_replace": false
+  },
+  {
+   "real_id": 131,
+   "seg_row": 863330,
+   "c0": 970312,
+   "g0": 970408,
+   "t0_ns": 46561868157264,
+   "split_replace": false
+  },
+  {
+   "real_id": 132,
+   "seg_row": 869971,
+   "c0": 976534,
+   "g0": 976629,
+   "t0_ns": 46684822353155,
+   "split_replace": false
+  },
+  {
+   "real_id": 133,
+   "seg_row": 876612,
+   "c0": 982796,
+   "g0": 982893,
+   "t0_ns": 46845395431675,
+   "split_replace": false
+  },
+  {
+   "real_id": 134,
+   "seg_row": 883253,
+   "c0": 989063,
+   "g0": 989155,
+   "t0_ns": 47008965173372,
+   "split_replace": false
+  },
+  {
+   "real_id": 135,
+   "seg_row": 889894,
+   "c0": 995295,
+   "g0": 995387,
+   "t0_ns": 47102440110545,
+   "split_replace": false
+  },
+  {
+   "real_id": 136,
+   "seg_row": 896535,
+   "c0": 1001546,
+   "g0": 1001645,
+   "t0_ns": 47243467334402,
+   "split_replace": false
+  },
+  {
+   "real_id": 137,
+   "seg_row": 903176,
+   "c0": 1007862,
+   "g0": 1007953,
+   "t0_ns": 47398882130182,
+   "split_replace": false
+  },
+  {
+   "real_id": 138,
+   "seg_row": 909817,
+   "c0": 1014070,
+   "g0": 1014164,
+   "t0_ns": 47530982743744,
+   "split_replace": false
+  },
+  {
+   "real_id": 139,
+   "seg_row": 916458,
+   "c0": 1020412,
+   "g0": 1020509,
+   "t0_ns": 47724818049739,
+   "split_replace": false
+  },
+  {
+   "real_id": 140,
+   "seg_row": 923099,
+   "c0": 1026744,
+   "g0": 1026835,
+   "t0_ns": 47869523298923,
+   "split_replace": false
+  },
+  {
+   "real_id": 141,
+   "seg_row": 929740,
+   "c0": 1033037,
+   "g0": 1033131,
+   "t0_ns": 47991034042179,
+   "split_replace": false
+  },
+  {
+   "real_id": 142,
+   "seg_row": 936381,
+   "c0": 1039325,
+   "g0": 1039418,
+   "t0_ns": 48158400176901,
+   "split_replace": false
+  },
+  {
+   "real_id": 143,
+   "seg_row": 943022,
+   "c0": 1045579,
+   "g0": 1045673,
+   "t0_ns": 48324730603474,
+   "split_replace": false
+  },
+  {
+   "real_id": 144,
+   "seg_row": 949663,
+   "c0": 1051901,
+   "g0": 1051996,
+   "t0_ns": 48482697801059,
+   "split_replace": false
+  },
+  {
+   "real_id": 145,
+   "seg_row": 956304,
+   "c0": 1058153,
+   "g0": 1058246,
+   "t0_ns": 48615134016741,
+   "split_replace": false
+  },
+  {
+   "real_id": 146,
+   "seg_row": 962945,
+   "c0": 1064441,
+   "g0": 1064536,
+   "t0_ns": 48758137639358,
+   "split_replace": false
+  },
+  {
+   "real_id": 147,
+   "seg_row": 969586,
+   "c0": 1070764,
+   "g0": 1070850,
+   "t0_ns": 48960000413241,
+   "split_replace": false
+  },
+  {
+   "real_id": 148,
+   "seg_row": 976227,
+   "c0": 1076983,
+   "g0": 1077076,
+   "t0_ns": 49049785739496,
+   "split_replace": false
+  },
+  {
+   "real_id": 149,
+   "seg_row": 982868,
+   "c0": 1083203,
+   "g0": 1083297,
+   "t0_ns": 49168391572751,
+   "split_replace": false
+  },
+  {
+   "real_id": 150,
+   "seg_row": 989509,
+   "c0": 1089412,
+   "g0": 1089506,
+   "t0_ns": 49287810676143,
+   "split_replace": false
+  },
+  {
+   "real_id": 151,
+   "seg_row": 996150,
+   "c0": 1095648,
+   "g0": 1095744,
+   "t0_ns": 49457968175025,
+   "split_replace": false
+  },
+  {
+   "real_id": 152,
+   "seg_row": 1002791,
+   "c0": 1101887,
+   "g0": 1101979,
+   "t0_ns": 49638547136846,
+   "split_replace": false
+  },
+  {
+   "real_id": 153,
+   "seg_row": 1009432,
+   "c0": 1108115,
+   "g0": 1108209,
+   "t0_ns": 49780122968169,
+   "split_replace": false
+  },
+  {
+   "real_id": 154,
+   "seg_row": 1016073,
+   "c0": 1114366,
+   "g0": 1114457,
+   "t0_ns": 49926959951343,
+   "split_replace": false
+  },
+  {
+   "real_id": 155,
+   "seg_row": 1022714,
+   "c0": 1120645,
+   "g0": 1120741,
+   "t0_ns": 50089366227926,
+   "split_replace": false
+  },
+  {
+   "real_id": 156,
+   "seg_row": 1029355,
+   "c0": 1126926,
+   "g0": 1127017,
+   "t0_ns": 50243623003990,
+   "split_replace": false
+  },
+  {
+   "real_id": 157,
+   "seg_row": 1035996,
+   "c0": 1133206,
+   "g0": 1133300,
+   "t0_ns": 50402883720011,
+   "split_replace": false
+  },
+  {
+   "real_id": 158,
+   "seg_row": 1042637,
+   "c0": 1139478,
+   "g0": 1139570,
+   "t0_ns": 50514992474003,
+   "split_replace": false
+  },
+  {
+   "real_id": 159,
+   "seg_row": 1049278,
+   "c0": 1145770,
+   "g0": 1145867,
+   "t0_ns": 50607869568089,
+   "split_replace": false
+  },
+  {
+   "real_id": 160,
+   "seg_row": 1055919,
+   "c0": 1152032,
+   "g0": 1152124,
+   "t0_ns": 50730676573869,
+   "split_replace": false
+  },
+  {
+   "real_id": 161,
+   "seg_row": 1062560,
+   "c0": 1158305,
+   "g0": 1158400,
+   "t0_ns": 50887055707792,
+   "split_replace": false
+  },
+  {
+   "real_id": 162,
+   "seg_row": 1069201,
+   "c0": 1164599,
+   "g0": 1164694,
+   "t0_ns": 51044263755666,
+   "split_replace": false
+  },
+  {
+   "real_id": 163,
+   "seg_row": 1075842,
+   "c0": 1170879,
+   "g0": 1170971,
+   "t0_ns": 51224963351783,
+   "split_replace": false
+  },
+  {
+   "real_id": 164,
+   "seg_row": 1082483,
+   "c0": 1177156,
+   "g0": 1177251,
+   "t0_ns": 51375942649316,
+   "split_replace": false
+  },
+  {
+   "real_id": 165,
+   "seg_row": 1089124,
+   "c0": 1183434,
+   "g0": 1183529,
+   "t0_ns": 51572437143370,
+   "split_replace": false
+  },
+  {
+   "real_id": 166,
+   "seg_row": 1095765,
+   "c0": 1189461,
+   "g0": 1189560,
+   "t0_ns": 51759873299185,
+   "split_replace": false
+  },
+  {
+   "real_id": 167,
+   "seg_row": 1102406,
+   "c0": 1195764,
+   "g0": 1195856,
+   "t0_ns": 51904936164693,
+   "split_replace": false
+  },
+  {
+   "real_id": 168,
+   "seg_row": 1109047,
+   "c0": 1202038,
+   "g0": 1202138,
+   "t0_ns": 52056372054419,
+   "split_replace": false
+  },
+  {
+   "real_id": 169,
+   "seg_row": 1115688,
+   "c0": 1208211,
+   "g0": 1208299,
+   "t0_ns": 52164295296342,
+   "split_replace": false
+  },
+  {
+   "real_id": 170,
+   "seg_row": 1122329,
+   "c0": 1214420,
+   "g0": 1214503,
+   "t0_ns": 52265543183887,
+   "split_replace": true
+  },
+  {
+   "real_id": 171,
+   "seg_row": 1128970,
+   "c0": 1220630,
+   "g0": 1220724,
+   "t0_ns": 52440409127858,
+   "split_replace": true
+  },
+  {
+   "real_id": 172,
+   "seg_row": 1135611,
+   "c0": 1226856,
+   "g0": 1226954,
+   "t0_ns": 52562076786129,
+   "split_replace": false
+  },
+  {
+   "real_id": 173,
+   "seg_row": 1142252,
+   "c0": 1233049,
+   "g0": 1233146,
+   "t0_ns": 52688525743260,
+   "split_replace": true
+  },
+  {
+   "real_id": 174,
+   "seg_row": 1148893,
+   "c0": 1239322,
+   "g0": 1239412,
+   "t0_ns": 52851410517609,
+   "split_replace": false
+  },
+  {
+   "real_id": 175,
+   "seg_row": 1155534,
+   "c0": 1245495,
+   "g0": 1245587,
+   "t0_ns": 52978942224888,
+   "split_replace": false
+  },
+  {
+   "real_id": 176,
+   "seg_row": 1162175,
+   "c0": 1251689,
+   "g0": 1251785,
+   "t0_ns": 53137854403113,
+   "split_replace": false
+  },
+  {
+   "real_id": 177,
+   "seg_row": 1168816,
+   "c0": 1257888,
+   "g0": 1257978,
+   "t0_ns": 53329244498230,
+   "split_replace": false
+  },
+  {
+   "real_id": 178,
+   "seg_row": 1175457,
+   "c0": 1263950,
+   "g0": 1264048,
+   "t0_ns": 53502907087388,
+   "split_replace": false
+  },
+  {
+   "real_id": 179,
+   "seg_row": 1182098,
+   "c0": 1270258,
+   "g0": 1270349,
+   "t0_ns": 53668368633650,
+   "split_replace": false
+  },
+  {
+   "real_id": 180,
+   "seg_row": 1188739,
+   "c0": 1276509,
+   "g0": 1276600,
+   "t0_ns": 53885229541388,
+   "split_replace": false
+  },
+  {
+   "real_id": 181,
+   "seg_row": 1195380,
+   "c0": 1282758,
+   "g0": 1282851,
+   "t0_ns": 54038801618064,
+   "split_replace": false
+  },
+  {
+   "real_id": 182,
+   "seg_row": 1202021,
+   "c0": 1289031,
+   "g0": 1289119,
+   "t0_ns": 54190035229680,
+   "split_replace": false
+  },
+  {
+   "real_id": 183,
+   "seg_row": 1208662,
+   "c0": 1295152,
+   "g0": 1295248,
+   "t0_ns": 54311509148239,
+   "split_replace": false
+  },
+  {
+   "real_id": 184,
+   "seg_row": 1215303,
+   "c0": 1301404,
+   "g0": 1301498,
+   "t0_ns": 54451366602150,
+   "split_replace": false
+  },
+  {
+   "real_id": 185,
+   "seg_row": 1221944,
+   "c0": 1307681,
+   "g0": 1307776,
+   "t0_ns": 54610038469054,
+   "split_replace": false
+  },
+  {
+   "real_id": 186,
+   "seg_row": 1228585,
+   "c0": 1313788,
+   "g0": 1313880,
+   "t0_ns": 54722403601451,
+   "split_replace": false
+  },
+  {
+   "real_id": 187,
+   "seg_row": 1235226,
+   "c0": 1320072,
+   "g0": 1320153,
+   "t0_ns": 54894944631046,
+   "split_replace": false
+  },
+  {
+   "real_id": 188,
+   "seg_row": 1241867,
+   "c0": 1326243,
+   "g0": 1326325,
+   "t0_ns": 55028540099621,
+   "split_replace": false
+  },
+  {
+   "real_id": 189,
+   "seg_row": 1248508,
+   "c0": 1332494,
+   "g0": 1332586,
+   "t0_ns": 55206180259547,
+   "split_replace": false
+  },
+  {
+   "real_id": 190,
+   "seg_row": 1255149,
+   "c0": 1338780,
+   "g0": 1338874,
+   "t0_ns": 55296449912644,
+   "split_replace": false
+  },
+  {
+   "real_id": 191,
+   "seg_row": 1261790,
+   "c0": 1344931,
+   "g0": 1345023,
+   "t0_ns": 55429635907419,
+   "split_replace": true
+  },
+  {
+   "real_id": 192,
+   "seg_row": 1268431,
+   "c0": 1351226,
+   "g0": 1351323,
+   "t0_ns": 55603530941809,
+   "split_replace": false
+  },
+  {
+   "real_id": 193,
+   "seg_row": 1275072,
+   "c0": 1357541,
+   "g0": 1357634,
+   "t0_ns": 55738636966841,
+   "split_replace": false
+  },
+  {
+   "real_id": 194,
+   "seg_row": 1281713,
+   "c0": 1363780,
+   "g0": 1363874,
+   "t0_ns": 55834398150140,
+   "split_replace": false
+  },
+  {
+   "real_id": 195,
+   "seg_row": 1288354,
+   "c0": 1370024,
+   "g0": 1370117,
+   "t0_ns": 55960807631572,
+   "split_replace": false
+  },
+  {
+   "real_id": 196,
+   "seg_row": 1294995,
+   "c0": 1376251,
+   "g0": 1376344,
+   "t0_ns": 56088306760256,
+   "split_replace": true
+  },
+  {
+   "real_id": 197,
+   "seg_row": 1301636,
+   "c0": 1382193,
+   "g0": 1382287,
+   "t0_ns": 56158864921857,
+   "split_replace": false
+  },
+  {
+   "real_id": 198,
+   "seg_row": 1308277,
+   "c0": 1388556,
+   "g0": 1388651,
+   "t0_ns": 56292328202530,
+   "split_replace": true
+  },
+  {
+   "real_id": 199,
+   "seg_row": 1314918,
+   "c0": 1394889,
+   "g0": 1394989,
+   "t0_ns": 56439938088747,
+   "split_replace": false
+  },
+  {
+   "real_id": 200,
+   "seg_row": 1321559,
+   "c0": 1401211,
+   "g0": 1401307,
+   "t0_ns": 56579044677270,
+   "split_replace": false
+  }
+ ]
+}

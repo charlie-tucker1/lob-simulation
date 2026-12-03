@@ -1,0 +1,1817 @@
+{
+ "day": "selftest",
+ "date": "2019-12-30",
+ "made": "2026-12-01 21:46:50",
+ "symbols": [
+  "INTC",
+  "CSCO",
+  "MSFT",
+  "AAPL",
+  "AMZN",
+  "BKNG",
+  "SPY",
+  "QQQ",
+  "SIRI",
+  "NIO",
+  "TLT",
+  "C",
+  "ROKU",
+  "ADBE",
+  "COG",
+  "PTON",
+  "VIAC"
+ ],
+ "absent": [],
+ "failed": {},
+ "no_windows": {},
+ "labels_scored": [
+  "ctx2048_L_5d_2p_seed0",
+  "ctx2048_L_5d_2p_seed1",
+  "ctx2048_L_5d_2p_tiltfit_seed0",
+  "ctx2048_L_5d_2p_tiltfit_seed1",
+  "ctx2048_M_5d_2p_seed0",
+  "ctx2048_M_5d_2p_seed1",
+  "ctx2048_M_5d_2p_tiltfit_seed0",
+  "ctx2048_M_5d_2p_tiltfit_seed1",
+  "data_L_panel_eqsteps_seed0",
+  "data_L_panel_eqsteps_seed1",
+  "data_L_panel_eqsteps_tiltfit_seed0",
+  "data_L_panel_eqsteps_tiltfit_seed1",
+  "dbn_L_dec3d_seed0",
+  "dbn_L_dec3d_seed1",
+  "dbn_L_dec3d_tiltfit_seed0",
+  "dbn_L_dec3d_tiltfit_seed1",
+  "dbn_L_old3d_seed0",
+  "dbn_L_old3d_seed1",
+  "dbn_L_old3d_tiltfit_seed0",
+  "dbn_L_old3d_tiltfit_seed1",
+  "ladder_H_5d_2p_seed0",
+  "ladder_H_5d_2p_seed1",
+  "ladder_H_5d_2p_tiltfit_seed0",
+  "ladder_H_5d_2p_tiltfit_seed1",
+  "ladder_L_5d_2p_seed0",
+  "ladder_L_5d_2p_seed1",
+  "ladder_L_5d_2p_tiltfit_seed0",
+  "ladder_L_5d_2p_tiltfit_seed1",
+  "ladder_M_5d_2p_seed0",
+  "ladder_M_5d_2p_seed1",
+  "ladder_M_5d_2p_tiltfit_seed0",
+  "ladder_M_5d_2p_tiltfit_seed1",
+  "ladder_XL_5d_2p_seed0",
+  "ladder_XL_5d_2p_seed1",
+  "ladder_XL_5d_2p_tiltfit_seed0",
+  "ladder_XL_5d_2p_tiltfit_seed1",
+  "ladder_XXL_5d_2p_seed0",
+  "ladder_XXL_5d_2p_seed1",
+  "ladder_XXL_5d_2p_tiltfit_seed0",
+  "ladder_XXL_5d_2p_tiltfit_seed1",
+  "real_as_generated",
+  "real_next400"
+ ],
+ "stocks": {
+  "INTC": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.055488378071616384,
+   "floor_l1_validation": 0.055488378071616384,
+   "real_as_generated_l1": 0.00024499129625713245,
+   "messages": 749489,
+   "messages_validation": 749489,
+   "rows_0945_1545": 662733,
+   "rows_0945_1545_validation": 662733,
+   "median_seconds_spanned_by_400_rows": 8.9368070255,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 59.655,
+   "messages_before_the_first_window": 59734
+  },
+  "CSCO": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.05168918987759303,
+   "floor_l1_validation": 0.05168918987759303,
+   "real_as_generated_l1": null,
+   "messages": 548014,
+   "messages_validation": 548014,
+   "rows_0945_1545": 464964,
+   "rows_0945_1545_validation": 464964,
+   "median_seconds_spanned_by_400_rows": 12.463358378999999,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 47.505,
+   "messages_before_the_first_window": 58004
+  },
+  "MSFT": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.05424170435334687,
+   "floor_l1_validation": 0.05424170435334687,
+   "real_as_generated_l1": null,
+   "messages": 1215912,
+   "messages_validation": 1215912,
+   "rows_0945_1545": 1062727,
+   "rows_0945_1545_validation": 1062727,
+   "median_seconds_spanned_by_400_rows": 6.97256939,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 157.755,
+   "messages_before_the_first_window": 100450
+  },
+  "AAPL": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.05675436369922689,
+   "floor_l1_validation": 0.05675436369922689,
+   "real_as_generated_l1": null,
+   "messages": 1512179,
+   "messages_validation": 1512179,
+   "rows_0945_1545": 1328247,
+   "rows_0945_1545_validation": 1328247,
+   "median_seconds_spanned_by_400_rows": 6.0012179385,
+   "median_spread_ticks": 3.0,
+   "median_mid_price_dollars": 290.3925,
+   "messages_before_the_first_window": 160902
+  },
+  "AMZN": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.07720281006184253,
+   "floor_l1_validation": 0.07720281006184253,
+   "real_as_generated_l1": null,
+   "messages": 524554,
+   "messages_validation": 524554,
+   "rows_0945_1545": 422201,
+   "rows_0945_1545_validation": 422201,
+   "median_seconds_spanned_by_400_rows": 19.4720099255,
+   "median_spread_ticks": 55.0,
+   "median_mid_price_dollars": 1849.18,
+   "messages_before_the_first_window": 77504
+  },
+  "BKNG": {
+   "starts": 93,
+   "starts_validation": 93,
+   "floor_l1": 0.11249788013371216,
+   "floor_l1_validation": 0.11249788013371216,
+   "real_as_generated_l1": null,
+   "messages": 74731,
+   "messages_validation": 74731,
+   "rows_0945_1545": 84371,
+   "rows_0945_1545_validation": 84371,
+   "median_seconds_spanned_by_400_rows": 87.370167934,
+   "median_spread_ticks": 151.0,
+   "median_mid_price_dollars": 2060.875,
+   "messages_before_the_first_window": 4053
+  },
+  "SPY": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.050776041323647596,
+   "floor_l1_validation": 0.050776041323647596,
+   "real_as_generated_l1": null,
+   "messages": 2132141,
+   "messages_validation": 2132141,
+   "rows_0945_1545": 1843041,
+   "rows_0945_1545_validation": 1843041,
+   "median_seconds_spanned_by_400_rows": 3.8402686925,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 321.35,
+   "messages_before_the_first_window": 218518
+  },
+  "QQQ": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.052580198349811244,
+   "floor_l1_validation": 0.052580198349811244,
+   "real_as_generated_l1": null,
+   "messages": 2373946,
+   "messages_validation": 2373946,
+   "rows_0945_1545": 1968069,
+   "rows_0945_1545_validation": 1968069,
+   "median_seconds_spanned_by_400_rows": 3.3284899405,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 212.1175,
+   "messages_before_the_first_window": 353525
+  },
+  "SIRI": {
+   "starts": 60,
+   "starts_validation": 60,
+   "floor_l1": 0.11993349187341117,
+   "floor_l1_validation": 0.11993349187341117,
+   "real_as_generated_l1": null,
+   "messages": 69941,
+   "messages_validation": 69941,
+   "rows_0945_1545": 54428,
+   "rows_0945_1545_validation": 54428,
+   "median_seconds_spanned_by_400_rows": 149.0672199915,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 7.105,
+   "messages_before_the_first_window": 6270
+  },
+  "NIO": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.05999268553538236,
+   "floor_l1_validation": 0.05999268553538236,
+   "real_as_generated_l1": null,
+   "messages": 740224,
+   "messages_validation": 740224,
+   "rows_0945_1545": 715770,
+   "rows_0945_1545_validation": 715770,
+   "median_seconds_spanned_by_400_rows": 8.8672614195,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 4.01,
+   "messages_before_the_first_window": 60731
+  },
+  "TLT": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.050469084802660574,
+   "floor_l1_validation": 0.050469084802660574,
+   "real_as_generated_l1": null,
+   "messages": 529072,
+   "messages_validation": 529072,
+   "rows_0945_1545": 487728,
+   "rows_0945_1545_validation": 487728,
+   "median_seconds_spanned_by_400_rows": 13.878123924,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 136.0525,
+   "messages_before_the_first_window": 36081
+  },
+  "C": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.04587417073938354,
+   "floor_l1_validation": 0.04587417073938354,
+   "real_as_generated_l1": null,
+   "messages": 589599,
+   "messages_validation": 589599,
+   "rows_0945_1545": 535901,
+   "rows_0945_1545_validation": 535901,
+   "median_seconds_spanned_by_400_rows": 15.486745718,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 79.945,
+   "messages_before_the_first_window": 34927
+  },
+  "ROKU": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.0712555995447703,
+   "floor_l1_validation": 0.0712555995447703,
+   "real_as_generated_l1": null,
+   "messages": 440115,
+   "messages_validation": 440115,
+   "rows_0945_1545": 397584,
+   "rows_0945_1545_validation": 397584,
+   "median_seconds_spanned_by_400_rows": 21.432818919,
+   "median_spread_ticks": 7.0,
+   "median_mid_price_dollars": 133.1575,
+   "messages_before_the_first_window": 43520
+  },
+  "ADBE": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.06050473674556486,
+   "floor_l1_validation": 0.06050473674556486,
+   "real_as_generated_l1": null,
+   "messages": 277173,
+   "messages_validation": 277173,
+   "rows_0945_1545": 271732,
+   "rows_0945_1545_validation": 271732,
+   "median_seconds_spanned_by_400_rows": 28.763802994000002,
+   "median_spread_ticks": 11.0,
+   "median_mid_price_dollars": 327.6675,
+   "messages_before_the_first_window": 14302
+  },
+  "COG": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.053197605942701606,
+   "floor_l1_validation": 0.053197605942701606,
+   "real_as_generated_l1": null,
+   "messages": 207251,
+   "messages_validation": 207251,
+   "rows_0945_1545": 191523,
+   "rows_0945_1545_validation": 191523,
+   "median_seconds_spanned_by_400_rows": 42.3838871815,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 17.155,
+   "messages_before_the_first_window": 10069
+  },
+  "PTON": {
+   "starts": 132,
+   "starts_validation": 132,
+   "floor_l1": 0.07423701169849407,
+   "floor_l1_validation": 0.07423701169849407,
+   "real_as_generated_l1": null,
+   "messages": 136116,
+   "messages_validation": 136116,
+   "rows_0945_1545": 119146,
+   "rows_0945_1545_validation": 119146,
+   "median_seconds_spanned_by_400_rows": 68.832521478,
+   "median_spread_ticks": 4.0,
+   "median_mid_price_dollars": 27.605,
+   "messages_before_the_first_window": 9685
+  },
+  "VIAC": {
+   "starts": 200,
+   "starts_validation": 200,
+   "floor_l1": 0.057342866672430694,
+   "floor_l1_validation": 0.057342866672430694,
+   "real_as_generated_l1": null,
+   "messages": 245820,
+   "messages_validation": 245820,
+   "rows_0945_1545": 224234,
+   "rows_0945_1545_validation": 224234,
+   "median_seconds_spanned_by_400_rows": 37.254408726,
+   "median_spread_ticks": 1.0,
+   "median_mid_price_dollars": 41.685,
+   "messages_before_the_first_window": 11724
+  }
+ },
+ "floor_mean_l1_over_stocks": 0.06494340114268211,
+ "floor_mean_l1_over_stocks_validation": 0.06494340114268211,
+ "models": {
+  "ladder_M_5d_2p": {
+   "conditional": false,
+   "registered_tilt": 0.056,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.4771908410516867,
+     2.5096743674095867
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.4771908410516867,
+     2.5096743674095867
+    ],
+    "validation_seeds_17_stocks": [
+     2.4771908410516867,
+     2.5096743674095867
+    ],
+    "score": 2.4934326042306365,
+    "seed_gap": 0.03248352635789997,
+    "seeds_over_the_common_stocks": [
+     2.4771908410516867,
+     2.5096743674095867
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 2.0127075807623447,
+     "CSCO": 1.7052621774299836,
+     "MSFT": 2.5285675770644946,
+     "AAPL": 2.985955840250618,
+     "AMZN": 2.8701152135000783,
+     "BKNG": 1.9176873437277002,
+     "SPY": 2.632580067087206,
+     "QQQ": 2.592589578192001,
+     "SIRI": 1.6082731142936724,
+     "NIO": 2.431547528433225,
+     "TLT": 3.1186870957302677,
+     "C": 2.674828019947239,
+     "ROKU": 2.726680418403468,
+     "ADBE": 2.6482860609207814,
+     "COG": 1.9372111091928632,
+     "PTON": 2.9215179378446887,
+     "VIAC": 3.0758576091401943
+    },
+    "validation_score": 2.4934326042306365,
+    "validation_seed_gap": 0.03248352635789997,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.359065896775074,
+     2.3816242180148333
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.359065896775074,
+     2.3816242180148333
+    ],
+    "validation_seeds_17_stocks": [
+     2.359065896775074,
+     2.3816242180148333
+    ],
+    "score": 2.3703450573949536,
+    "seed_gap": 0.022558321239759316,
+    "seeds_over_the_common_stocks": [
+     2.359065896775074,
+     2.3816242180148333
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.9541775759660323,
+     "CSCO": 1.5062410009902254,
+     "MSFT": 2.1580029233612734,
+     "AAPL": 2.5462180725945855,
+     "AMZN": 2.7961476877027147,
+     "BKNG": 1.9982879241072546,
+     "SPY": 2.274503664049231,
+     "QQQ": 2.4025890972307975,
+     "SIRI": 1.6943663432881382,
+     "NIO": 2.567537001592971,
+     "TLT": 2.8759073955132424,
+     "C": 2.4633744817278944,
+     "ROKU": 2.575049217511979,
+     "ADBE": 2.584769884724807,
+     "COG": 1.9898778284825842,
+     "PTON": 2.8703650566162215,
+     "VIAC": 3.0384508202542593
+    },
+    "validation_score": 2.3703450573949536,
+    "validation_seed_gap": 0.022558321239759316,
+    "rollouts": []
+   }
+  },
+  "ladder_L_5d_2p": {
+   "conditional": false,
+   "registered_tilt": 0.044,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.2495636216990937,
+     2.23410851557176
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.2495636216990937,
+     2.23410851557176
+    ],
+    "validation_seeds_17_stocks": [
+     2.2495636216990937,
+     2.23410851557176
+    ],
+    "score": 2.241836068635427,
+    "seed_gap": 0.015455106127333806,
+    "seeds_over_the_common_stocks": [
+     2.2495636216990937,
+     2.23410851557176
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.6606196692423376,
+     "CSCO": 1.630086501769302,
+     "MSFT": 1.8191298056168406,
+     "AAPL": 2.7982549240257866,
+     "AMZN": 2.7184266814330007,
+     "BKNG": 1.8547310083556763,
+     "SPY": 2.1695967659056192,
+     "QQQ": 2.4137309966235208,
+     "SIRI": 1.3854362661288093,
+     "NIO": 2.168753178282239,
+     "TLT": 3.0044085417765487,
+     "C": 2.473774355114674,
+     "ROKU": 2.4629128172629104,
+     "ADBE": 2.475554506259648,
+     "COG": 1.8426805182156256,
+     "PTON": 2.5144646465366955,
+     "VIAC": 2.718651984253027
+    },
+    "validation_score": 2.241836068635427,
+    "validation_seed_gap": 0.015455106127333806,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.130105962288622,
+     2.134763101097203
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.130105962288622,
+     2.134763101097203
+    ],
+    "validation_seeds_17_stocks": [
+     2.130105962288622,
+     2.134763101097203
+    ],
+    "score": 2.1324345316929127,
+    "seed_gap": 0.004657138808580985,
+    "seeds_over_the_common_stocks": [
+     2.130105962288622,
+     2.134763101097203
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.6634058546889432,
+     "CSCO": 1.5352644224783105,
+     "MSFT": 1.7937205276420904,
+     "AAPL": 2.74386315220946,
+     "AMZN": 2.6133993652847844,
+     "BKNG": 1.8296095995907395,
+     "SPY": 1.9856148329088446,
+     "QQQ": 2.3362888786595972,
+     "SIRI": 1.500056302348185,
+     "NIO": 2.1508142397500225,
+     "TLT": 2.5116631635546156,
+     "C": 2.1471438989552984,
+     "ROKU": 2.396405763062117,
+     "ADBE": 2.3449776721471167,
+     "COG": 1.7244524742074587,
+     "PTON": 2.4040715487378383,
+     "VIAC": 2.5706353425540938
+    },
+    "validation_score": 2.1324345316929127,
+    "validation_seed_gap": 0.004657138808580985,
+    "rollouts": []
+   },
+   "bits_intc": {
+    "bpm": 23.4556,
+    "n": 749489,
+    "validation_bpm_stored_in_the_checkpoint": 23.4556
+   }
+  },
+  "ladder_XL_5d_2p": {
+   "conditional": false,
+   "registered_tilt": 0.069,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.3280784143282585,
+     2.367012841642258
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.3280784143282585,
+     2.367012841642258
+    ],
+    "validation_seeds_17_stocks": [
+     2.3280784143282585,
+     2.367012841642258
+    ],
+    "score": 2.3475456279852582,
+    "seed_gap": 0.03893442731399954,
+    "seeds_over_the_common_stocks": [
+     2.3280784143282585,
+     2.367012841642258
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.8373993247411171,
+     "CSCO": 1.7567113128626515,
+     "MSFT": 1.9407934441154016,
+     "AAPL": 3.187665811452714,
+     "AMZN": 2.9279576396512397,
+     "BKNG": 1.7360817398217288,
+     "SPY": 2.315416133320383,
+     "QQQ": 2.5616969932274314,
+     "SIRI": 1.5927639796803548,
+     "NIO": 1.9874412618008344,
+     "TLT": 3.1735739523509228,
+     "C": 2.4466406016799334,
+     "ROKU": 2.8604554863212988,
+     "ADBE": 2.4284138688975325,
+     "COG": 1.7987217576310166,
+     "PTON": 2.550400077954645,
+     "VIAC": 2.806142290240188
+    },
+    "validation_score": 2.3475456279852582,
+    "validation_seed_gap": 0.03893442731399954,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.1147812663258594,
+     2.117034457249981
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.1147812663258594,
+     2.117034457249981
+    ],
+    "validation_seeds_17_stocks": [
+     2.1147812663258594,
+     2.117034457249981
+    ],
+    "score": 2.11590786178792,
+    "seed_gap": 0.002253190924121462,
+    "seeds_over_the_common_stocks": [
+     2.1147812663258594,
+     2.117034457249981
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.8398307507110472,
+     "CSCO": 1.4831438334518827,
+     "MSFT": 1.8903939345839926,
+     "AAPL": 2.733807209037741,
+     "AMZN": 2.694485726436029,
+     "BKNG": 1.826985113163777,
+     "SPY": 2.0311655138795435,
+     "QQQ": 2.463637677105375,
+     "SIRI": 1.3369404097875355,
+     "NIO": 1.9664577004590642,
+     "TLT": 2.4571666665908185,
+     "C": 2.124105246737148,
+     "ROKU": 2.547785166813746,
+     "ADBE": 2.290097077116597,
+     "COG": 1.6031940217903906,
+     "PTON": 2.186301791553971,
+     "VIAC": 2.4949358111759787
+    },
+    "validation_score": 2.11590786178792,
+    "validation_seed_gap": 0.002253190924121462,
+    "rollouts": []
+   }
+  },
+  "ladder_XXL_5d_2p": {
+   "conditional": false,
+   "registered_tilt": 0.056,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.234325559912927,
+     2.2287313066759875
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.234325559912927,
+     2.2287313066759875
+    ],
+    "validation_seeds_17_stocks": [
+     2.234325559912927,
+     2.2287313066759875
+    ],
+    "score": 2.231528433294457,
+    "seed_gap": 0.005594253236939295,
+    "seeds_over_the_common_stocks": [
+     2.234325559912927,
+     2.2287313066759875
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.7192469658856966,
+     "CSCO": 1.6180254339204383,
+     "MSFT": 1.9013006943805555,
+     "AAPL": 3.017823192309824,
+     "AMZN": 2.775322111878643,
+     "BKNG": 1.784853930501507,
+     "SPY": 2.3054196111741128,
+     "QQQ": 2.3971043125595752,
+     "SIRI": 1.4819094868690332,
+     "NIO": 1.9126407716220108,
+     "TLT": 3.286014791000451,
+     "C": 2.248520826649912,
+     "ROKU": 2.5422185122603334,
+     "ADBE": 2.4224289104269983,
+     "COG": 1.6387859209509257,
+     "PTON": 2.297019564635282,
+     "VIAC": 2.5873483289804744
+    },
+    "validation_score": 2.231528433294457,
+    "validation_seed_gap": 0.005594253236939295,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.0587513170927885,
+     2.0565570455650057
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.0587513170927885,
+     2.0565570455650057
+    ],
+    "validation_seeds_17_stocks": [
+     2.0587513170927885,
+     2.0565570455650057
+    ],
+    "score": 2.057654181328897,
+    "seed_gap": 0.002194271527782732,
+    "seeds_over_the_common_stocks": [
+     2.0587513170927885,
+     2.0565570455650057
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.7923610925842297,
+     "CSCO": 1.5458904025135478,
+     "MSFT": 1.8329290292527847,
+     "AAPL": 2.7619625960946994,
+     "AMZN": 2.516277099580777,
+     "BKNG": 1.6927964391669064,
+     "SPY": 2.04709496745894,
+     "QQQ": 2.3018487071273226,
+     "SIRI": 1.3049665422833412,
+     "NIO": 1.9309802280683543,
+     "TLT": 2.498339173679901,
+     "C": 2.0558819987904275,
+     "ROKU": 2.3820165723319624,
+     "ADBE": 2.330608033868019,
+     "COG": 1.6123811896682567,
+     "PTON": 2.1031872543118872,
+     "VIAC": 2.270599755809892
+    },
+    "validation_score": 2.057654181328897,
+    "validation_seed_gap": 0.002194271527782732,
+    "rollouts": []
+   }
+  },
+  "ladder_H_5d_2p": {
+   "conditional": false,
+   "registered_tilt": 0.061,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.2757767268146467,
+     2.3104916008320906
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.2757767268146467,
+     2.3104916008320906
+    ],
+    "validation_seeds_17_stocks": [
+     2.2757767268146467,
+     2.3104916008320906
+    ],
+    "score": 2.2931341638233684,
+    "seed_gap": 0.034714874017443886,
+    "seeds_over_the_common_stocks": [
+     2.2757767268146467,
+     2.3104916008320906
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.8555590177876284,
+     "CSCO": 1.5979396694921268,
+     "MSFT": 1.980539062955418,
+     "AAPL": 3.040670003173013,
+     "AMZN": 2.762324481687645,
+     "BKNG": 1.6592288954784205,
+     "SPY": 2.420609656622643,
+     "QQQ": 2.4716868967857053,
+     "SIRI": 1.4322373637071397,
+     "NIO": 1.954900049801209,
+     "TLT": 3.060975954939056,
+     "C": 2.656303923315328,
+     "ROKU": 2.7125543650681934,
+     "ADBE": 2.6202201264952834,
+     "COG": 1.6060504742634993,
+     "PTON": 2.5202277301559337,
+     "VIAC": 2.631253113269028
+    },
+    "validation_score": 2.2931341638233684,
+    "validation_seed_gap": 0.034714874017443886,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.0783252521541744,
+     2.056996230218097
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.0783252521541744,
+     2.056996230218097
+    ],
+    "validation_seeds_17_stocks": [
+     2.0783252521541744,
+     2.056996230218097
+    ],
+    "score": 2.0676607411861356,
+    "seed_gap": 0.021329021936077552,
+    "seeds_over_the_common_stocks": [
+     2.0783252521541744,
+     2.056996230218097
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.7851266279571654,
+     "CSCO": 1.4774039765744407,
+     "MSFT": 1.843974359034961,
+     "AAPL": 2.720939421796449,
+     "AMZN": 2.5418795750094656,
+     "BKNG": 1.6727090643110167,
+     "SPY": 2.173758491500744,
+     "QQQ": 2.397689878265888,
+     "SIRI": 1.3568484179597085,
+     "NIO": 1.8692692985024602,
+     "TLT": 2.171240111035887,
+     "C": 2.2053592271768885,
+     "ROKU": 2.4620515499159064,
+     "ADBE": 2.3906654365667603,
+     "COG": 1.5946937367204224,
+     "PTON": 2.0993430825708614,
+     "VIAC": 2.38728034526528
+    },
+    "validation_score": 2.0676607411861356,
+    "validation_seed_gap": 0.021329021936077552,
+    "rollouts": []
+   }
+  },
+  "ctx2048_M_5d_2p": {
+   "conditional": false,
+   "registered_tilt": 0.05,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.2203707887840314,
+     2.2308225441360774
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.2203707887840314,
+     2.2308225441360774
+    ],
+    "validation_seeds_17_stocks": [
+     2.2203707887840314,
+     2.2308225441360774
+    ],
+    "score": 2.2255966664600546,
+    "seed_gap": 0.01045175535204601,
+    "seeds_over_the_common_stocks": [
+     2.2203707887840314,
+     2.2308225441360774
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.6100782072162554,
+     "CSCO": 1.6811040067616396,
+     "MSFT": 1.971586875749678,
+     "AAPL": 2.4180026745046588,
+     "AMZN": 2.4746640999456684,
+     "BKNG": 1.8908135909835113,
+     "SPY": 2.1969496176082197,
+     "QQQ": 2.54649309007952,
+     "SIRI": 1.6968968424816,
+     "NIO": 1.873337157608364,
+     "TLT": 2.6962672833199113,
+     "C": 2.519154423099728,
+     "ROKU": 2.6447478907939423,
+     "ADBE": 2.7722395543924065,
+     "COG": 1.6453318203247056,
+     "PTON": 2.6440870455651235,
+     "VIAC": 2.553389149385989
+    },
+    "validation_score": 2.2255966664600546,
+    "validation_seed_gap": 0.01045175535204601,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.035785742073995,
+     2.072098729255046
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.035785742073995,
+     2.072098729255046
+    ],
+    "validation_seeds_17_stocks": [
+     2.035785742073995,
+     2.072098729255046
+    ],
+    "score": 2.0539422356645205,
+    "seed_gap": 0.03631298718105125,
+    "seeds_over_the_common_stocks": [
+     2.035785742073995,
+     2.072098729255046
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.5613154899938038,
+     "CSCO": 1.5518217242348993,
+     "MSFT": 1.81595038095368,
+     "AAPL": 2.198006285226479,
+     "AMZN": 2.4869469596671308,
+     "BKNG": 1.9132788811287034,
+     "SPY": 2.0162138124737714,
+     "QQQ": 2.4548940697871364,
+     "SIRI": 1.3819128297908891,
+     "NIO": 1.9905389627785102,
+     "TLT": 2.120185562702016,
+     "C": 2.1714001194117776,
+     "ROKU": 2.4357564581831506,
+     "ADBE": 2.5779831231044428,
+     "COG": 1.6016328762336516,
+     "PTON": 2.3552279428710508,
+     "VIAC": 2.2839525277557575
+    },
+    "validation_score": 2.0539422356645205,
+    "validation_seed_gap": 0.03631298718105125,
+    "rollouts": []
+   }
+  },
+  "ctx2048_L_5d_2p": {
+   "conditional": false,
+   "registered_tilt": 0.074,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.1098194545287305,
+     2.101283104174226
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.1098194545287305,
+     2.101283104174226
+    ],
+    "validation_seeds_17_stocks": [
+     2.1098194545287305,
+     2.101283104174226
+    ],
+    "score": 2.105551279351478,
+    "seed_gap": 0.008536350354504396,
+    "seeds_over_the_common_stocks": [
+     2.1098194545287305,
+     2.101283104174226
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.6284189173421182,
+     "CSCO": 1.5323286740702544,
+     "MSFT": 1.8495605608037304,
+     "AAPL": 2.0513301348164394,
+     "AMZN": 2.70098374713279,
+     "BKNG": 1.8647522321813839,
+     "SPY": 1.9288227066124057,
+     "QQQ": 2.5121789216790145,
+     "SIRI": 1.3368731770606357,
+     "NIO": 1.6576731122066166,
+     "TLT": 2.4597533357531667,
+     "C": 2.4556611246671842,
+     "ROKU": 2.416594106786471,
+     "ADBE": 2.7205129293625987,
+     "COG": 1.6244869916537912,
+     "PTON": 2.443813271538681,
+     "VIAC": 2.6106278053078533
+    },
+    "validation_score": 2.105551279351478,
+    "validation_seed_gap": 0.008536350354504396,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     1.9869248015525254,
+     1.9787117171845439
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     1.9869248015525254,
+     1.9787117171845439
+    ],
+    "validation_seeds_17_stocks": [
+     1.9869248015525254,
+     1.9787117171845439
+    ],
+    "score": 1.9828182593685346,
+    "seed_gap": 0.008213084367981516,
+    "seeds_over_the_common_stocks": [
+     1.9869248015525254,
+     1.9787117171845439
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.5934361523849574,
+     "CSCO": 1.4544168665442894,
+     "MSFT": 1.6830945459906945,
+     "AAPL": 1.9936365062122077,
+     "AMZN": 2.574360158558731,
+     "BKNG": 1.9111907948949813,
+     "SPY": 2.025238658333382,
+     "QQQ": 2.4516311755115323,
+     "SIRI": 1.442201700962964,
+     "NIO": 1.8328032129485379,
+     "TLT": 1.859193612423297,
+     "C": 2.0637304642297902,
+     "ROKU": 2.2765913791367023,
+     "ADBE": 2.4661936255711616,
+     "COG": 1.6229165269549108,
+     "PTON": 2.205626675174572,
+     "VIAC": 2.2516483534323752
+    },
+    "validation_score": 1.9828182593685346,
+    "validation_seed_gap": 0.008213084367981516,
+    "rollouts": []
+   },
+   "bits_intc": {
+    "bpm": 23.1617,
+    "n": 749489,
+    "validation_bpm_stored_in_the_checkpoint": 23.1617
+   }
+  },
+  "data_L_panel_eqsteps": {
+   "conditional": false,
+   "registered_tilt": 0.046,
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     2.676065269262846,
+     2.6967161754575493
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.676065269262846,
+     2.6967161754575493
+    ],
+    "validation_seeds_17_stocks": [
+     2.676065269262846,
+     2.6967161754575493
+    ],
+    "score": 2.6863907223601977,
+    "seed_gap": 0.02065090619470311,
+    "seeds_over_the_common_stocks": [
+     2.676065269262846,
+     2.6967161754575493
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.8145656057283202,
+     "CSCO": 1.767948730168793,
+     "MSFT": 2.0145337956761113,
+     "AAPL": 3.2193559886681733,
+     "AMZN": 3.0195453680633353,
+     "BKNG": 2.0714298446959845,
+     "SPY": 2.409834494048776,
+     "QQQ": 2.4551887150420675,
+     "SIRI": 1.8212578959616956,
+     "NIO": 2.5527618554003553,
+     "TLT": 3.3716257692226446,
+     "C": 2.5337614055456825,
+     "ROKU": 2.7134817853958717,
+     "ADBE": 3.002510649734927,
+     "COG": 2.7245103795632923,
+     "PTON": 3.82078162339343,
+     "VIAC": 4.355548373813901
+    },
+    "validation_score": 2.6863907223601977,
+    "validation_seed_gap": 0.02065090619470311,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.529881151774605,
+     2.552529931481477
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.529881151774605,
+     2.552529931481477
+    ],
+    "validation_seeds_17_stocks": [
+     2.529881151774605,
+     2.552529931481477
+    ],
+    "score": 2.541205541628041,
+    "seed_gap": 0.02264877970687218,
+    "seeds_over_the_common_stocks": [
+     2.529881151774605,
+     2.552529931481477
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.8397810098194884,
+     "CSCO": 1.6351219495693519,
+     "MSFT": 1.8999572259141706,
+     "AAPL": 2.986393842290525,
+     "AMZN": 2.8102424579976937,
+     "BKNG": 2.041814962312281,
+     "SPY": 2.203889731360997,
+     "QQQ": 2.4462473660534836,
+     "SIRI": 1.650307432109794,
+     "NIO": 2.660858836421731,
+     "TLT": 3.0646959328912295,
+     "C": 2.328419551084938,
+     "ROKU": 2.57079051954451,
+     "ADBE": 2.7884640416533997,
+     "COG": 2.4725329801032165,
+     "PTON": 3.704077430608695,
+     "VIAC": 4.096898937941193
+    },
+    "validation_score": 2.541205541628041,
+    "validation_seed_gap": 0.02264877970687218,
+    "rollouts": []
+   }
+  },
+  "dbn_L_old3d": {
+   "conditional": false,
+   "registered_tilt": 0.049,
+   "bundle": "bundle_dbn",
+   "as_trained": {
+    "seeds": [
+     2.353002931505553,
+     2.344032960747416
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.353002931505553,
+     2.344032960747416
+    ],
+    "validation_seeds_17_stocks": [
+     2.353002931505553,
+     2.344032960747416
+    ],
+    "score": 2.348517946126485,
+    "seed_gap": 0.008969970758136991,
+    "seeds_over_the_common_stocks": [
+     2.353002931505553,
+     2.344032960747416
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.8460846965865434,
+     "CSCO": 1.6472641435097515,
+     "MSFT": 2.089063373572386,
+     "AAPL": 3.1113314807930728,
+     "AMZN": 2.6312761874513937,
+     "BKNG": 1.9879556315791609,
+     "SPY": 2.2882452496440555,
+     "QQQ": 2.1964157141180065,
+     "SIRI": 1.4882481556765441,
+     "NIO": 2.2485547194620708,
+     "TLT": 3.0591620121759346,
+     "C": 2.399546922195655,
+     "ROKU": 2.796354010131248,
+     "ADBE": 2.7298632712570865,
+     "COG": 1.799216400670949,
+     "PTON": 2.759079271063432,
+     "VIAC": 2.847143844262946
+    },
+    "validation_score": 2.348517946126485,
+    "validation_seed_gap": 0.008969970758136991,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.181883129943169,
+     2.177365140624682
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.181883129943169,
+     2.177365140624682
+    ],
+    "validation_seeds_17_stocks": [
+     2.181883129943169,
+     2.177365140624682
+    ],
+    "score": 2.179624135283926,
+    "seed_gap": 0.004517989318487015,
+    "seeds_over_the_common_stocks": [
+     2.181883129943169,
+     2.177365140624682
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.6784507014466428,
+     "CSCO": 1.5511958865183737,
+     "MSFT": 1.837430321404165,
+     "AAPL": 2.805660181973004,
+     "AMZN": 2.565122473755737,
+     "BKNG": 1.8787162821503265,
+     "SPY": 2.0110816401050204,
+     "QQQ": 2.187997384060185,
+     "SIRI": 1.5455906978594585,
+     "NIO": 2.247847166617823,
+     "TLT": 2.500961899985854,
+     "C": 2.1606230201187566,
+     "ROKU": 2.638093879889465,
+     "ADBE": 2.473125931015969,
+     "COG": 1.7275752787105259,
+     "PTON": 2.602584424994403,
+     "VIAC": 2.6415531292210233
+    },
+    "validation_score": 2.179624135283926,
+    "validation_seed_gap": 0.004517989318487015,
+    "rollouts": []
+   }
+  },
+  "dbn_L_dec3d": {
+   "conditional": false,
+   "registered_tilt": 0.045,
+   "bundle": "bundle_dbn",
+   "as_trained": {
+    "seeds": [
+     2.226985090133132,
+     2.2284077174309957
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.226985090133132,
+     2.2284077174309957
+    ],
+    "validation_seeds_17_stocks": [
+     2.226985090133132,
+     2.2284077174309957
+    ],
+    "score": 2.2276964037820637,
+    "seed_gap": 0.0014226272978636878,
+    "seeds_over_the_common_stocks": [
+     2.226985090133132,
+     2.2284077174309957
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.6304059345723232,
+     "CSCO": 1.8495454682454515,
+     "MSFT": 1.912694011229093,
+     "AAPL": 2.5203199293777363,
+     "AMZN": 2.308985398608722,
+     "BKNG": 1.7134179596826626,
+     "SPY": 2.496266218688052,
+     "QQQ": 2.400458325927893,
+     "SIRI": 1.3518958128496137,
+     "NIO": 2.2689650832335166,
+     "TLT": 2.6087888422125145,
+     "C": 2.3214789235446123,
+     "ROKU": 2.475733707846992,
+     "ADBE": 2.6889726426617173,
+     "COG": 1.7688354197061202,
+     "PTON": 2.8596432273796544,
+     "VIAC": 2.694431958528414
+    },
+    "validation_score": 2.2276964037820637,
+    "validation_seed_gap": 0.0014226272978636878,
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     2.138056864754918,
+     2.1196334827331222
+    ],
+    "stocks": [
+     17,
+     17
+    ],
+    "validation_seeds": [
+     2.138056864754918,
+     2.1196334827331222
+    ],
+    "validation_seeds_17_stocks": [
+     2.138056864754918,
+     2.1196334827331222
+    ],
+    "score": 2.12884517374402,
+    "seed_gap": 0.01842338202179583,
+    "seeds_over_the_common_stocks": [
+     2.138056864754918,
+     2.1196334827331222
+    ],
+    "stocks_in_the_score": 17,
+    "stocks_left_out": [],
+    "per_stock_floors": {
+     "INTC": 1.7253144790711912,
+     "CSCO": 1.9857669305313346,
+     "MSFT": 1.888656300506376,
+     "AAPL": 2.0995668855080476,
+     "AMZN": 2.1283795424724143,
+     "BKNG": 1.7655092651029132,
+     "SPY": 2.2105674125269936,
+     "QQQ": 2.3833637543107464,
+     "SIRI": 1.379357420857902,
+     "NIO": 2.4545724491618897,
+     "TLT": 2.236955470687409,
+     "C": 2.3058728862260214,
+     "ROKU": 2.235627560671618,
+     "ADBE": 2.5038180209848875,
+     "COG": 1.7701212674568345,
+     "PTON": 2.5769884851621168,
+     "VIAC": 2.539929822409647
+    },
+    "validation_score": 2.12884517374402,
+    "validation_seed_gap": 0.01842338202179583,
+    "rollouts": []
+   },
+   "bits_intc": {
+    "bpm": 22.957,
+    "n": 749489,
+    "validation_bpm_stored_in_the_checkpoint": 22.957
+   }
+  },
+  "std_L_c2048_dec8": {
+   "conditional": true,
+   "registered_tilt": "bucket",
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     null,
+     null
+    ],
+    "stocks": [
+     null,
+     null
+    ],
+    "validation_seeds": [
+     null,
+     null
+    ],
+    "validation_seeds_17_stocks": [
+     null,
+     null
+    ],
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     null,
+     null
+    ],
+    "stocks": [
+     null,
+     null
+    ],
+    "validation_seeds": [
+     null,
+     null
+    ],
+    "validation_seeds_17_stocks": [
+     null,
+     null
+    ],
+    "rollouts": []
+   }
+  },
+  "std_XXL_c2048_13d": {
+   "conditional": true,
+   "registered_tilt": "bucket",
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     null,
+     null
+    ],
+    "stocks": [
+     null,
+     null
+    ],
+    "validation_seeds": [
+     null,
+     null
+    ],
+    "validation_seeds_17_stocks": [
+     null,
+     null
+    ],
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     null,
+     null
+    ],
+    "stocks": [
+     null,
+     null
+    ],
+    "validation_seeds": [
+     null,
+     null
+    ],
+    "validation_seeds_17_stocks": [
+     null,
+     null
+    ],
+    "rollouts": []
+   }
+  },
+  "std_XXL_c8192_13d": {
+   "conditional": true,
+   "registered_tilt": "bucket",
+   "bundle": "bundle",
+   "as_trained": {
+    "seeds": [
+     null,
+     null
+    ],
+    "stocks": [
+     null,
+     null
+    ],
+    "validation_seeds": [
+     null,
+     null
+    ],
+    "validation_seeds_17_stocks": [
+     null,
+     null
+    ],
+    "rollouts": []
+   },
+   "repaired": {
+    "seeds": [
+     null,
+     null
+    ],
+    "stocks": [
+     null,
+     null
+    ],
+    "validation_seeds": [
+     null,
+     null
+    ],
+    "validation_seeds_17_stocks": [
+     null,
+     null
+    ],
+    "rollouts": []
+   }
+  }
+ },
+ "questions": {
+  "a_flat_across_sizes_from_31M": {
+   "as_trained": {
+    "scores": {
+     "ladder_L_5d_2p": 2.241836068635427,
+     "ladder_XL_5d_2p": 2.3475456279852582,
+     "ladder_XXL_5d_2p": 2.231528433294457,
+     "ladder_H_5d_2p": 2.2931341638233684
+    },
+    "seed_gaps": {
+     "ladder_L_5d_2p": 0.015455106127333806,
+     "ladder_XL_5d_2p": 0.03893442731399954,
+     "ladder_XXL_5d_2p": 0.005594253236939295,
+     "ladder_H_5d_2p": 0.034714874017443886
+    },
+    "range": 0.11601719469080107,
+    "stocks": 17,
+    "stocks_left_out": [],
+    "pairs_that_differ": [],
+    "largest_threshold": 0.12,
+    "smallest_threshold": 0.12,
+    "flat": true
+   },
+   "repaired": {
+    "scores": {
+     "ladder_L_5d_2p": 2.1324345316929127,
+     "ladder_XL_5d_2p": 2.11590786178792,
+     "ladder_XXL_5d_2p": 2.057654181328897,
+     "ladder_H_5d_2p": 2.0676607411861356
+    },
+    "seed_gaps": {
+     "ladder_L_5d_2p": 0.004657138808580985,
+     "ladder_XL_5d_2p": 0.002253190924121462,
+     "ladder_XXL_5d_2p": 0.002194271527782732,
+     "ladder_H_5d_2p": 0.021329021936077552
+    },
+    "range": 0.07478035036401565,
+    "stocks": 17,
+    "stocks_left_out": [],
+    "pairs_that_differ": [
+     {
+      "first": "ladder_L_5d_2p",
+      "second": "ladder_XXL_5d_2p",
+      "difference": 0.07478035036401565,
+      "threshold": 0.04,
+      "differ": true
+     },
+     {
+      "first": "ladder_L_5d_2p",
+      "second": "ladder_H_5d_2p",
+      "difference": 0.06477379050677712,
+      "threshold": 0.042658043872155105,
+      "differ": true
+     },
+     {
+      "first": "ladder_XL_5d_2p",
+      "second": "ladder_XXL_5d_2p",
+      "difference": 0.058253680459023016,
+      "threshold": 0.04,
+      "differ": true
+     },
+     {
+      "first": "ladder_XL_5d_2p",
+      "second": "ladder_H_5d_2p",
+      "difference": 0.04824712060178449,
+      "threshold": 0.042658043872155105,
+      "differ": true
+     }
+    ],
+    "largest_threshold": 0.042658043872155105,
+    "smallest_threshold": 0.04,
+    "flat": false
+   }
+  },
+  "b_window_2048_against_128": {
+   "7.6M": {
+    "as_trained": {
+     "difference": -0.2678359377705819,
+     "threshold": 0.12,
+     "differ": true,
+     "first": "ctx2048_M_5d_2p",
+     "second": "ladder_M_5d_2p",
+     "first_score": 2.2255966664600546,
+     "second_score": 2.4934326042306365,
+     "first_seed_gap": 0.01045175535204601,
+     "second_seed_gap": 0.03248352635789997,
+     "stocks": 17,
+     "stocks_left_out": [],
+     "first_is_better": true,
+     "second_is_better": false
+    },
+    "repaired": {
+     "difference": -0.3164028217304331,
+     "threshold": 0.0726259743621025,
+     "differ": true,
+     "first": "ctx2048_M_5d_2p",
+     "second": "ladder_M_5d_2p",
+     "first_score": 2.0539422356645205,
+     "second_score": 2.3703450573949536,
+     "first_seed_gap": 0.03631298718105125,
+     "second_seed_gap": 0.022558321239759316,
+     "stocks": 17,
+     "stocks_left_out": [],
+     "first_is_better": true,
+     "second_is_better": false
+    }
+   },
+   "31M": {
+    "as_trained": {
+     "difference": -0.13628478928394872,
+     "threshold": 0.12,
+     "differ": true,
+     "first": "ctx2048_L_5d_2p",
+     "second": "ladder_L_5d_2p",
+     "first_score": 2.105551279351478,
+     "second_score": 2.241836068635427,
+     "first_seed_gap": 0.008536350354504396,
+     "second_seed_gap": 0.015455106127333806,
+     "stocks": 17,
+     "stocks_left_out": [],
+     "first_is_better": true,
+     "second_is_better": false
+    },
+    "repaired": {
+     "difference": -0.14961627232437813,
+     "threshold": 0.04,
+     "differ": true,
+     "first": "ctx2048_L_5d_2p",
+     "second": "ladder_L_5d_2p",
+     "first_score": 1.9828182593685346,
+     "second_score": 2.1324345316929127,
+     "first_seed_gap": 0.008213084367981516,
+     "second_seed_gap": 0.004657138808580985,
+     "stocks": 17,
+     "stocks_left_out": [],
+     "first_is_better": true,
+     "second_is_better": false
+    }
+   }
+  },
+  "c_whole_market_against_24_stocks_31M": {
+   "as_trained": {
+    "difference": -0.4445546537247709,
+    "threshold": 0.12,
+    "differ": true,
+    "first": "ladder_L_5d_2p",
+    "second": "data_L_panel_eqsteps",
+    "first_score": 2.241836068635427,
+    "second_score": 2.6863907223601977,
+    "first_seed_gap": 0.015455106127333806,
+    "second_seed_gap": 0.02065090619470311,
+    "stocks": 17,
+    "stocks_left_out": [],
+    "first_is_better": true,
+    "second_is_better": false
+   },
+   "repaired": {
+    "difference": -0.40877100993512805,
+    "threshold": 0.04529755941374436,
+    "differ": true,
+    "first": "ladder_L_5d_2p",
+    "second": "data_L_panel_eqsteps",
+    "first_score": 2.1324345316929127,
+    "second_score": 2.541205541628041,
+    "first_seed_gap": 0.004657138808580985,
+    "second_seed_gap": 0.02264877970687218,
+    "stocks": 17,
+    "stocks_left_out": [],
+    "first_is_better": true,
+    "second_is_better": false
+   }
+  },
+  "d_december_days_against_older_days": {
+   "as_trained": {
+    "difference": -0.12082154234442122,
+    "threshold": 0.12,
+    "differ": true,
+    "first": "dbn_L_dec3d",
+    "second": "dbn_L_old3d",
+    "first_score": 2.2276964037820637,
+    "second_score": 2.348517946126485,
+    "first_seed_gap": 0.0014226272978636878,
+    "second_seed_gap": 0.008969970758136991,
+    "stocks": 17,
+    "stocks_left_out": [],
+    "first_is_better": true,
+    "second_is_better": false
+   },
+   "repaired": {
+    "difference": -0.05077896153990569,
+    "threshold": 0.04,
+    "differ": true,
+    "first": "dbn_L_dec3d",
+    "second": "dbn_L_old3d",
+    "first_score": 2.12884517374402,
+    "second_score": 2.179624135283926,
+    "first_seed_gap": 0.01842338202179583,
+    "second_seed_gap": 0.004517989318487015,
+    "stocks": 17,
+    "stocks_left_out": [],
+    "first_is_better": true,
+    "second_is_better": false
+   }
+  },
+  "e_clock_repair": {
+   "models": {
+    "ladder_M_5d_2p": {
+     "as_trained": 2.4934326042306365,
+     "repaired": 2.3703450573949536,
+     "as_trained_minus_repaired": 0.1230875468356829,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "ladder_L_5d_2p": {
+     "as_trained": 2.241836068635427,
+     "repaired": 2.1324345316929127,
+     "as_trained_minus_repaired": 0.10940153694251409,
+     "threshold": 0.12,
+     "improves_by_the_rule": false,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "ladder_XL_5d_2p": {
+     "as_trained": 2.3475456279852582,
+     "repaired": 2.11590786178792,
+     "as_trained_minus_repaired": 0.2316377661973381,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "ladder_XXL_5d_2p": {
+     "as_trained": 2.231528433294457,
+     "repaired": 2.057654181328897,
+     "as_trained_minus_repaired": 0.17387425196556006,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "ladder_H_5d_2p": {
+     "as_trained": 2.2931341638233684,
+     "repaired": 2.0676607411861356,
+     "as_trained_minus_repaired": 0.2254734226372328,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "ctx2048_M_5d_2p": {
+     "as_trained": 2.2255966664600546,
+     "repaired": 2.0539422356645205,
+     "as_trained_minus_repaired": 0.1716544307955341,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "ctx2048_L_5d_2p": {
+     "as_trained": 2.105551279351478,
+     "repaired": 1.9828182593685346,
+     "as_trained_minus_repaired": 0.1227330199829435,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "data_L_panel_eqsteps": {
+     "as_trained": 2.6863907223601977,
+     "repaired": 2.541205541628041,
+     "as_trained_minus_repaired": 0.14518518073215692,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "dbn_L_old3d": {
+     "as_trained": 2.348517946126485,
+     "repaired": 2.179624135283926,
+     "as_trained_minus_repaired": 0.16889381084255906,
+     "threshold": 0.12,
+     "improves_by_the_rule": true,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    },
+    "dbn_L_dec3d": {
+     "as_trained": 2.2276964037820637,
+     "repaired": 2.12884517374402,
+     "as_trained_minus_repaired": 0.09885123003804352,
+     "threshold": 0.12,
+     "improves_by_the_rule": false,
+     "repaired_is_lower": true,
+     "conditional": false,
+     "stocks": 17,
+     "stocks_left_out": []
+    }
+   },
+   "main_list_models": 10,
+   "improve_by_the_rule": 8,
+   "repaired_is_lower": 10,
+   "mean_as_trained_minus_repaired": 0.1570792196969565
+  }
+ },
+ "rule": {
+  "training_seed_gap": {
+   "as_trained": 0.06,
+   "repaired": 0.02
+  },
+  "text": "two models differ only if |difference| > 2 x max(sampler-seed gap of each on this day, training-seed gap)"
+ },
+ "notes": []
+}

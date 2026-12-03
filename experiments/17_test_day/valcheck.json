@@ -1,0 +1,756 @@
+{
+ "made": "2026-12-01 21:15:11",
+ "compare": {
+  "passed": true,
+  "pack_sha256_equal": true,
+  "pack_streams_equal": true,
+  "vendor_pack_sha256_equal": true,
+  "vendor_pack_streams_equal": true,
+  "starts_equal": true,
+  "windows": 3085,
+  "score_bundle_streams_equal": true,
+  "score_bundle_ref_ok": true,
+  "ref": {
+   "AAPL": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "ADBE": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "AMZN": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "BKNG": {
+    "files": 372,
+    "identical": 372,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "C": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "COG": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "CSCO": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "INTC": {
+    "files": 800,
+    "identical": 400,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 400,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "MSFT": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "NIO": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "PTON": {
+    "files": 528,
+    "identical": 528,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "QQQ": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "ROKU": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "SIRI": {
+    "files": 240,
+    "identical": 240,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "SPY": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "TLT": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   },
+   "VIAC": {
+    "files": 800,
+    "identical": 800,
+    "missing": 0,
+    "message_files_differing_in_ids_only_one_to_one": 0,
+    "differing_otherwise": 0,
+    "files_only_in_mine": 0
+   }
+  }
+ },
+ "floor_files": {
+  "INTC": {
+   "files": 400,
+   "identical": 200,
+   "mine": 400
+  },
+  "CSCO": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "MSFT": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "AAPL": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "AMZN": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "BKNG": {
+   "files": 186,
+   "identical": 186,
+   "mine": 186
+  },
+  "SPY": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "QQQ": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "SIRI": {
+   "files": 120,
+   "identical": 120,
+   "mine": 120
+  },
+  "NIO": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "TLT": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "C": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "ROKU": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "ADBE": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "COG": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  },
+  "PTON": {
+   "files": 264,
+   "identical": 264,
+   "mine": 264
+  },
+  "VIAC": {
+   "files": 400,
+   "identical": 400,
+   "mine": 400
+  }
+ },
+ "labels": {
+  "ctx2048_L_5d_2p_seed0": {
+   "stocks": 17,
+   "compared": 17,
+   "exactly_equal": 17,
+   "largest_abs_difference_l1_mean": 0.0,
+   "no_existing_score": [],
+   "floors_existing": 2.1098194545287305,
+   "floors_this_path": 2.1098194545287305,
+   "l1_mean_per_stock": {
+    "AAPL": 0.11656382252008299,
+    "ADBE": 0.16306456694876084,
+    "AMZN": 0.20467389434081923,
+    "BKNG": 0.2117115877955876,
+    "C": 0.11536710297711215,
+    "COG": 0.08630738512499829,
+    "CSCO": 0.07992268272890843,
+    "INTC": 0.08847926932603607,
+    "MSFT": 0.1019518903281594,
+    "NIO": 0.10345804344270619,
+    "PTON": 0.17869540711851162,
+    "QQQ": 0.13232212746706276,
+    "ROKU": 0.17129290706480718,
+    "SIRI": 0.166447691766688,
+    "SPY": 0.09832979504642145,
+    "TLT": 0.12528584827347505,
+    "VIAC": 0.14728409541484505
+   }
+  },
+  "ctx2048_L_5d_2p_tiltfit_seed1": {
+   "stocks": 17,
+   "compared": 17,
+   "exactly_equal": 17,
+   "largest_abs_difference_l1_mean": 0.0,
+   "no_existing_score": [],
+   "floors_existing": 1.9787117171845439,
+   "floors_this_path": 1.9787117171845439,
+   "l1_mean_per_stock": {
+    "AAPL": 0.11327164199779155,
+    "ADBE": 0.15234408862707047,
+    "AMZN": 0.19841097645398562,
+    "BKNG": 0.2177417078448121,
+    "C": 0.09088050111646748,
+    "COG": 0.08575590323261309,
+    "CSCO": 0.07502538001930038,
+    "INTC": 0.0868280199034476,
+    "MSFT": 0.09271860878471241,
+    "NIO": 0.10861690095264585,
+    "PTON": 0.16670717073026897,
+    "QQQ": 0.1305601770168128,
+    "ROKU": 0.15962716949846137,
+    "SIRI": 0.16664066424457574,
+    "SPY": 0.09903585451107257,
+    "TLT": 0.09318509018266831,
+    "VIAC": 0.1338663400775878
+   }
+  },
+  "dbn_L_dec3d_seed0": {
+   "stocks": 17,
+   "compared": 17,
+   "exactly_equal": 17,
+   "largest_abs_difference_l1_mean": 0.0,
+   "no_existing_score": [],
+   "floors_existing": 2.226985090133132,
+   "floors_this_path": 2.226985090133132,
+   "l1_mean_per_stock": {
+    "AAPL": 0.14649952353703563,
+    "ADBE": 0.1648126971639034,
+    "AMZN": 0.17425684206745903,
+    "BKNG": 0.1930143674597769,
+    "C": 0.10573857560206544,
+    "COG": 0.09373493446999277,
+    "CSCO": 0.09718669935928566,
+    "INTC": 0.08953913585038518,
+    "MSFT": 0.1037674651987575,
+    "NIO": 0.13611570035052187,
+    "PTON": 0.21838078592802831,
+    "QQQ": 0.12298400229642592,
+    "ROKU": 0.17725878974379713,
+    "SIRI": 0.15965205401800756,
+    "SPY": 0.12686931140007424,
+    "TLT": 0.1311026562369469,
+    "VIAC": 0.15150604808400156
+   }
+  },
+  "dbn_L_dec3d_tiltfit_seed1": {
+   "stocks": 17,
+   "compared": 17,
+   "exactly_equal": 17,
+   "largest_abs_difference_l1_mean": 0.0,
+   "no_existing_score": [],
+   "floors_existing": 2.1196334827331222,
+   "floors_this_path": 2.1196334827331222,
+   "l1_mean_per_stock": {
+    "AAPL": 0.11993689561067836,
+    "ADBE": 0.1512022786223563,
+    "AMZN": 0.1675237830313695,
+    "BKNG": 0.19849305158851707,
+    "C": 0.10563947290957242,
+    "COG": 0.09687584756150301,
+    "CSCO": 0.10633666343794075,
+    "INTC": 0.0927874837036243,
+    "MSFT": 0.09865750375293451,
+    "NIO": 0.14746568181933947,
+    "PTON": 0.1911945009343123,
+    "QQQ": 0.12455319431867883,
+    "ROKU": 0.15591823541177108,
+    "SIRI": 0.1576254065275513,
+    "SPY": 0.10914010829411246,
+    "TLT": 0.11441987643127054,
+    "VIAC": 0.14299421596419531
+   }
+  },
+  "ladder_L_5d_2p_seed0": {
+   "stocks": 17,
+   "compared": 17,
+   "exactly_equal": 4,
+   "largest_abs_difference_l1_mean": 0.001508271951835588,
+   "no_existing_score": [],
+   "floors_existing": 2.2495636216990937,
+   "floors_this_path": 2.245421523178058,
+   "l1_mean_per_stock": {
+    "AAPL": 0.16112947564677435,
+    "ADBE": 0.14898775273148748,
+    "AMZN": 0.20995470089185267,
+    "BKNG": 0.2123614361403251,
+    "C": 0.11036455707895311,
+    "COG": 0.09502959326614677,
+    "CSCO": 0.08869174495743944,
+    "INTC": 0.09002696805996384,
+    "MSFT": 0.09795410897721762,
+    "NIO": 0.12898352064118032,
+    "PTON": 0.1883875196538893,
+    "QQQ": 0.1251823138532275,
+    "ROKU": 0.17522119057876875,
+    "SIRI": 0.15873187416496462,
+    "SPY": 0.11454109493310577,
+    "TLT": 0.15717476688023388,
+    "VIAC": 0.15517258550912824
+   }
+  },
+  "ladder_L_5d_2p_tiltfit_seed0": {
+   "stocks": 17,
+   "compared": 17,
+   "exactly_equal": 16,
+   "largest_abs_difference_l1_mean": 0.0,
+   "no_existing_score": [],
+   "floors_existing": 2.130105962288622,
+   "floors_this_path": 2.130105962288622,
+   "l1_mean_per_stock": {
+    "AAPL": 0.1582119122271424,
+    "ADBE": 0.14057731240124233,
+    "AMZN": 0.2001196343441639,
+    "BKNG": 0.20755602715634136,
+    "C": 0.09804267130675356,
+    "COG": 0.08936077979930877,
+    "CSCO": 0.08246975934982279,
+    "INTC": 0.09272125884088048,
+    "MSFT": 0.09960942232124488,
+    "NIO": 0.12450464816501128,
+    "PTON": 0.17779699653040285,
+    "QQQ": 0.12014804299891357,
+    "ROKU": 0.16756246889812912,
+    "SIRI": 0.18129278909737206,
+    "SPY": 0.10085587316797294,
+    "TLT": 0.129901914547736,
+    "VIAC": 0.1470847776148779
+   }
+  },
+  "real_as_generated": {
+   "stocks": 17,
+   "compared": 1,
+   "exactly_equal": 1,
+   "largest_abs_difference_l1_mean": 0.0,
+   "no_existing_score": [
+    "AAPL",
+    "ADBE",
+    "AMZN",
+    "BKNG",
+    "C",
+    "COG",
+    "CSCO",
+    "MSFT",
+    "NIO",
+    "PTON",
+    "QQQ",
+    "ROKU",
+    "SIRI",
+    "SPY",
+    "TLT",
+    "VIAC"
+   ],
+   "floors_existing": null,
+   "floors_this_path": 0.003568208268054027,
+   "l1_mean_per_stock": {
+    "AAPL": 0.00023857151567578525,
+    "ADBE": 0.00022980375578515375,
+    "AMZN": 0.00023631782482789999,
+    "BKNG": 0.0005953004663938561,
+    "C": 0.00013234770025879274,
+    "COG": 8.770301984842305e-05,
+    "CSCO": 0.00031717936155803867,
+    "INTC": 0.00024499129625713245,
+    "MSFT": 0.00033931681410031634,
+    "NIO": 0.0001904975674762133,
+    "PTON": 0.00014385870800145956,
+    "QQQ": 7.970409668479481e-05,
+    "ROKU": 0.0002351309545400325,
+    "SIRI": 4.142214376925719e-05,
+    "SPY": 0.0001267675253603765,
+    "TLT": 0.00037175146046874665,
+    "VIAC": 0.00016214723023707871
+   }
+  },
+  "real_next400": {
+   "stocks": 17,
+   "compared": 17,
+   "exactly_equal": 16,
+   "largest_abs_difference_l1_mean": 0.0,
+   "no_existing_score": [],
+   "floors_existing": 1.0,
+   "floors_this_path": 1.0,
+   "l1_mean_per_stock": {
+    "AAPL": 0.05675436369922689,
+    "ADBE": 0.06050473674556486,
+    "AMZN": 0.07720281006184253,
+    "BKNG": 0.11249788013371216,
+    "C": 0.04587417073938354,
+    "COG": 0.053197605942701606,
+    "CSCO": 0.05168918987759303,
+    "INTC": 0.055488378071616384,
+    "MSFT": 0.05424170435334687,
+    "NIO": 0.05999268553538236,
+    "PTON": 0.07423701169849407,
+    "QQQ": 0.052580198349811244,
+    "ROKU": 0.0712555995447703,
+    "SIRI": 0.11993349187341117,
+    "SPY": 0.050776041323647596,
+    "TLT": 0.050469084802660574,
+    "VIAC": 0.057342866672430694
+   }
+  }
+ },
+ "rollouts": {
+  "ctx2048_L_5d_2p_seed0": {
+   "symbols": {
+    "AAPL": true,
+    "ADBE": true,
+    "AMZN": true,
+    "BKNG": true,
+    "C": true,
+    "COG": true,
+    "CSCO": true,
+    "INTC": true,
+    "MSFT": true,
+    "NIO": true,
+    "PTON": true,
+    "QQQ": true,
+    "ROKU": true,
+    "SIRI": true,
+    "SPY": true,
+    "TLT": true,
+    "VIAC": true
+   },
+   "existing_rollouts_found": true,
+   "symbols_identical": 17,
+   "symbols_compared": 17,
+   "all_identical": true
+  },
+  "ctx2048_L_5d_2p_tiltfit_seed1": {
+   "symbols": {
+    "AAPL": true,
+    "ADBE": true,
+    "AMZN": true,
+    "BKNG": true,
+    "C": true,
+    "COG": true,
+    "CSCO": true,
+    "INTC": true,
+    "MSFT": true,
+    "NIO": true,
+    "PTON": true,
+    "QQQ": true,
+    "ROKU": true,
+    "SIRI": true,
+    "SPY": true,
+    "TLT": true,
+    "VIAC": true
+   },
+   "existing_rollouts_found": true,
+   "symbols_identical": 17,
+   "symbols_compared": 17,
+   "all_identical": true
+  },
+  "dbn_L_dec3d_seed0": {
+   "symbols": {
+    "AAPL": true,
+    "ADBE": true,
+    "AMZN": true,
+    "BKNG": true,
+    "C": true,
+    "COG": true,
+    "CSCO": true,
+    "INTC": true,
+    "MSFT": true,
+    "NIO": true,
+    "PTON": true,
+    "QQQ": true,
+    "ROKU": true,
+    "SIRI": true,
+    "SPY": true,
+    "TLT": true,
+    "VIAC": true
+   },
+   "existing_rollouts_found": true,
+   "symbols_identical": 17,
+   "symbols_compared": 17,
+   "all_identical": true
+  },
+  "dbn_L_dec3d_tiltfit_seed1": {
+   "symbols": {
+    "AAPL": true,
+    "ADBE": true,
+    "AMZN": true,
+    "BKNG": true,
+    "C": true,
+    "COG": true,
+    "CSCO": true,
+    "INTC": true,
+    "MSFT": true,
+    "NIO": true,
+    "PTON": true,
+    "QQQ": true,
+    "ROKU": true,
+    "SIRI": true,
+    "SPY": true,
+    "TLT": true,
+    "VIAC": true
+   },
+   "existing_rollouts_found": true,
+   "symbols_identical": 17,
+   "symbols_compared": 17,
+   "all_identical": true
+  },
+  "ladder_L_5d_2p_seed0": {
+   "symbols": {
+    "AAPL": {
+     "rollouts": 200,
+     "rollouts_differing": 1,
+     "first_differing_message": [
+      85
+     ]
+    },
+    "ADBE": {
+     "rollouts": 200,
+     "rollouts_differing": 2,
+     "first_differing_message": [
+      25,
+      358
+     ]
+    },
+    "AMZN": {
+     "rollouts": 200,
+     "rollouts_differing": 5,
+     "first_differing_message": [
+      100,
+      16,
+      11,
+      353,
+      244
+     ]
+    },
+    "BKNG": true,
+    "C": {
+     "rollouts": 200,
+     "rollouts_differing": 1,
+     "first_differing_message": [
+      212
+     ]
+    },
+    "COG": true,
+    "CSCO": {
+     "rollouts": 200,
+     "rollouts_differing": 5,
+     "first_differing_message": [
+      138,
+      330,
+      83,
+      392,
+      34
+     ]
+    },
+    "INTC": {
+     "rollouts": 200,
+     "rollouts_differing": 1,
+     "first_differing_message": [
+      50
+     ]
+    },
+    "MSFT": {
+     "rollouts": 200,
+     "rollouts_differing": 1,
+     "first_differing_message": [
+      254
+     ]
+    },
+    "NIO": {
+     "rollouts": 200,
+     "rollouts_differing": 2,
+     "first_differing_message": [
+      343,
+      38
+     ]
+    },
+    "PTON": {
+     "rollouts": 132,
+     "rollouts_differing": 2,
+     "first_differing_message": [
+      364,
+      228
+     ]
+    },
+    "QQQ": {
+     "rollouts": 200,
+     "rollouts_differing": 7,
+     "first_differing_message": [
+      375,
+      39,
+      297,
+      316,
+      55,
+      333,
+      143
+     ]
+    },
+    "ROKU": {
+     "rollouts": 200,
+     "rollouts_differing": 5,
+     "first_differing_message": [
+      200,
+      320,
+      287,
+      370,
+      327
+     ]
+    },
+    "SIRI": {
+     "rollouts": 60,
+     "rollouts_differing": 1,
+     "first_differing_message": [
+      10
+     ]
+    },
+    "SPY": {
+     "rollouts": 200,
+     "rollouts_differing": 1,
+     "first_differing_message": [
+      363
+     ]
+    },
+    "TLT": {
+     "rollouts": 200,
+     "rollouts_differing": 1,
+     "first_differing_message": [
+      6
+     ]
+    },
+    "VIAC": true
+   },
+   "existing_rollouts_found": true,
+   "symbols_identical": 3,
+   "symbols_compared": 17,
+   "all_identical": false
+  },
+  "ladder_L_5d_2p_tiltfit_seed0": {
+   "symbols": {
+    "AAPL": true,
+    "ADBE": true,
+    "AMZN": true,
+    "BKNG": true,
+    "C": true,
+    "COG": true,
+    "CSCO": true,
+    "INTC": true,
+    "MSFT": true,
+    "NIO": true,
+    "PTON": true,
+    "QQQ": true,
+    "ROKU": true,
+    "SIRI": true,
+    "SPY": true,
+    "TLT": true,
+    "VIAC": true
+   },
+   "existing_rollouts_found": true,
+   "symbols_identical": 17,
+   "symbols_compared": 17,
+   "all_identical": true
+  }
+ },
+ "bits": {
+  "ctx2048_L_5d_2p": {
+   "this_path": 23.1617,
+   "stored_in_the_checkpoint": 23.1617,
+   "n": 749489
+  },
+  "dbn_L_dec3d": {
+   "this_path": 22.957,
+   "stored_in_the_checkpoint": 22.957,
+   "n": 749489
+  },
+  "ladder_L_5d_2p": {
+   "this_path": 23.4556,
+   "stored_in_the_checkpoint": 23.4556,
+   "n": 749489
+  }
+ }
+}

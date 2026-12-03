@@ -1,0 +1,44 @@
+{
+ "M_v2c_4x_seed0": {
+  "name": "24 stocks, 7.6M",
+  "symbols": 17,
+  "ratio_by_block_of_50": [
+   0.9901,
+   0.8664,
+   0.7103,
+   0.7261,
+   0.6635,
+   0.7074,
+   0.6603,
+   0.6369
+  ]
+ },
+ "ladder_M_5d_2p_seed0": {
+  "name": "whole market, 7.6M, as trained",
+  "symbols": 17,
+  "ratio_by_block_of_50": [
+   0.7512,
+   0.4669,
+   0.2954,
+   0.2588,
+   0.2313,
+   0.2265,
+   0.2025,
+   0.1666
+  ]
+ },
+ "ladder_M_5d_2p_tiltfit_seed0": {
+  "name": "whole market, 7.6M, clock repaired",
+  "symbols": 17,
+  "ratio_by_block_of_50": [
+   1.3725,
+   1.3329,
+   1.1922,
+   1.2531,
+   1.3405,
+   1.3023,
+   1.3463,
+   1.334
+  ]
+ }
+}

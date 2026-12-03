@@ -1,0 +1,6 @@
+std_L_c2048_dec8: checkpoint None, clock fit None (UTC); limit 2026-12-02T12:00:00 UTC: does NOT qualify
+std_XXL_c2048_13d: checkpoint None, clock fit None (UTC); limit 2026-12-02T12:00:00 UTC: does NOT qualify
+std_XXL_c8192_13d: checkpoint None, clock fit None (UTC); limit 2026-12-02T12:00:00 UTC: does NOT qualify
+std_L_c2048_dec8: checkpoint 2026-12-02T03:32:53.961000+00:00, clock fit 2026-12-02T03:43:25.298000+00:00 (UTC); limit 2026-12-02T12:00:00 UTC: QUALIFIES
+std_XXL_c2048_13d: checkpoint None, clock fit None (UTC); limit 2026-12-02T12:00:00 UTC: does NOT qualify
+std_XXL_c8192_13d: checkpoint None, clock fit None (UTC); limit 2026-12-02T12:00:00 UTC: does NOT qualify

@@ -1,0 +1,262 @@
+{
+  "run": "fm5b",
+  "exploratory": "EXPLORATORY: added 2026-12-01 after the registered analysis; enters no registered correlation",
+  "config": {
+    "train_dates": [
+      "2019-07-30",
+      "2019-08-30",
+      "2019-10-30"
+    ],
+    "val_date": "2019-12-30",
+    "ctx_msgs": 100,
+    "steps": 4000,
+    "ckpt_every": 800,
+    "lr": 0.0003,
+    "warmup": 500,
+    "batch": 32,
+    "seed": 20261031,
+    "run": "fm5b",
+    "repeats": 8,
+    "flow_weight": 1.0,
+    "offset_atoms": "",
+    "size_atoms": "100,200,300,400,500,600,700,800,900,1000",
+    "dt_atoms": "0",
+    "offset_dequant": 1.0,
+    "head_width": 512,
+    "head_blocks": 4,
+    "fourier": 4,
+    "eval_euler": [
+      8,
+      16,
+      32
+    ],
+    "build_only": false
+  },
+  "git_sha": "9dc783a6e7e103d3f67f6b4669cf83476a0fb65e",
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "n_params": {
+    "backbone_non_embedding": 4739072,
+    "embeddings": 155904,
+    "class_head": 45232,
+    "flow_head": 3611139
+  },
+  "model_config": {
+    "vocab": 69,
+    "factor_sizes": [
+      4,
+      2,
+      1,
+      11,
+      2
+    ],
+    "d": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn": 1024,
+    "max_len": 540,
+    "head_width": 512,
+    "head_blocks": 4,
+    "fourier": 4
+  },
+  "codec": {
+    "K": 15,
+    "atoms": [
+      [],
+      [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000
+      ],
+      [
+        0
+      ]
+    ],
+    "mean": [
+      1.2742749527807533,
+      4.369653140529672,
+      12.083954458746808
+    ],
+    "std": [
+      2.3227644826590783,
+      1.6256508773145697,
+      3.8731396275787273
+    ],
+    "size_max": 24000,
+    "dt_max": 7136299182,
+    "offset_dequant": 1.0
+  },
+  "n_classes": 176,
+  "atom_share_train": {
+    "offset": 0.0,
+    "size": 0.8971958442393762,
+    "dt": 0.05793989690997937
+  },
+  "vocab": 69,
+  "dataset_files": {
+    "tokens-2019-07-30.npy": "2c6a81a4f16a75cc2fd20dc38b66e96f5a648236204bbbef3a10a2d40a6b4ca9",
+    "prefix-2019-07-30.npy": "8151b6a344ecbd3ab5504b03e2717a5498dd9978666b2e8bc8fc4a3d97d6abc9",
+    "keep-2019-07-30.npy": "2705495a5ddb23eab103db318ce305b72ec9cb90670e2d3009e6a11d6ee6e576",
+    "tokens-2019-08-30.npy": "ad6397aab71b527771af022a43e4c01c386712e34fb05c8f98ddc73594838a2e",
+    "prefix-2019-08-30.npy": "c985663059459815e38feade00a522d365ed44dc38eb80a48d7ffb9b1dc15985",
+    "keep-2019-08-30.npy": "f221ed1cb5f22a395d9a5821c9da8ce586941143f57d0757305df94088cdad78",
+    "tokens-2019-10-30.npy": "29e71d40e0a5d04366e20ce25c90c127341a481f3f378d2c219bdb5d68fa029c",
+    "prefix-2019-10-30.npy": "1cdbda96666903545a1e53514fc95bdedb495de1e2fd82a3b9a187004709df1c",
+    "keep-2019-10-30.npy": "7b43d8ec668d56e7edbd7ace2c7908bf575ecd0a05769d528403f6faba2ed842",
+    "tokens-2019-12-30.npy": "4f1b8bc2f59635e439795b474e483bb6bd86766c5c790cd7d0b53b94682c716f",
+    "prefix-2019-12-30.npy": "11e7842bc32be42eb629b14e56c29f16d7121f2446409568fa0db52e11f41ac3",
+    "keep-2019-12-30.npy": "5289d92dd308f57ce01601b54afd91c23b7a739b3f8215f39bfa03f5b1f40a6b",
+    "tokens-2020-01-30.npy": "be7ba0af3979aa3899f323b653ad5a7c82ced342eaf639f5170487131d48c4cc",
+    "prefix-2020-01-30.npy": "2d68a58f28f2bb5630f65215a15c76104aed52efb89c16d97458ff214b5c868f",
+    "keep-2020-01-30.npy": "4b24cbaf15459e2879576d898527d5080dfc3ffc46b7d0ce014585fb64f790e3",
+    "bins.pkl": "337b910c5e33443adcc9f30d2011f4d49b8af218490bda0a887fd111854e0359"
+  },
+  "exact_files": {
+    "exact-2019-07-30.npy": "69a989024c754bdc1f8c19c32f9523058cc5a5d6664aa038cca3da35ff899fe4",
+    "exact-2019-08-30.npy": "b9159d2196240630eb56da70d5b77afd9ccb758b2d80df9d7a285c3238779c14",
+    "exact-2019-10-30.npy": "e4b6919433677105cebf860450a524b943757c99e4239ff2dbd6413b391d865c",
+    "exact-2019-12-30.npy": "c0f962199c8398ef1b0cb8fe9f7c3fc8f10f606e981dcf7c4154c79fcf481999"
+  },
+  "train_windows_available": 2238523,
+  "checkpoints": {
+    "800": {
+      "path": "results/train/fm5b/ckpt-800.pt",
+      "sha256": "ad893f3e62d9853e92cb5ee54caf95daa4c4663d8bfdda066f868bfb3b36ee26",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 2.5398614990234374,
+        "type_side_nll_nats": 1.251692529296875,
+        "flow_loss": 2.500347077846527
+      },
+      "train_loss": 4.737947463989258,
+      "train_class": 2.6672089099884033,
+      "train_flow": 2.0707385540008545
+    },
+    "1600": {
+      "path": "results/train/fm5b/ckpt-1600.pt",
+      "sha256": "ee97a51ba6b84b33c124b9f3908bbb120453f0c81a75fe0d0bb20abc67ed5bf4",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 2.3935547607421874,
+        "type_side_nll_nats": 1.1608848510742187,
+        "flow_loss": 2.1946443617343903
+      },
+      "train_loss": 4.011270046234131,
+      "train_class": 2.284456729888916,
+      "train_flow": 1.7268131971359253
+    },
+    "2400": {
+      "path": "results/train/fm5b/ckpt-2400.pt",
+      "sha256": "4f36e02bd02a94c55678b189321e25490bdd57ccc15928e331f5282eac5f3be1",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 2.339445654296875,
+        "type_side_nll_nats": 1.1495534057617187,
+        "flow_loss": 2.1629697382450104
+      },
+      "train_loss": 4.000826835632324,
+      "train_class": 2.268784523010254,
+      "train_flow": 1.7320423126220703
+    },
+    "3200": {
+      "path": "results/train/fm5b/ckpt-3200.pt",
+      "sha256": "399e1090d1552caa498db09291bc35096a578c9679891d01a1b9b2f1d0d5fcdd",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 2.3303279052734376,
+        "type_side_nll_nats": 1.1327527709960938,
+        "flow_loss": 2.1331777423620224
+      },
+      "train_loss": 4.163107872009277,
+      "train_class": 2.3124663829803467,
+      "train_flow": 1.8506417274475098
+    },
+    "4000": {
+      "path": "results/train/fm5b/ckpt-4000.pt",
+      "sha256": "49703f53b64245a9fe67b86cb3c00d8af6ad8868fec413785c1c281a636fb429",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 2.31751357421875,
+        "type_side_nll_nats": 1.1250563720703124,
+        "flow_loss": 2.101046934723854,
+        "one_step": {
+          "note": "one sampled next message per real validation context against the real next message; tv = total variation distance",
+          "real_shares": {
+            "size_100": 0.6472,
+            "size_round_lot": 0.8811,
+            "dt_zero": 0.059050000000000005,
+            "offset_zero": 0.6007250000000001,
+            "offset_negative": 0.0054,
+            "offset_beyond_k": 0.0
+          },
+          "8": {
+            "tv_type_side": 0.017775000000000006,
+            "tv_offset": 0.05655000000000004,
+            "tv_size_16_bins": 0.045450000000000025,
+            "tv_dt_16_bins": 0.05697500000000001,
+            "shares": {
+              "size_100": 0.64175,
+              "size_round_lot": 0.91605,
+              "dt_zero": 0.0558,
+              "offset_zero": 0.595325,
+              "offset_negative": 0.0062250000000000005,
+              "offset_beyond_k": 7.500000000000001e-05
+            }
+          },
+          "16": {
+            "tv_type_side": 0.014674999999999997,
+            "tv_offset": 0.051725000000000035,
+            "tv_size_16_bins": 0.044349999999999994,
+            "tv_dt_16_bins": 0.05207500000000001,
+            "shares": {
+              "size_100": 0.6414000000000001,
+              "size_round_lot": 0.916625,
+              "dt_zero": 0.055975000000000004,
+              "offset_zero": 0.59685,
+              "offset_negative": 0.009775,
+              "offset_beyond_k": 0.00015000000000000001
+            }
+          },
+          "32": {
+            "tv_type_side": 0.017425000000000003,
+            "tv_offset": 0.05275,
+            "tv_size_16_bins": 0.04507500000000001,
+            "tv_dt_16_bins": 0.04512500000000001,
+            "shares": {
+              "size_100": 0.645375,
+              "size_round_lot": 0.91825,
+              "dt_zero": 0.055850000000000004,
+              "offset_zero": 0.5936750000000001,
+              "offset_negative": 0.011250000000000001,
+              "offset_beyond_k": 0.000175
+            }
+          }
+        }
+      },
+      "train_loss": 3.9606590270996094,
+      "train_class": 2.2544984817504883,
+      "train_flow": 1.7061606645584106
+    }
+  },
+  "likelihood": "none: flow matching gives no exact bits per message",
+  "torch_init_seeded": true,
+  "started": "2026-12-01 09:05:04 EST",
+  "command": "lobfid/fm_train.py --run fm5b --dt-atoms 0 --size-atoms 100,200,300,400,500,600,700,800,900,1000 --fourier 4 --head-width 512 --repeats 8 --seed 20261031",
+  "steps_done": 4000,
+  "wall_s": 424.5,
+  "steps_per_s": 9.422,
+  "peak_vram_gib": 2.552579402923584,
+  "ended": "2026-12-01 09:12:08 EST"
+}

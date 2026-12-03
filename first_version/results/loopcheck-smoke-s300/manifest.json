@@ -1,0 +1,74 @@
+{
+  "K": 15,
+  "L_seq": 500,
+  "counters": {
+    "cancel_clipped": 57,
+    "crossing_attempts": 12,
+    "empty_touch_steps": 0,
+    "invalid": 95,
+    "invalid_cancel_at_empty": 83,
+    "invalid_crossing": 12,
+    "invalid_market_at_empty": 0,
+    "invalid_offset_beyond_k": 0,
+    "market_exhausted": 0,
+    "messages_written": 8000,
+    "samples": 8092,
+    "skipped_steps": 0,
+    "steps": 7997
+  },
+  "device": "cuda",
+  "files": {
+    "failures.json": "49b857c9f7af3a22e3affb197152579f4d4c30af0a92d2185424d197c648677c"
+  },
+  "gen_dir": "data/bench/loopcheck-smoke-s300/INTC/2020-01-30/data_gen",
+  "gen_files": {
+    "n_files": 40,
+    "sha256_of_sorted_name_and_file_sha256": "5314170d0a4e756c437577cad906e29e2125f0e5e1284bafa63f5fc45cf5928b"
+  },
+  "k_resample": 3,
+  "messages": 8000,
+  "messages_per_s": 599.9,
+  "n_messages_per_rollout": 400,
+  "n_rollouts": 20,
+  "scoring_wall_s": null,
+  "seeds": {
+    "sampler": 20261106
+  },
+  "test_date": "2020-01-30",
+  "variant": {
+    "checkpoint": "results/train/smoke/ckpt-300.pt",
+    "checkpoint_sha": "4b48aa5ab0d0a94d4e2c0aacc6ab00f2ad08ad68ea133dd0ca10880e7865b4f0",
+    "context_messages": 100,
+    "context_tokens": 540,
+    "name": "loopcheck-smoke-s300",
+    "no_prefix": false,
+    "run": "smoke",
+    "step": 300,
+    "temperature": 1.0
+  },
+  "wall_s": 13.34,
+  "windows": [
+    1,
+    11,
+    21,
+    32,
+    42,
+    53,
+    63,
+    74,
+    84,
+    95,
+    105,
+    116,
+    126,
+    137,
+    147,
+    158,
+    168,
+    179,
+    189,
+    200
+  ],
+  "written": "Mon Nov 09 21:35:19 EST 2026",
+  "written_utc": "Tue Nov 10 02:35:19 UTC 2026"
+}

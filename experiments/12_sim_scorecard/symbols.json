@@ -1,0 +1,51 @@
+{
+ "A": {
+  "what": "phase A: nine of the 24 panel symbols (the small baselines trained on these symbols, on other days), chosen to span the panel",
+  "symbols": [
+   "INTC",
+   "CSCO",
+   "MSFT",
+   "AAPL",
+   "AMZN",
+   "BKNG",
+   "SPY",
+   "QQQ",
+   "SIRI"
+  ],
+  "why": {
+   "INTC": "the reference: liquid, large tick (spread one cent), long queues",
+   "CSCO": "a second liquid large-tick stock of the same kind: does the INTC reading repeat",
+   "MSFT": "mid price, spread one cent but 0.6 basis points: very active, faster than INTC",
+   "AAPL": "the most active stock; mid-high price, spread about three cents",
+   "AMZN": "high price, small tick: spread about 55 cents, thin levels",
+   "BKNG": "the highest price and the widest spread (about 151 cents), few messages: only 93 windows",
+   "SPY": "the largest fund: spread one cent at 0.3 basis points, the fastest clock",
+   "QQQ": "the second fund, the most messages of the day",
+   "SIRI": "low price (7 dollars): spread one cent is 14 basis points, slow, only 60 windows"
+  }
+ },
+ "B": {
+  "what": "phase B: eight symbols outside the panel. The small baselines never trained on them; the whole-market models trained on the first six (other days) and never on the last two, which are not in the training universe (experiments/08_scale_up/runs/hf/prep/u9000/universe.json)",
+  "symbols": [
+   "NIO",
+   "TLT",
+   "C",
+   "ROKU",
+   "ADBE",
+   "COG",
+   "PTON",
+   "VIAC"
+  ],
+  "why": {
+   "NIO": "a stock under 5 dollars (4.01): one cent is 25 basis points; very active on this day (740,224 messages against 18,458 to 42,124 on the three train days)",
+   "TLT": "an exchange-traded product that is not an equity index: a treasury bond fund, spread one cent",
+   "C": "a large bank listed on another exchange: large tick, active, a second INTC-like book the baselines never saw",
+   "ROKU": "a volatile mid-price stock: spread about 7 cents",
+   "ADBE": "high price (328 dollars), spread about 11 cents, 272,000 rows",
+   "COG": "low price (17 dollars), spread one cent, about the least active that still gives 200 windows",
+   "PTON": "NOT in the training universe: no message on 2019-07-30 and 2019-08-30, 104,588 on 2019-10-30; 132 windows",
+   "VIAC": "NOT in the training universe and absent on all three train days (the count files; CBS and VIAB, both in the universe, have no message on the validation day): the one after-October listing with enough messages for 200 windows"
+  },
+  "candidates_looked_at": "NIO TLT GDX C XOM BABA ROKU AAL WMT COG SQ OKTA CHWY ADBE TQQQ PTON DDOG SPCE NVST SDC NET VIAC BKR VAL (all packed by make_pack.py; their window facts are in results.json under by_symbol)"
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "name": "pace_B",
+ "size": "M",
+ "universe": 9000,
+ "train_days": [
+  "2019-01-30",
+  "2019-03-27",
+  "2019-07-30",
+  "2019-08-30",
+  "2019-10-30"
+ ],
+ "message_steps": 3245042370,
+ "steps": 198061,
+ "batch": 8,
+ "n_ctx": 2048,
+ "lr": 0.001,
+ "warmup": 2000,
+ "seed": 0,
+ "keep": "best-panel",
+ "checks": 48,
+ "amp": "bf16",
+ "schema": "v2",
+ "variant": "pcl",
+ "pos": "count",
+ "anchor": true,
+ "params": 7571190,
+ "train_messages": 1622521185,
+ "train_symbol_days": 42108,
+ "left_out_of_the_pool": {},
+ "data_on": "memory-mapped (326.4 GB)",
+ "compiled": false,
+ "too_short_for_a_window": {
+  "segments": 15193,
+  "of_segments": 42108,
+  "messages": 9692851,
+  "of_messages": 1622521185
+ },
+ "passes_over_data": 2.0,
+ "curve": [
+  {
+   "step": 4126,
+   "train_bpm": 16.6761,
+   "val_bpm": 18.0667,
+   "val_intc_bpm": 16.5983,
+   "trainday_panel_bpm": 17.9307,
+   "sec": 134.6
+  },
+  {
+   "step": 8252,
+   "train_bpm": 16.0566,
+   "val_bpm": 17.5524,
+   "val_intc_bpm": 16.1961,
+   "trainday_panel_bpm": 17.3413,
+   "sec": 264.0
+  },
+  {
+   "step": 12378,
+   "train_bpm": 15.9048,
+   "val_bpm": 17.2667,
+   "val_intc_bpm": 15.9688,
+   "trainday_panel_bpm": 17.0415,
+   "sec": 391.9
+  },
+  {
+   "step": 16504,
+   "train_bpm": 15.5887,
+   "val_bpm": 17.0963,
+   "val_intc_bpm": 15.865,
+   "trainday_panel_bpm": 16.8758,
+   "sec": 520.0
+  },
+  {
+   "step": 20630,
+   "train_bpm": 15.4949,
+   "val_bpm": 16.9791,
+   "val_intc_bpm": 15.7345,
+   "trainday_panel_bpm": 16.7191,
+   "sec": 649.2
+  },
+  {
+   "step": 24756,
+   "train_bpm": 15.3071,
+   "val_bpm": 16.9103,
+   "val_intc_bpm": 15.6805,
+   "trainday_panel_bpm": 16.6473,
+   "sec": 778.1
+  },
+  {
+   "step": 28882,
+   "train_bpm": 15.3139,
+   "val_bpm": 16.8402,
+   "val_intc_bpm": 15.6268,
+   "trainday_panel_bpm": 16.5782,
+   "sec": 906.8
+  },
+  {
+   "step": 33008,
+   "train_bpm": 15.2388,
+   "val_bpm": 16.7846,
+   "val_intc_bpm": 15.6037,
+   "trainday_panel_bpm": 16.5048,
+   "sec": 1035.2
+  },
+  {
+   "step": 37134,
+   "train_bpm": 15.265,
+   "val_bpm": 16.741,
+   "val_intc_bpm": 15.5511,
+   "trainday_panel_bpm": 16.464,
+   "sec": 1163.6
+  },
+  {
+   "step": 41260,
+   "train_bpm": 15.1019,
+   "val_bpm": 16.6893,
+   "val_intc_bpm": 15.5397,
+   "trainday_panel_bpm": 16.4046,
+   "sec": 1293.0
+  },
+  {
+   "step": 45386,
+   "train_bpm": 14.9655,
+   "val_bpm": 16.6524,
+   "val_intc_bpm": 15.4738,
+   "trainday_panel_bpm": 16.3723,
+   "sec": 1421.9
+  },
+  {
+   "step": 49512,
+   "train_bpm": 15.2298,
+   "val_bpm": 16.6396,
+   "val_intc_bpm": 15.4507,
+   "trainday_panel_bpm": 16.34,
+   "sec": 1550.3
+  },
+  {
+   "step": 53638,
+   "train_bpm": 15.0732,
+   "val_bpm": 16.5965,
+   "val_intc_bpm": 15.4291,
+   "trainday_panel_bpm": 16.3052,
+   "sec": 1680.1
+  },
+  {
+   "step": 57764,
+   "train_bpm": 14.9786,
+   "val_bpm": 16.5821,
+   "val_intc_bpm": 15.3988,
+   "trainday_panel_bpm": 16.2797,
+   "sec": 1810.1
+  },
+  {
+   "step": 61890,
+   "train_bpm": 15.1038,
+   "val_bpm": 16.5583,
+   "val_intc_bpm": 15.4043,
+   "trainday_panel_bpm": 16.2616,
+   "sec": 1939.1
+  },
+  {
+   "step": 66016,
+   "train_bpm": 15.0181,
+   "val_bpm": 16.5229,
+   "val_intc_bpm": 15.3755,
+   "trainday_panel_bpm": 16.2311,
+   "sec": 2067.8
+  },
+  {
+   "step": 70142,
+   "train_bpm": 14.9548,
+   "val_bpm": 16.5081,
+   "val_intc_bpm": 15.3503,
+   "trainday_panel_bpm": 16.2016,
+   "sec": 2196.5
+  },
+  {
+   "step": 74268,
+   "train_bpm": 14.9331,
+   "val_bpm": 16.4962,
+   "val_intc_bpm": 15.3503,
+   "trainday_panel_bpm": 16.1928,
+   "sec": 2325.5
+  },
+  {
+   "step": 78394,
+   "train_bpm": 14.9128,
+   "val_bpm": 16.4882,
+   "val_intc_bpm": 15.3174,
+   "trainday_panel_bpm": 16.1743,
+   "sec": 2455.6
+  },
+  {
+   "step": 82520,
+   "train_bpm": 14.9055,
+   "val_bpm": 16.4715,
+   "val_intc_bpm": 15.2891,
+   "trainday_panel_bpm": 16.1436,
+   "sec": 2584.8
+  },
+  {
+   "step": 86646,
+   "train_bpm": 14.867,
+   "val_bpm": 16.449,
+   "val_intc_bpm": 15.2967,
+   "trainday_panel_bpm": 16.1272,
+   "sec": 2716.3
+  },
+  {
+   "step": 90772,
+   "train_bpm": 14.9793,
+   "val_bpm": 16.4602,
+   "val_intc_bpm": 15.2952,
+   "trainday_panel_bpm": 16.1069,
+   "sec": 2845.6
+  },
+  {
+   "step": 94898,
+   "train_bpm": 14.8051,
+   "val_bpm": 16.4227,
+   "val_intc_bpm": 15.3016,
+   "trainday_panel_bpm": 16.1116,
+   "sec": 2974.2
+  },
+  {
+   "step": 99024,
+   "train_bpm": 14.805,
+   "val_bpm": 16.3995,
+   "val_intc_bpm": 15.2636,
+   "trainday_panel_bpm": 16.0795,
+   "sec": 3104.7
+  },
+  {
+   "step": 103150,
+   "train_bpm": 14.8965,
+   "val_bpm": 16.3844,
+   "val_intc_bpm": 15.2515,
+   "trainday_panel_bpm": 16.0621,
+   "sec": 3234.2
+  },
+  {
+   "step": 107276,
+   "train_bpm": 14.8694,
+   "val_bpm": 16.3715,
+   "val_intc_bpm": 15.252,
+   "trainday_panel_bpm": 16.0439,
+   "sec": 3364.1
+  },
+  {
+   "step": 111402,
+   "train_bpm": 14.8137,
+   "val_bpm": 16.3683,
+   "val_intc_bpm": 15.2443,
+   "trainday_panel_bpm": 16.0334,
+   "sec": 3493.4
+  },
+  {
+   "step": 115528,
+   "train_bpm": 14.8831,
+   "val_bpm": 16.3541,
+   "val_intc_bpm": 15.2301,
+   "trainday_panel_bpm": 16.0193,
+   "sec": 3623.8
+  },
+  {
+   "step": 119654,
+   "train_bpm": 14.8521,
+   "val_bpm": 16.342,
+   "val_intc_bpm": 15.2054,
+   "trainday_panel_bpm": 16.0016,
+   "sec": 3753.2
+  },
+  {
+   "step": 123780,
+   "train_bpm": 14.7288,
+   "val_bpm": 16.3373,
+   "val_intc_bpm": 15.2054,
+   "trainday_panel_bpm": 15.9955,
+   "sec": 3883.0
+  },
+  {
+   "step": 127906,
+   "train_bpm": 14.6718,
+   "val_bpm": 16.3288,
+   "val_intc_bpm": 15.2107,
+   "trainday_panel_bpm": 15.9852,
+   "sec": 4012.7
+  },
+  {
+   "step": 132032,
+   "train_bpm": 14.7677,
+   "val_bpm": 16.3151,
+   "val_intc_bpm": 15.1873,
+   "trainday_panel_bpm": 15.9678,
+   "sec": 4142.2
+  },
+  {
+   "step": 136158,
+   "train_bpm": 14.6935,
+   "val_bpm": 16.312,
+   "val_intc_bpm": 15.1903,
+   "trainday_panel_bpm": 15.9547,
+   "sec": 4272.8
+  },
+  {
+   "step": 140284,
+   "train_bpm": 14.8469,
+   "val_bpm": 16.2975,
+   "val_intc_bpm": 15.1805,
+   "trainday_panel_bpm": 15.9333,
+   "sec": 4402.7
+  },
+  {
+   "step": 144410,
+   "train_bpm": 14.6678,
+   "val_bpm": 16.2853,
+   "val_intc_bpm": 15.1748,
+   "trainday_panel_bpm": 15.9312,
+   "sec": 4531.6
+  },
+  {
+   "step": 148536,
+   "train_bpm": 14.6383,
+   "val_bpm": 16.2854,
+   "val_intc_bpm": 15.1574,
+   "trainday_panel_bpm": 15.9275,
+   "sec": 4660.6
+  },
+  {
+   "step": 152662,
+   "train_bpm": 14.6749,
+   "val_bpm": 16.2798,
+   "val_intc_bpm": 15.1599,
+   "trainday_panel_bpm": 15.9111,
+   "sec": 4789.8
+  },
+  {
+   "step": 156788,
+   "train_bpm": 14.5626,
+   "val_bpm": 16.2727,
+   "val_intc_bpm": 15.1455,
+   "trainday_panel_bpm": 15.9021,
+   "sec": 4919.8
+  },
+  {
+   "step": 160914,
+   "train_bpm": 14.8231,
+   "val_bpm": 16.2632,
+   "val_intc_bpm": 15.142,
+   "trainday_panel_bpm": 15.8959,
+   "sec": 5049.2
+  },
+  {
+   "step": 165040,
+   "train_bpm": 14.7114,
+   "val_bpm": 16.258,
+   "val_intc_bpm": 15.152,
+   "trainday_panel_bpm": 15.8894,
+   "sec": 5178.7
+  },
+  {
+   "step": 169166,
+   "train_bpm": 14.5077,
+   "val_bpm": 16.2546,
+   "val_intc_bpm": 15.1385,
+   "trainday_panel_bpm": 15.8841,
+   "sec": 5307.7
+  },
+  {
+   "step": 173292,
+   "train_bpm": 14.7011,
+   "val_bpm": 16.2525,
+   "val_intc_bpm": 15.1348,
+   "trainday_panel_bpm": 15.8748,
+   "sec": 5438.4
+  },
+  {
+   "step": 177418,
+   "train_bpm": 14.5812,
+   "val_bpm": 16.2403,
+   "val_intc_bpm": 15.1249,
+   "trainday_panel_bpm": 15.8688,
+   "sec": 5568.2
+  },
+  {
+   "step": 181544,
+   "train_bpm": 14.606,
+   "val_bpm": 16.2413,
+   "val_intc_bpm": 15.1356,
+   "trainday_panel_bpm": 15.8621,
+   "sec": 5697.4
+  },
+  {
+   "step": 185670,
+   "train_bpm": 14.5888,
+   "val_bpm": 16.2419,
+   "val_intc_bpm": 15.1179,
+   "trainday_panel_bpm": 15.8595,
+   "sec": 5827.0
+  },
+  {
+   "step": 189796,
+   "train_bpm": 14.6595,
+   "val_bpm": 16.2352,
+   "val_intc_bpm": 15.1164,
+   "trainday_panel_bpm": 15.851,
+   "sec": 5957.2
+  },
+  {
+   "step": 193922,
+   "train_bpm": 14.575,
+   "val_bpm": 16.2359,
+   "val_intc_bpm": 15.1187,
+   "trainday_panel_bpm": 15.8566,
+   "sec": 6087.1
+  },
+  {
+   "step": 198048,
+   "train_bpm": 14.6779,
+   "val_bpm": 16.2318,
+   "val_intc_bpm": 15.1109,
+   "trainday_panel_bpm": 15.8518,
+   "sec": 6215.9
+  },
+  {
+   "step": 198061,
+   "train_bpm": 14.6395,
+   "val_bpm": 16.2303,
+   "val_intc_bpm": 15.1162,
+   "trainday_panel_bpm": 15.851,
+   "sec": 6217.6
+  }
+ ],
+ "best_val_subset": 16.23033004336887,
+ "final_val_subset": 16.2303,
+ "kept": "best check",
+ "steps_done": 198061,
+ "train_sec": 6217.6,
+ "calls": 1,
+ "messages_seen": 3245031424,
+ "curve_columns": {
+  "val_bpm": "validation day, panel spans (model part only, bf16): decides which weights are kept",
+  "trainday_panel_bpm": "the same spans rule on the panel symbols of train day 2019-10-30"
+ },
+ "peak_vram_gb": 2.92,
+ "eval_sec": 2.1,
+ "val": {
+  "all": {
+   "n": 749489,
+   "groups": {
+    "time": 18.8804,
+    "type": 0.9517,
+    "side": 0.2364,
+    "price": 0.5885,
+    "size": 1.2233,
+    "ref": 1.8763,
+    "misc": 0.0013,
+    "id": 0.0
+   },
+   "total": 23.7579
+  },
+  "rth": {
+   "n": 740569,
+   "groups": {
+    "time": 18.9642,
+    "type": 0.9623,
+    "side": 0.239,
+    "price": 0.5929,
+    "size": 1.2366,
+    "ref": 1.8784,
+    "misc": 0.0011,
+    "id": 0.0
+   },
+   "total": 23.8745
+  },
+  "outside_rth": {
+   "n": 8920,
+   "groups": {
+    "time": 11.9258,
+    "type": 0.0685,
+    "side": 0.0187,
+    "price": 0.2259,
+    "size": 0.1187,
+    "ref": 1.7021,
+    "misc": 0.0171,
+    "id": 0.0
+   },
+   "total": 14.0768
+  },
+  "by_class": {
+   "add": {
+    "n": 351663,
+    "groups": {
+     "time": 18.9648,
+     "type": 0.8083,
+     "side": 0.5038,
+     "price": 1.2092,
+     "size": 2.4305,
+     "ref": 0.0,
+     "misc": 0.0022,
+     "id": 0.0
+    },
+    "total": 23.9189
+   },
+   "delete": {
+    "n": 336548,
+    "groups": {
+     "time": 19.9113,
+     "type": 0.884,
+     "side": 0.0,
+     "price": 0.0,
+     "size": 0.0,
+     "ref": 3.7706,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "total": 24.5659
+   },
+   "cancel": {
+    "n": 1722,
+    "groups": {
+     "time": 25.0168,
+     "type": 6.5007,
+     "side": 0.0,
+     "price": 0.0,
+     "size": 1.441,
+     "ref": 4.5286,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "total": 37.4871
+   },
+   "exec": {
+    "n": 19405,
+    "groups": {
+     "time": 8.4442,
+     "type": 2.1941,
+     "side": 0.0,
+     "price": 0.0028,
+     "size": 1.8398,
+     "ref": 0.5465,
+     "misc": 0.0111,
+     "id": 0.0
+    },
+    "total": 13.0386
+   },
+   "replace": {
+    "n": 40151,
+    "groups": {
+     "time": 14.2812,
+     "type": 1.9369,
+     "side": 0.0,
+     "price": 0.3927,
+     "size": 0.5968,
+     "ref": 2.9602,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "total": 20.1677
+   }
+  },
+  "touch_change": {
+   "n": 8430,
+   "groups": {
+    "time": 13.1937,
+    "type": 1.1278,
+    "side": 0.3402,
+    "price": 1.0121,
+    "size": 1.2509,
+    "ref": 0.5876,
+    "misc": 0.0,
+    "id": 0.0
+   },
+   "total": 17.5122
+  }
+ },
+ "val_slot_bpm": {
+  "type": 0.9516,
+  "dt_oct": 2.9507,
+  "dt_m1": 3.6571,
+  "dt_m2": 3.8605,
+  "side": 0.2363,
+  "ptr": 0.8818,
+  "rside": 0.1144,
+  "level": 0.3693,
+  "lcache": 0.0262,
+  "lesc": 0.0076,
+  "rank": 0.4505,
+  "resc": 0.0013,
+  "szeq": 0.0211,
+  "size": 0.9948,
+  "size_m": 0.0569,
+  "pmove": 0.0198,
+  "poff": 0.5368,
+  "pcache": 0.006,
+  "pesc": 0.0022,
+  "pcents": 0.015,
+  "sub": 0.0001,
+  "mpid": 0.001,
+  "print": 0.0003
+ },
+ "accounting": "ideal codelength, Track B, frozen weights, bf16, INTC 2019-12-30 whole day",
+ "init_sha256": "995586c9c207bea356adb5fffcb3cfb4c084aaa076fa2ed0a99e053a243746ba",
+ "code": {
+  "sha256": "493666a56e6da80fb415845703ed71ac05aa3ab9d64067dc1585b3ffbb07eee9",
+  "modules": 21
+ },
+ "machine": {
+  "python": "3.12.16",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.5.5",
+  "cpus": 192,
+  "cuda": true,
+  "ram_gb": 2000.0,
+  "gpu": "NVIDIA H200",
+  "vram_gb": 139.8,
+  "cuda_runtime": "13.0",
+  "driver": "595.112.13"
+ }
+}

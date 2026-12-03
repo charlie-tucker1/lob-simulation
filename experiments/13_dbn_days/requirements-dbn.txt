@@ -1,0 +1,7 @@
+# What the CPU jobs of experiment 13 need (fetch a vendor day, convert it, vendor-view packs): no torch.
+# Versions as in experiments/08_scale_up/requirements.txt; the vendor's client as it was installed for the experiment.
+numpy==2.5.5
+numba==0.68.1
+zstandard==0.25.0
+tzdata==2026.6
+databento==0.91.0        # brings databento-dbn 0.75.0 (reads DBN headers)

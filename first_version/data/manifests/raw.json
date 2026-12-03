@@ -1,0 +1,86 @@
+{
+  "files": {
+    "01302020.NASDAQ_ITCH50.gz": {
+      "content_length_listed": 5597158940,
+      "gzip_t": "exit 0",
+      "md5_computed": "baa0a7dfbf4384841a01594cd931e5c0",
+      "md5_published": "none fetched: the .md5sum URL returned HTTP 404 on 2026-10-27",
+      "received_bytes": 5597158940,
+      "recorded": {
+        "date": "Wed Oct 28 07:51:41 EDT 2026",
+        "date_u": "Wed Oct 28 11:51:41 UTC 2026"
+      },
+      "sha256_computed": "8f5399155242f8d84338c36fdd78a47c0b0aa3df5707829b20c5158c258364c6",
+      "started": "Wed Oct 28 07:43:42 AM EDT 2026 (J1+J2 step start; the fetch wall was not timed separately in run 1)",
+      "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/01302020.NASDAQ_ITCH50.gz"
+    },
+    "07302019.NASDAQ_ITCH50.gz": {
+      "content_length_listed": 3662140094,
+      "gzip_t": "exit 0",
+      "md5_computed": "8744aba2ea125bfdde1a340ee2cea924",
+      "md5_published": "none fetched: the .md5sum URL returned HTTP 404 on 2026-10-27",
+      "received_bytes": 3662140094,
+      "recorded": {
+        "date": "Wed Oct 28 07:51:24 EDT 2026",
+        "date_u": "Wed Oct 28 11:51:24 UTC 2026"
+      },
+      "sha256_computed": "c65784c48c28735901ae442dc00e215834218a359bc12a139ab4eec209bc2d4a",
+      "started": "Wed Oct 28 07:33:29 AM EDT 2026 (J1+J2 step start; the fetch wall was not timed separately in run 1)",
+      "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/07302019.NASDAQ_ITCH50.gz"
+    },
+    "08302019.NASDAQ_ITCH50.gz": {
+      "content_length_listed": 4075649457,
+      "gzip_t": "exit 0",
+      "md5_computed": "5c8db179e4ea46ed26a93a6b3f9f5805",
+      "md5_published": "none fetched: the .md5sum URL returned HTTP 404 on 2026-10-27",
+      "received_bytes": 4075649457,
+      "recorded": {
+        "date": "Wed Oct 28 07:51:48 EDT 2026",
+        "date_u": "Wed Oct 28 11:51:48 UTC 2026"
+      },
+      "sha256_computed": "2f6639a37487f377851883ed54171f5565f164556c1855a28abc8475ce408b47",
+      "started": "Wed Oct 28 07:47:53 AM EDT 2026 (J1+J2 step start; the fetch wall was not timed separately in run 1)",
+      "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/08302019.NASDAQ_ITCH50.gz"
+    },
+    "10302019.NASDAQ_ITCH50.gz": {
+      "content_length_listed": 3872931242,
+      "gzip_t": "exit 0",
+      "md5_computed": "7da6127eb5082e322206fd83914e19bc",
+      "md5_published": "none fetched: the .md5sum URL returned HTTP 404 on 2026-10-27",
+      "received_bytes": 3872931242,
+      "recorded": {
+        "date": "Wed Oct 28 07:51:30 EDT 2026",
+        "date_u": "Wed Oct 28 11:51:30 UTC 2026"
+      },
+      "sha256_computed": "0ad86b61a0eb7f1bce2cffca0e08c8658026451c68657ea6b06f61ff3710b999",
+      "started": "Wed Oct 28 07:38:25 AM EDT 2026 (J1+J2 step start; the fetch wall was not timed separately in run 1)",
+      "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/10302019.NASDAQ_ITCH50.gz"
+    },
+    "12302019.NASDAQ_ITCH50.gz": {
+      "content_length_listed": 3524013057,
+      "end_epoch": 1793150969,
+      "gzip_t": "exit 0 (23 s)",
+      "itch2parquet_verify": "PASS: 268,744,780 messages, 0 unknown, 0 malformed, 0 crossed_books, 0 live_orders, last_event C (31 s)",
+      "md5_computed": "23514ef98821448a3f8f4c5b4095f3f5",
+      "md5_published": "none fetched: the .md5sum URL returned HTTP 404 on 2026-10-27 (listed at 72 B); paste the browser value here when available",
+      "measured_MB_per_s": 33.6,
+      "method": "curl -C - (itch2parquet fetch unavailable: no lobfid venv yet)",
+      "received_bytes": 3524013057,
+      "role": "validation (day 1)",
+      "sha256_computed": "ef03df46a27e6bda4dead017f84c2e3979df7211f02c7868b51d53fceb99c689",
+      "start_local": "Tue Oct 27 09:27:44 PM EDT 2026",
+      "start_utc": "Wed Oct 28 01:27:44 AM UTC 2026",
+      "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/12302019.NASDAQ_ITCH50.gz",
+      "wall_s": 105
+    }
+  },
+  "option": "A",
+  "projection_days_2_to_5": {
+    "at_measured_rate_s": 512,
+    "bytes": 17207879733,
+    "note": "(estimate) from one measurement",
+    "rate_MB_per_s": 33.6
+  },
+  "written": "Tue Oct 27 21:52:49 EDT 2026",
+  "written_utc": "Wed Oct 28 01:52:49 UTC 2026"
+}

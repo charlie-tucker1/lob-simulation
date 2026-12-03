@@ -1,0 +1,365 @@
+{
+  "variant": "floor-2019-07-30-2019-12-30",
+  "model": "floor-2019-07-30-2019-12-30",
+  "period": "2019-07-30",
+  "real_dir": "data/bench/floor-2019-07-30-2019-12-30/INTC/2019-07-30/data_real",
+  "gen_dir": "data/bench/floor-2019-07-30-2019-12-30/INTC/2019-07-30/data_gen",
+  "cond_dir": "data/bench/floor-2019-07-30-2019-12-30/INTC/2019-07-30/data_cond",
+  "n_real": 200,
+  "n_gen": 200,
+  "L_seq": 500,
+  "lobbench_hash": "276baf3039bf7630b555891b9d04ad49a92b3356",
+  "wall_s": 149.83,
+  "scores": {
+    "spread": {
+      "l1": 0.016325000000000044,
+      "l1_ci": [
+        0.013587499999999978,
+        0.02000624999999999
+      ],
+      "w1": 0.06885820317011039,
+      "w1_ci": [
+        0.05731153663545919,
+        0.08438556981145595
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "orderbook_imbalance": {
+      "l1": 0.1377375,
+      "l1_ci": [
+        0.13341250000000004,
+        0.14301875000000003
+      ],
+      "w1": 0.28885089875010656,
+      "w1_ci": [
+        0.27781311834397093,
+        0.2990802449023827
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "log_inter_arrival_time": {
+      "l1": 0.07800751879699247,
+      "l1_ci": [
+        0.0750438596491228,
+        0.0862218045112782
+      ],
+      "w1": 0.05596334271470914,
+      "w1_ci": [
+        0.043957130428203345,
+        0.06684679449353093
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "log_time_to_cancel": {
+      "l1": 0.07891593832651339,
+      "l1_ci": [
+        0.0722188945965258,
+        0.08977471637891629
+      ],
+      "w1": 0.08031606645122699,
+      "w1_ci": [
+        0.05742834728623748,
+        0.09950479733255849
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_volume_touch": {
+      "l1": 0.29391249999999997,
+      "l1_ci": [
+        0.29035,
+        0.3014375
+      ],
+      "w1": 0.47664902790312963,
+      "w1_ci": [
+        0.46581906186780286,
+        0.4903945772870254
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_volume_touch": {
+      "l1": 0.17204999999999998,
+      "l1_ci": [
+        0.1670125,
+        0.17925625
+      ],
+      "w1": 0.07746736642322469,
+      "w1_ci": [
+        0.07229834254989584,
+        0.08664455727501282
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_volume": {
+      "l1": 0.6094749999999999,
+      "l1_ci": [
+        0.6033312500000001,
+        0.6142375
+      ],
+      "w1": 1.2189802538611476,
+      "w1_ci": [
+        1.2090236877558223,
+        1.2266640588582738
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_volume": {
+      "l1": 0.633975,
+      "l1_ci": [
+        0.62925,
+        0.6395
+      ],
+      "w1": 0.6562440047047453,
+      "w1_ci": [
+        0.6489155723489457,
+        0.6641176963827402
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_ask_order_depth": {
+      "l1": 0.10438732738603697,
+      "l1_ci": [
+        0.09635768543185078,
+        0.11335873259073022
+      ],
+      "w1": 0.07881736463180067,
+      "w1_ci": [
+        0.0706825174438008,
+        0.08992121330857943
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_bid_order_depth": {
+      "l1": 0.12389008319752758,
+      "l1_ci": [
+        0.1147441474803346,
+        0.1349791818806597
+      ],
+      "w1": 0.05430077053258337,
+      "w1_ci": [
+        0.049104029639686714,
+        0.07169773542985806
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_cancellation_depth": {
+      "l1": 0.11575130669731724,
+      "l1_ci": [
+        0.10845048326958273,
+        0.1253971542008442
+      ],
+      "w1": 0.07479335939406631,
+      "w1_ci": [
+        0.06851346714463996,
+        0.0921079250082639
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_cancellation_depth": {
+      "l1": 0.12083423082451913,
+      "l1_ci": [
+        0.11456950455757513,
+        0.13207710079763177
+      ],
+      "w1": 0.045422630099245,
+      "w1_ci": [
+        0.042438620548469204,
+        0.07351834719165398
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_ask_order_levels": {
+      "l1": 0.05828696890587653,
+      "l1_ci": [
+        0.05414424061791837,
+        0.06645995418946507
+      ],
+      "w1": 0.07881350477186526,
+      "w1_ci": [
+        0.07282098625389027,
+        0.09583856923859302
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_bid_order_levels": {
+      "l1": 0.08527033055719258,
+      "l1_ci": [
+        0.07442066193716185,
+        0.09429118138265392
+      ],
+      "w1": 0.11718052647555048,
+      "w1_ci": [
+        0.10301826803455219,
+        0.13398258670514487
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_cancellation_levels": {
+      "l1": 0.06867192595601682,
+      "l1_ci": [
+        0.05834646724127082,
+        0.080509523230829
+      ],
+      "w1": 0.08334354529396444,
+      "w1_ci": [
+        0.07422621922750242,
+        0.0930791178902779
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_cancellation_levels": {
+      "l1": 0.08898009066058787,
+      "l1_ci": [
+        0.08041210429332862,
+        0.09942485356264852
+      ],
+      "w1": 0.10252338439144583,
+      "w1_ci": [
+        0.09033766369411597,
+        0.12206670217435356
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "vol_per_min": {
+      "l1": 0.2071179498533237,
+      "l1_ci": [
+        0.15652847733436648,
+        0.3268113134444014
+      ],
+      "w1": 0.06984300431478138,
+      "w1_ci": [
+        0.00442818277339731,
+        0.38298139921507146
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi": {
+      "l1": 0.11725000000000002,
+      "l1_ci": [
+        0.11460833333333333,
+        0.12635
+      ],
+      "w1": 0.19614543157024705,
+      "w1_ci": [
+        0.18613076557413336,
+        0.20437323440088678
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi_up": {
+      "l1": 0.3455691509084167,
+      "l1_ci": [
+        0.267890248424175,
+        0.45043875911506615
+      ],
+      "w1": 0.4215276910302069,
+      "w1_ci": [
+        0.2822496907193309,
+        0.5420649003816697
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi_stay": {
+      "l1": 0.11655835324607414,
+      "l1_ci": [
+        0.11359704698849943,
+        0.12375205282032473
+      ],
+      "w1": 0.19536000903363407,
+      "w1_ci": [
+        0.1827635168037605,
+        0.2038633541928483
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi_down": {
+      "l1": 0.2186767312860982,
+      "l1_ci": [
+        0.1715488648710471,
+        0.32703579802138727
+      ],
+      "w1": 0.2765076518649923,
+      "w1_ci": [
+        0.16958228429793026,
+        0.4032217106918801
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "message_type_mix": {
+      "l1": 0.003612500000000023,
+      "l1_ci": [
+        0.0011124999999999965,
+        0.009612500000000024
+      ],
+      "w1": 0.0049542081121894035,
+      "w1_ci": [
+        0.0014923041508667616,
+        0.01613138495066528
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "returns": {
+      "l1": 0.06029999999999999,
+      "l1_ci": [
+        0.05498333333333331,
+        0.06527500000000004
+      ],
+      "w1": 0.0846879127550593,
+      "w1_ci": [
+        0.07421145377111066,
+        0.09406522747290019
+      ],
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    }
+  },
+  "aggregate": {
+    "l1_mean": 0.16763284376532578,
+    "l1_median": 0.11655835324607414,
+    "l1_iqm": 0.11469319644506991,
+    "w1_mean": 0.20902391992391448,
+    "w1_median": 0.08334354529396444,
+    "w1_iqm": 0.10631349738109865,
+    "l1_mean_floor_units": null
+  },
+  "impact": null,
+  "degenerate": false,
+  "conventions": "pooled Freedman-Diaconis bins (get_kwargs default bin_method='fd'), equal n per side, W1 on pooled-standardised scores; bootstrap n=100, ci_alpha=0.01, seed 12345 (metrics._bootstrap)",
+  "returns_repair": {
+    "date": "2026-12-01",
+    "decision": "Charlie: \"Fix returns now\" (open decision 11, docs/STATUS.md)",
+    "change": "returns marked discrete in lobbench_runner/custom_scores.py; this one statistic recomputed through LOB-Bench's run_benchmark (rulers/returns_fix/rescore.py); every other statistic as scored. The new l1_ci comes from that re-score's bootstrap: LOB-Bench creates its bootstrap generator once per process (metrics._bootstrap default argument), so an interval depends on the order of the calls and is not reproduced bit for bit; the point estimates equal the dry run of 2026-11-24 in all 52 score sets",
+    "before": {
+      "l1": 1.6666666666665753e-05,
+      "l1_ci": [
+        0.0,
+        0.000266666666666652
+      ],
+      "l1_mean": 0.16501182927257216,
+      "l1_median": 0.11655835324607414,
+      "l1_iqm": 0.11469319644506991
+    },
+    "original_file": "scores.before-returns-fix.json"
+  }
+}

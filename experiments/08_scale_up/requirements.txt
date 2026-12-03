@@ -1,0 +1,17 @@
+# What job.py needs on a machine that has nothing of this project (Python 3.12, Linux x86_64).
+# The versions are the ones in the project's own environment on 2026-11-19, where every number
+# of experiment 08 was measured. Install with uv:
+#
+#   uv pip install --index-strategy unsafe-best-match -r requirements.txt
+#
+# (--index-strategy: torch comes from the PyTorch index, everything else from PyPI; without
+# the flag uv stops at the first index that has a package of that name.)
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+torch==2.14.1+cu130      # brings its own CUDA 13.0 runtime libraries; the machine needs only an NVIDIA driver
+numpy==2.5.5
+numba==0.68.1            # with llvmlite 0.50.0
+itch-book==0.2.1         # the ITCH parser (itch_book.Feed) and the itch2parquet command
+pyarrow==26.0.1          # only for the itch2parquet command (Parquet tables); job.py itself does not write Parquet
+zstandard==0.25.0        # the packed streams (lobzip.scale.wide)
+tzdata==2026.6           # zoneinfo("America/New_York") on an image without system time-zone files

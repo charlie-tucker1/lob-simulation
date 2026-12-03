@@ -1,0 +1,726 @@
+{
+ "date": "2019-10-30",
+ "n_symbol_days": 231,
+ "class_sizes": {
+  "sub_dollar": 30,
+  "high_priced": 22,
+  "leveraged": 54,
+  "least_active_of_top_2000": 40,
+  "halted": 10,
+  "test_symbol": 20,
+  "round_lot_not_100": 11,
+  "financial_status_flag": 12,
+  "odd_share_class": 20,
+  "busiest_non_panel": 15,
+  "fewest_messages": 10
+ },
+ "messages": 30695446,
+ "sample": {
+  "MPVD": [
+   "sub_dollar"
+  ],
+  "NGD": [
+   "sub_dollar"
+  ],
+  "ONTX": [
+   "sub_dollar"
+  ],
+  "GPL": [
+   "sub_dollar"
+  ],
+  "AKG": [
+   "sub_dollar"
+  ],
+  "NAK": [
+   "sub_dollar"
+  ],
+  "ALO": [
+   "sub_dollar"
+  ],
+  "TRQ": [
+   "sub_dollar"
+  ],
+  "TMDI": [
+   "sub_dollar"
+  ],
+  "OBE": [
+   "sub_dollar"
+  ],
+  "GSV": [
+   "sub_dollar"
+  ],
+  "ASNA": [
+   "sub_dollar"
+  ],
+  "AAU": [
+   "sub_dollar"
+  ],
+  "TEUM": [
+   "sub_dollar"
+  ],
+  "TRXC": [
+   "sub_dollar"
+  ],
+  "KIQ": [
+   "sub_dollar"
+  ],
+  "TRIL": [
+   "sub_dollar"
+  ],
+  "TGB": [
+   "sub_dollar"
+  ],
+  "DNN": [
+   "sub_dollar"
+  ],
+  "ASM": [
+   "sub_dollar"
+  ],
+  "WRN": [
+   "sub_dollar"
+  ],
+  "XELA": [
+   "sub_dollar"
+  ],
+  "AEZS": [
+   "sub_dollar"
+  ],
+  "URG": [
+   "sub_dollar"
+  ],
+  "WTRH": [
+   "sub_dollar"
+  ],
+  "FCEL": [
+   "sub_dollar"
+  ],
+  "SVRA": [
+   "sub_dollar"
+  ],
+  "XPL": [
+   "sub_dollar"
+  ],
+  "VBIV": [
+   "sub_dollar"
+  ],
+  "BLCM": [
+   "sub_dollar"
+  ],
+  "NVR": [
+   "high_priced",
+   "round_lot_not_100"
+  ],
+  "SEB": [
+   "high_priced",
+   "round_lot_not_100"
+  ],
+  "MKL": [
+   "high_priced",
+   "round_lot_not_100"
+  ],
+  "AZO": [
+   "high_priced"
+  ],
+  "GOOG": [
+   "high_priced"
+  ],
+  "CABO": [
+   "high_priced"
+  ],
+  "WTM": [
+   "high_priced"
+  ],
+  "MTD": [
+   "high_priced"
+  ],
+  "CMG": [
+   "high_priced"
+  ],
+  "GHC": [
+   "high_priced"
+  ],
+  "TDG": [
+   "high_priced"
+  ],
+  "ISRG": [
+   "high_priced"
+  ],
+  "BH.A": [
+   "high_priced",
+   "round_lot_not_100"
+  ],
+  "ATRI": [
+   "high_priced"
+  ],
+  "NWLI": [
+   "high_priced"
+  ],
+  "FCNCA": [
+   "high_priced"
+  ],
+  "MELI": [
+   "high_priced"
+  ],
+  "EQIX": [
+   "high_priced"
+  ],
+  "CHTR": [
+   "high_priced"
+  ],
+  "BLK": [
+   "high_priced"
+  ],
+  "SHW": [
+   "high_priced"
+  ],
+  "ORLY": [
+   "high_priced"
+  ],
+  "TQQQ": [
+   "leveraged",
+   "busiest_non_panel"
+  ],
+  "SQQQ": [
+   "leveraged",
+   "busiest_non_panel"
+  ],
+  "UVXY": [
+   "leveraged",
+   "busiest_non_panel"
+  ],
+  "TVIX": [
+   "leveraged"
+  ],
+  "SPXL": [
+   "leveraged"
+  ],
+  "SPXS": [
+   "leveraged"
+  ],
+  "UPRO": [
+   "leveraged"
+  ],
+  "SPXU": [
+   "leveraged"
+  ],
+  "TNA": [
+   "leveraged"
+  ],
+  "TZA": [
+   "leveraged"
+  ],
+  "FAS": [
+   "leveraged"
+  ],
+  "FAZ": [
+   "leveraged"
+  ],
+  "LABU": [
+   "leveraged"
+  ],
+  "LABD": [
+   "leveraged"
+  ],
+  "JNUG": [
+   "leveraged"
+  ],
+  "JDST": [
+   "leveraged",
+   "busiest_non_panel"
+  ],
+  "NUGT": [
+   "leveraged"
+  ],
+  "DUST": [
+   "leveraged"
+  ],
+  "SOXL": [
+   "leveraged"
+  ],
+  "SOXS": [
+   "leveraged"
+  ],
+  "UGAZ": [
+   "leveraged",
+   "busiest_non_panel"
+  ],
+  "DGAZ": [
+   "leveraged"
+  ],
+  "UCO": [
+   "leveraged"
+  ],
+  "SCO": [
+   "leveraged"
+  ],
+  "QID": [
+   "leveraged"
+  ],
+  "QLD": [
+   "leveraged"
+  ],
+  "SSO": [
+   "leveraged"
+  ],
+  "SDS": [
+   "leveraged"
+  ],
+  "TMF": [
+   "leveraged"
+  ],
+  "TMV": [
+   "leveraged"
+  ],
+  "UWT": [
+   "leveraged"
+  ],
+  "DWT": [
+   "leveraged"
+  ],
+  "ERX": [
+   "leveraged"
+  ],
+  "ERY": [
+   "leveraged"
+  ],
+  "YINN": [
+   "leveraged"
+  ],
+  "YANG": [
+   "leveraged"
+  ],
+  "TECL": [
+   "leveraged"
+  ],
+  "TECS": [
+   "leveraged"
+  ],
+  "VXX": [
+   "leveraged",
+   "busiest_non_panel"
+  ],
+  "SVXY": [
+   "leveraged"
+  ],
+  "UGLD": [
+   "leveraged"
+  ],
+  "USLV": [
+   "leveraged"
+  ],
+  "DGLD": [
+   "leveraged"
+  ],
+  "BIB": [
+   "leveraged"
+  ],
+  "DSLV": [
+   "leveraged"
+  ],
+  "UBIO": [
+   "leveraged"
+  ],
+  "BIS": [
+   "leveraged"
+  ],
+  "ZIV": [
+   "leveraged"
+  ],
+  "ZBIO": [
+   "leveraged"
+  ],
+  "DTUS": [
+   "leveraged"
+  ],
+  "DTYS": [
+   "leveraged"
+  ],
+  "DLBS": [
+   "leveraged"
+  ],
+  "DFVS": [
+   "leveraged"
+  ],
+  "FLAT": [
+   "leveraged"
+  ],
+  "REAL": [
+   "least_active_of_top_2000"
+  ],
+  "VEON": [
+   "least_active_of_top_2000"
+  ],
+  "MLPI": [
+   "least_active_of_top_2000"
+  ],
+  "FXO": [
+   "least_active_of_top_2000"
+  ],
+  "EGHT": [
+   "least_active_of_top_2000"
+  ],
+  "JKE": [
+   "least_active_of_top_2000"
+  ],
+  "CERS": [
+   "least_active_of_top_2000"
+  ],
+  "HEES": [
+   "least_active_of_top_2000"
+  ],
+  "BKD": [
+   "least_active_of_top_2000"
+  ],
+  "REGI": [
+   "least_active_of_top_2000"
+  ],
+  "MMP": [
+   "least_active_of_top_2000"
+  ],
+  "UMBF": [
+   "least_active_of_top_2000"
+  ],
+  "SPLB": [
+   "least_active_of_top_2000"
+  ],
+  "EVOP": [
+   "least_active_of_top_2000"
+  ],
+  "NNN": [
+   "least_active_of_top_2000"
+  ],
+  "WUBA": [
+   "least_active_of_top_2000"
+  ],
+  "ITRI": [
+   "least_active_of_top_2000"
+  ],
+  "NIO": [
+   "least_active_of_top_2000"
+  ],
+  "NTUS": [
+   "least_active_of_top_2000"
+  ],
+  "AN": [
+   "least_active_of_top_2000"
+  ],
+  "LEN.B": [
+   "least_active_of_top_2000"
+  ],
+  "FAAR": [
+   "least_active_of_top_2000"
+  ],
+  "AWI": [
+   "least_active_of_top_2000"
+  ],
+  "QCLN": [
+   "least_active_of_top_2000"
+  ],
+  "DLN": [
+   "least_active_of_top_2000"
+  ],
+  "BEAT": [
+   "least_active_of_top_2000"
+  ],
+  "GGG": [
+   "least_active_of_top_2000"
+  ],
+  "GPRE": [
+   "least_active_of_top_2000"
+  ],
+  "FSV": [
+   "least_active_of_top_2000"
+  ],
+  "PSI": [
+   "least_active_of_top_2000"
+  ],
+  "AYI": [
+   "least_active_of_top_2000"
+  ],
+  "ESGU": [
+   "least_active_of_top_2000"
+  ],
+  "JJSF": [
+   "least_active_of_top_2000"
+  ],
+  "KRC": [
+   "least_active_of_top_2000"
+  ],
+  "NSIT": [
+   "least_active_of_top_2000"
+  ],
+  "MINI": [
+   "least_active_of_top_2000"
+  ],
+  "DOX": [
+   "least_active_of_top_2000"
+  ],
+  "QURE": [
+   "least_active_of_top_2000"
+  ],
+  "OPK": [
+   "least_active_of_top_2000"
+  ],
+  "IBOC": [
+   "least_active_of_top_2000"
+  ],
+  "AMAG": [
+   "halted"
+  ],
+  "CRUS": [
+   "halted"
+  ],
+  "TTMI": [
+   "halted"
+  ],
+  "CYCN": [
+   "halted"
+  ],
+  "NSA": [
+   "halted"
+  ],
+  "AGRX": [
+   "halted"
+  ],
+  "EQ": [
+   "halted"
+  ],
+  "NSA-A": [
+   "halted"
+  ],
+  "SVA": [
+   "halted",
+   "fewest_messages"
+  ],
+  "BRQS": [
+   "halted",
+   "financial_status_flag",
+   "fewest_messages"
+  ],
+  "ZVZZT": [
+   "test_symbol"
+  ],
+  "ZWZZT": [
+   "test_symbol"
+  ],
+  "ZXZZT": [
+   "test_symbol"
+  ],
+  "ZJZZT": [
+   "test_symbol"
+  ],
+  "ZCZZT": [
+   "test_symbol"
+  ],
+  "ZAZZT": [
+   "test_symbol"
+  ],
+  "ZVV": [
+   "test_symbol"
+  ],
+  "ZBZZT": [
+   "test_symbol"
+  ],
+  "CBO": [
+   "test_symbol"
+  ],
+  "NTEST": [
+   "test_symbol"
+  ],
+  "ATEST": [
+   "test_symbol"
+  ],
+  "ATEST.C": [
+   "test_symbol"
+  ],
+  "CBX": [
+   "test_symbol"
+  ],
+  "CTEST": [
+   "test_symbol"
+  ],
+  "IBO": [
+   "test_symbol"
+  ],
+  "IGZ": [
+   "test_symbol"
+  ],
+  "ZEXIT": [
+   "test_symbol"
+  ],
+  "ZIEXT": [
+   "test_symbol"
+  ],
+  "ZTEST": [
+   "test_symbol"
+  ],
+  "ZXIET": [
+   "test_symbol"
+  ],
+  "BH": [
+   "round_lot_not_100"
+  ],
+  "BAC-L": [
+   "round_lot_not_100"
+  ],
+  "DIT": [
+   "round_lot_not_100"
+  ],
+  "NMK-B": [
+   "round_lot_not_100"
+  ],
+  "NMK-C": [
+   "round_lot_not_100"
+  ],
+  "KSU-": [
+   "round_lot_not_100"
+  ],
+  "CMS-B": [
+   "round_lot_not_100"
+  ],
+  "PBFS": [
+   "financial_status_flag"
+  ],
+  "SES": [
+   "financial_status_flag"
+  ],
+  "SSKN": [
+   "financial_status_flag"
+  ],
+  "SNNA": [
+   "financial_status_flag"
+  ],
+  "ATIS": [
+   "financial_status_flag"
+  ],
+  "TEDU": [
+   "financial_status_flag"
+  ],
+  "AFH": [
+   "financial_status_flag"
+  ],
+  "SAEX": [
+   "financial_status_flag"
+  ],
+  "TLF": [
+   "financial_status_flag"
+  ],
+  "SPCB": [
+   "financial_status_flag"
+  ],
+  "ATISW": [
+   "financial_status_flag"
+  ],
+  "ZIONW": [
+   "odd_share_class"
+  ],
+  "AIG+": [
+   "odd_share_class"
+  ],
+  "VKTXW": [
+   "odd_share_class"
+  ],
+  "SHIPZ": [
+   "odd_share_class"
+  ],
+  "TALO+": [
+   "odd_share_class"
+  ],
+  "GDV^": [
+   "odd_share_class"
+  ],
+  "BROGR": [
+   "odd_share_class"
+  ],
+  "ACP^": [
+   "odd_share_class"
+  ],
+  "WRLSR": [
+   "odd_share_class"
+  ],
+  "GIX^": [
+   "odd_share_class"
+  ],
+  "NEE-O": [
+   "odd_share_class"
+  ],
+  "CFXA": [
+   "odd_share_class"
+  ],
+  "WTRU": [
+   "odd_share_class"
+  ],
+  "SOLN": [
+   "odd_share_class"
+  ],
+  "CHNGU": [
+   "odd_share_class"
+  ],
+  "BTE": [
+   "odd_share_class"
+  ],
+  "BPT": [
+   "odd_share_class"
+  ],
+  "MSB": [
+   "odd_share_class"
+  ],
+  "SJT": [
+   "odd_share_class"
+  ],
+  "ROYT": [
+   "odd_share_class"
+  ],
+  "EWZ": [
+   "busiest_non_panel"
+  ],
+  "DIA": [
+   "busiest_non_panel"
+  ],
+  "GDXJ": [
+   "busiest_non_panel"
+  ],
+  "XLK": [
+   "busiest_non_panel"
+  ],
+  "GLD": [
+   "busiest_non_panel"
+  ],
+  "RDS.A": [
+   "busiest_non_panel"
+  ],
+  "XLV": [
+   "busiest_non_panel"
+  ],
+  "XLE": [
+   "busiest_non_panel"
+  ],
+  "GDX": [
+   "busiest_non_panel"
+  ],
+  "PEB-E": [
+   "fewest_messages"
+  ],
+  "UMH-B": [
+   "fewest_messages"
+  ],
+  "TCRZ": [
+   "fewest_messages"
+  ],
+  "GRX-A": [
+   "fewest_messages"
+  ],
+  "ZNWAA": [
+   "fewest_messages"
+  ],
+  "EVLMC": [
+   "fewest_messages"
+  ],
+  "EVSTC": [
+   "fewest_messages"
+  ],
+  "EVGBC": [
+   "fewest_messages"
+  ]
+ }
+}

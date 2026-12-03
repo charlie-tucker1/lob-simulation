@@ -1,0 +1,71 @@
+{
+ "n": 24,
+ "symbols": [
+  "INTC",
+  "CSCO",
+  "MU",
+  "AMD",
+  "BAC",
+  "F",
+  "GE",
+  "T",
+  "PFE",
+  "SIRI",
+  "MSFT",
+  "AAPL",
+  "FB",
+  "NVDA",
+  "QCOM",
+  "JPM",
+  "AMZN",
+  "GOOGL",
+  "TSLA",
+  "NFLX",
+  "BKNG",
+  "SPY",
+  "QQQ",
+  "IWM"
+ ],
+ "train_dates": [
+  "2019-07-30",
+  "2019-08-30",
+  "2019-10-30"
+ ],
+ "messages": {
+  "2019-07-30": 18372195,
+  "2019-08-30": 20461558,
+  "2019-10-30": 18335100
+ },
+ "share_of_day": {
+  "2019-07-30": 0.06638,
+  "2019-08-30": 0.06706,
+  "2019-10-30": 0.06356
+ },
+ "smallest": [
+  "BKNG",
+  213946
+ ],
+ "panel_rank_worst": 938,
+ "excluded": {
+  "ATEST": "test_symbol",
+  "ATEST.C": "test_symbol",
+  "CBO": "test_symbol",
+  "IBO": "test_symbol",
+  "IGZ": "test_symbol",
+  "NTEST": "test_symbol",
+  "ZAZZT": "test_symbol",
+  "ZBZZT": "test_symbol",
+  "ZCZZT": "test_symbol",
+  "ZEXIT": "test_symbol",
+  "ZIEXT": "test_symbol",
+  "ZJZZT": "test_symbol",
+  "ZTEST": "test_symbol",
+  "ZVV": "test_symbol",
+  "ZVZZT": "test_symbol",
+  "ZWZZT": "test_symbol",
+  "ZXIET": "test_symbol",
+  "ZXZZT": "test_symbol"
+ },
+ "excluded_that_would_have_ranked": [],
+ "rule": "panel first, then the symbols with the most visible-book messages summed over the train days; a symbol must have messages on every train day; excluded: test_symbol (authenticity 'T' in the stock directory: Nasdaq's own test issues (ZVZZT, ZXZZT, ...); their order flow is scripted, not a market)"
+}

@@ -1,0 +1,115 @@
+{
+  "variant": "tf-s800-T0.8-C100",
+  "run": "run1",
+  "step": 800,
+  "temperature": 0.8,
+  "context_messages": 100,
+  "no_prefix": false,
+  "checkpoint": "results/train/run1/ckpt-800.pt",
+  "days": {
+    "2019-12-30": {
+      "role": "val",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 8.940605919274082,
+        "se_bits_per_message": 0.030214522087249233,
+        "per_field_bits": {
+          "type": 1.0446737137025504,
+          "side": 0.856872957694417,
+          "offset": 1.9762039206098434,
+          "size": 1.7767441088154072,
+          "dt": 3.286111218451864
+        },
+        "per_message_perplexity": 491.3495482697001
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 8.598692881784093,
+          "se_bits_per_message": 0.021677357424354806,
+          "per_field_bits": {
+            "type": 1.0434211570251988,
+            "side": 0.8122463511392548,
+            "offset": 1.897304115352875,
+            "size": 1.7491011244122041,
+            "dt": 3.0966201338545596
+          },
+          "per_message_perplexity": 387.67204118237873
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 8.434124728801399,
+          "se_bits_per_message": 0.018276389508581826,
+          "per_field_bits": {
+            "type": 1.035868681953435,
+            "side": 0.8052141979971514,
+            "offset": 1.8456442578667012,
+            "size": 1.6746800516701046,
+            "dt": 3.0727175393140054
+          },
+          "per_message_perplexity": 345.87926748482676
+        }
+      }
+    },
+    "2020-01-30": {
+      "role": "test",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 8.034486382703353,
+        "se_bits_per_message": 0.028554984502132844,
+        "per_field_bits": {
+          "type": 1.021953935116623,
+          "side": 0.8303027883862123,
+          "offset": 1.697996349491438,
+          "size": 1.247672604226557,
+          "dt": 3.2365607054825234
+        },
+        "per_message_perplexity": 262.193186058146
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 7.714869424130447,
+          "se_bits_per_message": 0.020912050132725193,
+          "per_field_bits": {
+            "type": 1.0177995723206783,
+            "side": 0.7988755242275268,
+            "offset": 1.6012691629768467,
+            "size": 1.256366494222641,
+            "dt": 3.0405586703827554
+          },
+          "per_message_perplexity": 210.09083603141704
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 7.645972553559454,
+          "se_bits_per_message": 0.0176763825814051,
+          "per_field_bits": {
+            "type": 1.0169429807292394,
+            "side": 0.7925152682370281,
+            "offset": 1.5805551801905284,
+            "size": 1.232365996841633,
+            "dt": 3.0235931275610244
+          },
+          "per_message_perplexity": 200.29360561804702
+        }
+      }
+    }
+  },
+  "check_against_training": {
+    "perplexity_json_per_message": 345.8792570510837,
+    "recomputed_per_message": 345.87926748482676,
+    "relative_difference": 3.016585367405028e-08
+  },
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "wall_s": 15.02,
+  "definition": "last_message: bits of the last message of each window of `context` messages under softmax(logits / temperature) restricted to each position's field, the distribution lobfid.sample.ModelBatchSampler draws from; all_positions: every message of the 400 windows of lobfid.train.evaluate",
+  "written": "Tue Nov 24 15:32:39 EST 2026",
+  "written_utc": "Tue Nov 24 20:32:39 UTC 2026",
+  "checkpoint_sha": "f382384df01c880a1a7b3998a17af6c7b85725cc4600526dbc4109e2a3173ff3"
+}

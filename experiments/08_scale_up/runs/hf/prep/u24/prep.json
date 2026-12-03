@@ -1,0 +1,159 @@
+{
+ "count_seconds": {},
+ "pack_seconds": {
+  "2019-07-30": {
+   "parse": 65.9,
+   "total": 71.4
+  },
+  "2019-08-30": {
+   "parse": 70.6,
+   "total": 76.7
+  },
+  "2019-10-30": {
+   "parse": 70.6,
+   "total": 76.2
+  },
+  "2019-01-30": {
+   "parse": 84.6,
+   "total": 93.6
+  },
+  "2019-03-27": {
+   "parse": 112.8,
+   "total": 123.3
+  },
+  "2019-12-30": {
+   "parse": 63.1,
+   "total": 68.8
+  }
+ },
+ "stage_raw_seconds": 42.3,
+ "days": {
+  "2019-07-30": {
+   "role": "train",
+   "symbols": 24,
+   "messages": 18372195,
+   "pack_bytes": 187585444,
+   "absent": [],
+   "failed": {},
+   "feed_stats": {
+    "messages": 282229684,
+    "missing_ref": 0,
+    "crossed_books": 0,
+    "unknown": 0,
+    "malformed": 0,
+    "rejected": 0,
+    "dup_ref": 0,
+    "clamped": 0,
+    "selected": 24
+   }
+  },
+  "2019-08-30": {
+   "role": "train",
+   "symbols": 24,
+   "messages": 20461558,
+   "pack_bytes": 212736626,
+   "absent": [],
+   "failed": {},
+   "feed_stats": {
+    "messages": 310317357,
+    "missing_ref": 0,
+    "crossed_books": 0,
+    "unknown": 0,
+    "malformed": 0,
+    "rejected": 0,
+    "dup_ref": 0,
+    "clamped": 0,
+    "selected": 24
+   }
+  },
+  "2019-10-30": {
+   "role": "train",
+   "symbols": 24,
+   "messages": 18335100,
+   "pack_bytes": 188215395,
+   "absent": [],
+   "failed": {},
+   "feed_stats": {
+    "messages": 293989079,
+    "missing_ref": 0,
+    "crossed_books": 0,
+    "unknown": 0,
+    "malformed": 0,
+    "rejected": 0,
+    "dup_ref": 0,
+    "clamped": 0,
+    "selected": 24
+   }
+  },
+  "2019-01-30": {
+   "role": "train (extra day)",
+   "symbols": 24,
+   "messages": 28167767,
+   "pack_bytes": 283747865,
+   "absent": [],
+   "failed": {},
+   "feed_stats": {
+    "messages": 368366634,
+    "missing_ref": 0,
+    "crossed_books": 0,
+    "unknown": 0,
+    "malformed": 0,
+    "rejected": 0,
+    "dup_ref": 0,
+    "clamped": 0,
+    "selected": 24
+   }
+  },
+  "2019-03-27": {
+   "role": "train (extra day)",
+   "symbols": 24,
+   "messages": 33307361,
+   "pack_bytes": 336290631,
+   "absent": [],
+   "failed": {},
+   "feed_stats": {
+    "messages": 422264305,
+    "missing_ref": 0,
+    "crossed_books": 0,
+    "unknown": 0,
+    "malformed": 0,
+    "rejected": 0,
+    "dup_ref": 0,
+    "clamped": 0,
+    "selected": 24
+   }
+  },
+  "2019-12-30": {
+   "role": "validation",
+   "symbols": 24,
+   "messages": 18551523,
+   "pack_bytes": 189355721,
+   "absent": [],
+   "failed": {},
+   "feed_stats": {
+    "messages": 268744780,
+    "missing_ref": 0,
+    "crossed_books": 0,
+    "unknown": 0,
+    "malformed": 0,
+    "rejected": 0,
+    "dup_ref": 0,
+    "clamped": 0,
+    "selected": 24
+   }
+  }
+ },
+ "universe": 24,
+ "train_days": [
+  "2019-07-30",
+  "2019-08-30",
+  "2019-10-30"
+ ],
+ "val_days": [
+  "2019-12-30"
+ ],
+ "workers": 6,
+ "wall_seconds_this_call": 168.2,
+ "pack_bytes_total": 1397931682,
+ "messages_total": 137195504
+}

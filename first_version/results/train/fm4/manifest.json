@@ -1,0 +1,275 @@
+{
+  "run": "fm4",
+  "exploratory": "EXPLORATORY: added 2026-12-01 after the registered analysis; enters no registered correlation",
+  "config": {
+    "train_dates": [
+      "2019-07-30",
+      "2019-08-30",
+      "2019-10-30"
+    ],
+    "val_date": "2019-12-30",
+    "ctx_msgs": 100,
+    "steps": 4000,
+    "ckpt_every": 800,
+    "lr": 0.0003,
+    "warmup": 500,
+    "batch": 32,
+    "seed": 20261030,
+    "run": "fm4",
+    "repeats": 4,
+    "flow_weight": 1.0,
+    "offset_atoms": "-1,0,1,2,3,4,5,6,7,8,9,10",
+    "size_atoms": "100,200,300,400,500,600,700,800,900,1000",
+    "dt_atoms": "0",
+    "offset_dequant": 1.0,
+    "head_width": 256,
+    "head_blocks": 4,
+    "fourier": 0,
+    "eval_euler": [
+      8,
+      16,
+      32
+    ],
+    "build_only": false
+  },
+  "git_sha": "9dc783a6e7e103d3f67f6b4669cf83476a0fb65e",
+  "torch": "2.14.1+cu130",
+  "device": "cuda",
+  "n_params": {
+    "backbone_non_embedding": 4739072,
+    "embeddings": 155904,
+    "class_head": 588016,
+    "flow_head": 950787
+  },
+  "model_config": {
+    "vocab": 69,
+    "factor_sizes": [
+      4,
+      2,
+      13,
+      11,
+      2
+    ],
+    "d": 256,
+    "layers": 6,
+    "heads": 4,
+    "ffn": 1024,
+    "max_len": 540,
+    "head_width": 256,
+    "head_blocks": 4,
+    "fourier": 0
+  },
+  "codec": {
+    "K": 15,
+    "atoms": [
+      [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900,
+        1000
+      ],
+      [
+        0
+      ]
+    ],
+    "mean": [
+      12.243850593686027,
+      4.369653140529672,
+      12.083954458746808
+    ],
+    "std": [
+      1.5771281016299166,
+      1.6256508773145697,
+      3.8731396275787273
+    ],
+    "size_max": 24000,
+    "dt_max": 7136299182,
+    "offset_dequant": 1.0
+  },
+  "n_classes": 2288,
+  "atom_share_train": {
+    "offset": 0.9942255295200151,
+    "size": 0.8971958442393762,
+    "dt": 0.05793989690997937
+  },
+  "vocab": 69,
+  "dataset_files": {
+    "tokens-2019-07-30.npy": "2c6a81a4f16a75cc2fd20dc38b66e96f5a648236204bbbef3a10a2d40a6b4ca9",
+    "prefix-2019-07-30.npy": "8151b6a344ecbd3ab5504b03e2717a5498dd9978666b2e8bc8fc4a3d97d6abc9",
+    "keep-2019-07-30.npy": "2705495a5ddb23eab103db318ce305b72ec9cb90670e2d3009e6a11d6ee6e576",
+    "tokens-2019-08-30.npy": "ad6397aab71b527771af022a43e4c01c386712e34fb05c8f98ddc73594838a2e",
+    "prefix-2019-08-30.npy": "c985663059459815e38feade00a522d365ed44dc38eb80a48d7ffb9b1dc15985",
+    "keep-2019-08-30.npy": "f221ed1cb5f22a395d9a5821c9da8ce586941143f57d0757305df94088cdad78",
+    "tokens-2019-10-30.npy": "29e71d40e0a5d04366e20ce25c90c127341a481f3f378d2c219bdb5d68fa029c",
+    "prefix-2019-10-30.npy": "1cdbda96666903545a1e53514fc95bdedb495de1e2fd82a3b9a187004709df1c",
+    "keep-2019-10-30.npy": "7b43d8ec668d56e7edbd7ace2c7908bf575ecd0a05769d528403f6faba2ed842",
+    "tokens-2019-12-30.npy": "4f1b8bc2f59635e439795b474e483bb6bd86766c5c790cd7d0b53b94682c716f",
+    "prefix-2019-12-30.npy": "11e7842bc32be42eb629b14e56c29f16d7121f2446409568fa0db52e11f41ac3",
+    "keep-2019-12-30.npy": "5289d92dd308f57ce01601b54afd91c23b7a739b3f8215f39bfa03f5b1f40a6b",
+    "tokens-2020-01-30.npy": "be7ba0af3979aa3899f323b653ad5a7c82ced342eaf639f5170487131d48c4cc",
+    "prefix-2020-01-30.npy": "2d68a58f28f2bb5630f65215a15c76104aed52efb89c16d97458ff214b5c868f",
+    "keep-2020-01-30.npy": "4b24cbaf15459e2879576d898527d5080dfc3ffc46b7d0ce014585fb64f790e3",
+    "bins.pkl": "337b910c5e33443adcc9f30d2011f4d49b8af218490bda0a887fd111854e0359"
+  },
+  "exact_files": {
+    "exact-2019-07-30.npy": "69a989024c754bdc1f8c19c32f9523058cc5a5d6664aa038cca3da35ff899fe4",
+    "exact-2019-08-30.npy": "b9159d2196240630eb56da70d5b77afd9ccb758b2d80df9d7a285c3238779c14",
+    "exact-2019-10-30.npy": "e4b6919433677105cebf860450a524b943757c99e4239ff2dbd6413b391d865c",
+    "exact-2019-12-30.npy": "c0f962199c8398ef1b0cb8fe9f7c3fc8f10f606e981dcf7c4154c79fcf481999"
+  },
+  "train_windows_available": 2238523,
+  "checkpoints": {
+    "800": {
+      "path": "results/train/fm4/ckpt-800.pt",
+      "sha256": "f1f92d884411c76e8067d5627a9752e32df7d5edac918fd187eff55ef6b30f88",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 3.80785517578125,
+        "type_side_nll_nats": 1.2356074951171876,
+        "flow_loss": 1.2648131400346756
+      },
+      "train_loss": 4.598809242248535,
+      "train_class": 3.551475763320923,
+      "train_flow": 1.0473332405090332
+    },
+    "1600": {
+      "path": "results/train/fm4/ckpt-1600.pt",
+      "sha256": "f9cf8881da18af66f5756d293f78e50b6ca040a923235d54a2c2287054f2459e",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 3.543215869140625,
+        "type_side_nll_nats": 1.1558824462890624,
+        "flow_loss": 1.104132667183876
+      },
+      "train_loss": 4.069064140319824,
+      "train_class": 3.2155468463897705,
+      "train_flow": 0.8535175323486328
+    },
+    "2400": {
+      "path": "results/train/fm4/ckpt-2400.pt",
+      "sha256": "5b61c957dd88c68738069b244ebb39ffc3035d0a19c9e67baf1aad7cdb4c1dfa",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 3.47703984375,
+        "type_side_nll_nats": 1.135684814453125,
+        "flow_loss": 1.1176564693450928
+      },
+      "train_loss": 4.190155029296875,
+      "train_class": 3.2251033782958984,
+      "train_flow": 0.9650517702102661
+    },
+    "3200": {
+      "path": "results/train/fm4/ckpt-3200.pt",
+      "sha256": "04bd304dceb1043494cdfc9321a51fccb4168fc363b1e73ebf1be6b01173de56",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 3.4557097900390623,
+        "type_side_nll_nats": 1.12506298828125,
+        "flow_loss": 1.0800452083349228
+      },
+      "train_loss": 4.000728130340576,
+      "train_class": 3.0712435245513916,
+      "train_flow": 0.929484486579895
+    },
+    "4000": {
+      "path": "results/train/fm4/ckpt-4000.pt",
+      "sha256": "bc8c504fd03726361705d4b2ddde5bf88023c8bb845f04e4e0aa4430bb299a79",
+      "val": {
+        "n_windows": 400,
+        "n_messages": 40000,
+        "class_nll_nats": 3.4133108154296874,
+        "type_side_nll_nats": 1.123061767578125,
+        "flow_loss": 1.0966542810201645,
+        "one_step": {
+          "note": "one sampled next message per real validation context against the real next message; tv = total variation distance",
+          "real_shares": {
+            "size_100": 0.6472,
+            "size_round_lot": 0.8811,
+            "dt_zero": 0.059050000000000005,
+            "offset_zero": 0.6007250000000001,
+            "offset_negative": 0.0054,
+            "offset_beyond_k": 0.0
+          },
+          "8": {
+            "tv_type_side": 0.023225000000000016,
+            "tv_offset": 0.05462500000000001,
+            "tv_size_16_bins": 0.05057499999999999,
+            "tv_dt_16_bins": 0.07370000000000002,
+            "shares": {
+              "size_100": 0.64495,
+              "size_round_lot": 0.9133,
+              "dt_zero": 0.055875,
+              "offset_zero": 0.6249250000000001,
+              "offset_negative": 0.0070750000000000006,
+              "offset_beyond_k": 7.500000000000001e-05
+            }
+          },
+          "16": {
+            "tv_type_side": 0.015600000000000006,
+            "tv_offset": 0.05127499999999997,
+            "tv_size_16_bins": 0.04707499999999998,
+            "tv_dt_16_bins": 0.06027500000000001,
+            "shares": {
+              "size_100": 0.6419750000000001,
+              "size_round_lot": 0.910875,
+              "dt_zero": 0.057425000000000004,
+              "offset_zero": 0.621475,
+              "offset_negative": 0.006725,
+              "offset_beyond_k": 0.000125
+            }
+          },
+          "32": {
+            "tv_type_side": 0.01900000000000001,
+            "tv_offset": 0.052525,
+            "tv_size_16_bins": 0.047850000000000004,
+            "tv_dt_16_bins": 0.060625000000000005,
+            "shares": {
+              "size_100": 0.6451,
+              "size_round_lot": 0.9103,
+              "dt_zero": 0.056425,
+              "offset_zero": 0.620975,
+              "offset_negative": 0.006875,
+              "offset_beyond_k": 0.000175
+            }
+          }
+        }
+      },
+      "train_loss": 3.8331899642944336,
+      "train_class": 2.9669811725616455,
+      "train_flow": 0.8662086725234985
+    }
+  },
+  "likelihood": "none: flow matching gives no exact bits per message",
+  "torch_init_seeded": true,
+  "started": "2026-12-01 07:45:29 EST",
+  "command": "lobfid/fm_train.py --run fm4 --dt-atoms 0 --size-atoms 100,200,300,400,500,600,700,800,900,1000 --offset-atoms=-1,0,1,2,3,4,5,6,7,8,9,10",
+  "steps_done": 4000,
+  "wall_s": 204.8,
+  "steps_per_s": 19.534,
+  "peak_vram_gib": 1.7697482109069824,
+  "ended": "2026-12-01 07:48:54 EST"
+}

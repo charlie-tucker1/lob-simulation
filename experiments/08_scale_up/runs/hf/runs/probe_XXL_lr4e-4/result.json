@@ -1,0 +1,280 @@
+{
+ "name": "probe_XXL_lr4e-4",
+ "size": "XXL",
+ "universe": 9000,
+ "train_days": [
+  "2019-10-30"
+ ],
+ "message_steps": 65536000,
+ "steps": 4000,
+ "batch": 128,
+ "n_ctx": 128,
+ "lr": 0.0004,
+ "warmup": 400,
+ "seed": 0,
+ "keep": "final",
+ "checks": 8,
+ "amp": "bf16",
+ "schema": "v2",
+ "variant": "pcl",
+ "pos": "count",
+ "params": 215779574,
+ "train_messages": 286832012,
+ "train_symbol_days": 8607,
+ "left_out_of_the_pool": {},
+ "data_on": "memory-mapped (57.7 GB)",
+ "compiled": false,
+ "passes_over_data": 0.2285,
+ "curve": [
+  {
+   "step": 500,
+   "train_bpm": 18.035,
+   "val_bpm": 18.8969,
+   "val_intc_bpm": 17.5187,
+   "trainday_panel_bpm": 18.7355,
+   "sec": 69.8
+  },
+  {
+   "step": 1000,
+   "train_bpm": 16.7427,
+   "val_bpm": 17.9621,
+   "val_intc_bpm": 16.6504,
+   "trainday_panel_bpm": 17.639,
+   "sec": 135.9
+  },
+  {
+   "step": 1500,
+   "train_bpm": 16.2092,
+   "val_bpm": 17.5314,
+   "val_intc_bpm": 16.2966,
+   "trainday_panel_bpm": 17.1333,
+   "sec": 202.2
+  },
+  {
+   "step": 2000,
+   "train_bpm": 15.8353,
+   "val_bpm": 17.2628,
+   "val_intc_bpm": 16.1143,
+   "trainday_panel_bpm": 16.8135,
+   "sec": 268.9
+  },
+  {
+   "step": 2500,
+   "train_bpm": 15.5744,
+   "val_bpm": 17.0477,
+   "val_intc_bpm": 15.9133,
+   "trainday_panel_bpm": 16.561,
+   "sec": 342.1
+  },
+  {
+   "step": 3000,
+   "train_bpm": 15.4125,
+   "val_bpm": 16.914,
+   "val_intc_bpm": 15.801,
+   "trainday_panel_bpm": 16.3725,
+   "sec": 408.0
+  },
+  {
+   "step": 3500,
+   "train_bpm": 15.2767,
+   "val_bpm": 16.8089,
+   "val_intc_bpm": 15.7335,
+   "trainday_panel_bpm": 16.2521,
+   "sec": 473.7
+  },
+  {
+   "step": 4000,
+   "train_bpm": 15.2086,
+   "val_bpm": 16.7584,
+   "val_intc_bpm": 15.7016,
+   "trainday_panel_bpm": 16.1831,
+   "sec": 539.4
+  }
+ ],
+ "best_val_subset": 16.75841455989414,
+ "final_val_subset": 16.7584,
+ "kept": "final weights",
+ "steps_done": 4000,
+ "train_sec": 539.4,
+ "calls": 1,
+ "messages_seen": 65536000,
+ "curve_columns": {
+  "val_bpm": "validation day, panel spans (model part only, bf16): decides which weights are kept",
+  "trainday_panel_bpm": "the same spans rule on the panel symbols of train day 2019-10-30"
+ },
+ "peak_vram_gb": 21.07,
+ "eval_sec": 6.7,
+ "val": {
+  "all": {
+   "n": 749489,
+   "groups": {
+    "time": 19.0174,
+    "type": 0.9929,
+    "side": 0.2485,
+    "price": 0.6721,
+    "size": 1.3784,
+    "ref": 2.0488,
+    "misc": 0.0012,
+    "id": 0.0
+   },
+   "total": 24.3593
+  },
+  "rth": {
+   "n": 740569,
+   "groups": {
+    "time": 19.1027,
+    "type": 1.0041,
+    "side": 0.2513,
+    "price": 0.6774,
+    "size": 1.3936,
+    "ref": 2.0349,
+    "misc": 0.0011,
+    "id": 0.0
+   },
+   "total": 24.4649
+  },
+  "outside_rth": {
+   "n": 8920,
+   "groups": {
+    "time": 11.9348,
+    "type": 0.0662,
+    "side": 0.0182,
+    "price": 0.2286,
+    "size": 0.1238,
+    "ref": 3.2059,
+    "misc": 0.0127,
+    "id": 0.0
+   },
+   "total": 15.5902
+  },
+  "by_class": {
+   "add": {
+    "n": 351663,
+    "groups": {
+     "time": 19.1293,
+     "type": 0.8714,
+     "side": 0.5296,
+     "price": 1.3845,
+     "size": 2.7598,
+     "ref": 0.0,
+     "misc": 0.0017,
+     "id": 0.0
+    },
+    "total": 24.6763
+   },
+   "delete": {
+    "n": 336548,
+    "groups": {
+     "time": 20.0316,
+     "type": 0.889,
+     "side": 0.0,
+     "price": 0.0,
+     "size": 0.0,
+     "ref": 4.0915,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "total": 25.0121
+   },
+   "cancel": {
+    "n": 1722,
+    "groups": {
+     "time": 25.2945,
+     "type": 6.4468,
+     "side": 0.0,
+     "price": 0.0,
+     "size": 1.4351,
+     "ref": 4.9015,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "total": 38.0778
+   },
+   "exec": {
+    "n": 19405,
+    "groups": {
+     "time": 8.4739,
+     "type": 2.1075,
+     "side": 0.0,
+     "price": 0.0025,
+     "size": 1.9041,
+     "ref": 0.9515,
+     "misc": 0.0148,
+     "id": 0.0
+    },
+    "total": 13.4543
+   },
+   "replace": {
+    "n": 40151,
+    "groups": {
+     "time": 14.3632,
+     "type": 2.1556,
+     "side": 0.0,
+     "price": 0.4185,
+     "size": 0.5772,
+     "ref": 3.2793,
+     "misc": 0.0,
+     "id": 0.0
+    },
+    "total": 20.7939
+   }
+  },
+  "touch_change": {
+   "n": 8430,
+   "groups": {
+    "time": 13.229,
+    "type": 1.168,
+    "side": 0.3367,
+    "price": 1.1774,
+    "size": 1.3356,
+    "ref": 0.9819,
+    "misc": 0.0,
+    "id": 0.0
+   },
+   "total": 18.2286
+  }
+ },
+ "val_slot_bpm": {
+  "type": 0.9928,
+  "dt_oct": 3.0628,
+  "dt_m1": 3.6816,
+  "dt_m2": 3.861,
+  "side": 0.2484,
+  "ptr": 0.9918,
+  "rside": 0.1199,
+  "level": 0.4081,
+  "lcache": 0.0281,
+  "lesc": 0.0106,
+  "rank": 0.4633,
+  "resc": 0.0018,
+  "szeq": 0.0199,
+  "size": 1.0892,
+  "size_m": 0.1187,
+  "pmove": 0.0212,
+  "poff": 0.6157,
+  "pcache": 0.0062,
+  "pesc": 0.0024,
+  "pcents": 0.0177,
+  "sub": 0.0,
+  "mpid": 0.0008,
+  "print": 0.0004
+ },
+ "accounting": "ideal codelength, Track B, frozen weights, bf16, INTC 2019-12-30 whole day",
+ "init_sha256": "94edd83ac0e1e82727ff0732fd87fafcd9ea62310b3d4902b3ad88ad632feb5c",
+ "code": {
+  "sha256": "5f562fb2c8b03ebf10701f6b205300874a4d592187b7e95fc875e1256d6ddf91",
+  "modules": 20
+ },
+ "machine": {
+  "python": "3.12.16",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.5.5",
+  "cpus": 192,
+  "cuda": true,
+  "ram_gb": 2000.0,
+  "gpu": "NVIDIA H200",
+  "vram_gb": 139.8,
+  "cuda_runtime": "13.0",
+  "driver": "595.112.13"
+ }
+}

@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "gpu: needs a CUDA device (skipped without one)",
+    "data: needs data/segments/<day 1>/ (skipped without it)",
+]

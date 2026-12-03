@@ -1,0 +1,225 @@
+{
+  "label": "sampling floor on one real sample",
+  "command": "~/venvs/lobbench/bin/python run_bench.py --data_dir data/bench --stock INTC --time_period 2019-08-30 --model_name floor-2019-08-30-2019-12-30 --save_dir results/floor/own-bound --div_only --div_error_bounds --divergence_horizon 100",
+  "returncode": 0,
+  "wall_s": 196.31,
+  "stderr_tail": "\n0it [00:00, ?it/s]\n113it [00:00, 1127.43it/s]\n200it [00:00, 1138.53it/s]\n",
+  "horizon": 100,
+  "pair": "floor-2019-08-30-2019-12-30",
+  "scores": {
+    "spread": {
+      "per_horizon": [
+        0.0007514544130423732,
+        0.0008426061276130027,
+        0.0007550722190297447,
+        0.0005879298812078472
+      ],
+      "median": 0.000753263316036059
+    },
+    "orderbook_imbalance": {
+      "per_horizon": [
+        0.016217800898833595,
+        0.015735646418810888,
+        0.01603318130184579,
+        0.016150916538891485
+      ],
+      "median": 0.016092048920368637
+    },
+    "log_inter_arrival_time": {
+      "per_horizon": [
+        0.014768978945499351,
+        0.01474449723746209,
+        0.014967456374254926,
+        0.015128022532701766
+      ],
+      "median": 0.014868217659877139
+    },
+    "log_time_to_cancel": {
+      "per_horizon": [
+        0.017261504722153445,
+        0.017902838470039716,
+        0.016816039814421004,
+        0.017248255697967476
+      ],
+      "median": 0.017254880210060462
+    },
+    "ask_volume_touch": {
+      "per_horizon": [
+        0.016779975426879867,
+        0.016431750172754736,
+        0.016311228456398506,
+        0.016618815414801022
+      ],
+      "median": 0.01652528279377788
+    },
+    "bid_volume_touch": {
+      "per_horizon": [
+        0.016749457409100287,
+        0.016490801270337363,
+        0.016463763963919496,
+        0.016208048213428753
+      ],
+      "median": 0.016477282617128428
+    },
+    "ask_volume": {
+      "per_horizon": [
+        0.0142667169318681,
+        0.014058586276381601,
+        0.014236360569454421,
+        0.0141635898630944
+      ],
+      "median": 0.014199975216274412
+    },
+    "bid_volume": {
+      "per_horizon": [
+        0.01485366307900018,
+        0.01495735061935707,
+        0.015187880745443826,
+        0.01516916516916517
+      ],
+      "median": 0.01506325789426112
+    },
+    "limit_ask_order_depth": {
+      "per_horizon": [
+        0.01743485551478072,
+        0.017115306717172044,
+        0.017249875402198862,
+        0.017136618155758756
+      ],
+      "median": 0.017193246778978807
+    },
+    "limit_bid_order_depth": {
+      "per_horizon": [
+        0.01777794835134014,
+        0.018069371793828566,
+        0.01720110382799915,
+        0.017121188576953654
+      ],
+      "median": 0.017489526089669645
+    },
+    "ask_cancellation_depth": {
+      "per_horizon": [
+        0.019420100823753554,
+        0.01973944165294182,
+        0.01916565204153242,
+        0.0189595848364646
+      ],
+      "median": 0.019292876432642988
+    },
+    "bid_cancellation_depth": {
+      "per_horizon": [
+        0.01736952982964249,
+        0.016720608612303418,
+        0.01747611243497859,
+        0.017324532323663554
+      ],
+      "median": 0.017347031076653023
+    },
+    "limit_ask_order_levels": {
+      "per_horizon": [
+        0.0078117904964737596,
+        0.008004739775250591,
+        0.0076147963519958535,
+        0.008103176538494572
+      ],
+      "median": 0.007908265135862175
+    },
+    "limit_bid_order_levels": {
+      "per_horizon": [
+        0.008111987678487479,
+        0.00801172061186629,
+        0.008148665611516507,
+        0.007869453731474501
+      ],
+      "median": 0.008061854145176885
+    },
+    "ask_cancellation_levels": {
+      "per_horizon": [
+        0.008416126051193216,
+        0.008170461185422829,
+        0.008805367768641503,
+        0.008923084608823595
+      ],
+      "median": 0.00861074690991736
+    },
+    "bid_cancellation_levels": {
+      "per_horizon": [
+        0.008784364169994917,
+        0.008903118605438156,
+        0.008070421600838366,
+        0.008338443550945538
+      ],
+      "median": 0.008561403860470228
+    },
+    "vol_per_min": {
+      "per_horizon": [
+        0.147057322239804,
+        0.15564486664230912,
+        0.14640198511166252,
+        0.14884481701083624
+      ],
+      "median": 0.14795106962532012
+    },
+    "ofi": {
+      "per_horizon": [
+        0.02082891165431856,
+        0.020568553331798713,
+        0.02036797443880254,
+        0.020271129649000214
+      ],
+      "median": 0.020468263885300625
+    },
+    "ofi_up": {
+      "per_horizon": [
+        0.12204054453980467,
+        0.12385023966835085,
+        0.11939638494278922,
+        0.12100713324608778
+      ],
+      "median": 0.12152383889294623
+    },
+    "ofi_stay": {
+      "per_horizon": [
+        0.02079312397281197,
+        0.020196149296678595,
+        0.020497695132160428,
+        0.020491768582715085
+      ],
+      "median": 0.020494731857437755
+    },
+    "ofi_down": {
+      "per_horizon": [
+        0.10708636507434356,
+        0.11059606584655614,
+        0.10644606535017494,
+        0.11293289294119972
+      ],
+      "median": 0.10884121546044985
+    }
+  },
+  "pickle": "results/floor/own-bound/scores/scores_div_INTC_REAL_100_20261028_081646.pkl",
+  "pickle_structure": {
+    "spread": "<class 'tuple'> len=3",
+    "orderbook_imbalance": "<class 'tuple'> len=3",
+    "log_inter_arrival_time": "<class 'tuple'> len=3",
+    "log_time_to_cancel": "<class 'tuple'> len=3",
+    "ask_volume_touch": "<class 'tuple'> len=3",
+    "bid_volume_touch": "<class 'tuple'> len=3",
+    "ask_volume": "<class 'tuple'> len=3",
+    "bid_volume": "<class 'tuple'> len=3",
+    "limit_ask_order_depth": "<class 'tuple'> len=3",
+    "limit_bid_order_depth": "<class 'tuple'> len=3",
+    "ask_cancellation_depth": "<class 'tuple'> len=3",
+    "bid_cancellation_depth": "<class 'tuple'> len=3",
+    "limit_ask_order_levels": "<class 'tuple'> len=3",
+    "limit_bid_order_levels": "<class 'tuple'> len=3",
+    "ask_cancellation_levels": "<class 'tuple'> len=3",
+    "bid_cancellation_levels": "<class 'tuple'> len=3",
+    "vol_per_min": "<class 'tuple'> len=3",
+    "ofi": "<class 'tuple'> len=3",
+    "ofi_up": "<class 'tuple'> len=3",
+    "ofi_stay": "<class 'tuple'> len=3",
+    "ofi_down": "<class 'tuple'> len=3"
+  },
+  "meaning": "per score, the 99th percentile of 100 i.i.d. bootstrap L1 losses with real data duplicated as generated (metrics._bootstrap, seed 12345; scoring.calc_baseline_errors_by_score, ci_alpha=0.98), one value per horizon window"
+}

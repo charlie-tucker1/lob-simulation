@@ -1,0 +1,8 @@
+# What t17_prep.py needs on a rented CPU machine (Python 3.12): the pins of experiments/08_scale_up/requirements.txt
+# without torch (nothing here runs a model).
+numpy==2.5.5
+numba==0.68.1
+itch-book==0.2.1
+pyarrow==26.0.1
+zstandard==0.25.0
+tzdata==2026.6

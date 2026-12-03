@@ -1,0 +1,50 @@
+{
+ "what": "Edits to the frozen codec files made AFTER every measurement of this experiment, by the independent check (experiments/02b_lobzip_cm_check). FROZEN.json is left as it was written.",
+ "edited_at": "2026-11-18 08:56 EST",
+ "edited_by": "the independent tester of this experiment",
+ "files_sha256_before": {
+  "model.py": "8842870b0e8945065470f5d8e101dd57c2bdfc5f806b77251f564720a8db7861",
+  "codec.py": "0859c0c223aabf8def38c3203a962b844f8d4939646d219b4b5ada9390df5d02"
+ },
+ "files_sha256_after": {
+  "model.py": "f1a4463f456c5d9507ff138f5a891b48aebb19d0188b1276355bbcccb3ea476e",
+  "mix.py": "e5beff6a81018cd82b15f86f74c5f5ca345cae6d917906c4f2205e0a5bbd2aab",
+  "codec.py": "658338f6111fa386a7dc3a4ed945d8454dc7f3b6e91d7c2b14a15edf94d25613",
+  "_jit.py": "f2e7badb4ccf825eaf7bf0c2bb5bfeed754d0e65e537ff9b6f30bcb64dfc9b22"
+ },
+ "untouched": [
+  "mix.py",
+  "_jit.py",
+  "__init__.py",
+  "gen.py (as the builder left it at 22:15:07 on 2026-11-17)"
+ ],
+ "edits": [
+  {
+   "file": "model.py",
+   "what": "new function gen_price(); code_price() calls it at its two exits when Z[P_GEN] is set, in place of the two range clamps and one of the two lock clamps that were there",
+   "why": "generation only: (1) the 7-bit sub-cent tree can decode 100..127, which raised the price by a tick after the test against the opposite best; (2) with the opposite best at a price limit the lock clamp pushed the price out of range and the range clamp put it back onto the opposite best. Both made the generator emit new orders that lock or cross the book.",
+   "reached_when_coding_or_decoding_a_file": false
+  },
+  {
+   "file": "codec.py",
+   "what": "decompress() turns a MemoryError while allocating for the header's message count into the documented ValueError",
+   "why": "a damaged count of 2^31 or more raised MemoryError",
+   "reached_when_coding_or_decoding_a_file": "only on the error path"
+  }
+ ],
+ "diff": "experiments/02b_lobzip_cm_check/post_freeze.diff",
+ "originals": "data/cm_check/before_fix/{model.py,codec.py} (SHA-256 equal to FROZEN.json)",
+ "evidence_that_coding_is_unchanged": {
+  "how": "all 456 compressed files of the experiment were decoded again with the edited code by a process that cannot open a stream (decode_only.py), and compared in another process (compare.py): ten columns equal, and the decoder's per-message codelength array bit-identical to the array saved by the experiment's encoder",
+  "files": 456,
+  "exact": 456,
+  "codelength_arrays_identical": 312,
+  "finished": "2026-11-18 09:11 EST",
+  "where": "data/cm_check/after_fix/",
+  "encoder_sample": "11 symbol-days compressed again with the edited code are byte-identical to the files on disk (experiments/02b_lobzip_cm_check/out/reencode.json)"
+ },
+ "tests": "tests/test_cm_check.py (10 tests; 5 of them fail on the frozen code, as they should), tests/test_cm.py unchanged",
+ "what_the_edit_changes_in_this_readme": "only the generation numbers of sections 0 and 10 (run.py generate and gen_look.py were rerun; the builder's outputs are kept in data/cm_check/before_fix/)",
+ "cm_hash_before": "36d7de9d59d93669261a4ba09704cb7e813f0db5c819f5cc8c96b86dcc404f3f",
+ "cm_hash_after": "4073a71366fe166e5d021b2a33aa0dcba485916b17041a0cc5d525176f525c40"
+}

@@ -1,0 +1,83 @@
+{
+  "n_rollouts": 200,
+  "counters": {
+    "steps": 79867,
+    "samples": 80595,
+    "invalid": 741,
+    "invalid_cancel_at_empty": 324,
+    "invalid_market_at_empty": 0,
+    "invalid_offset_beyond_k": 40,
+    "invalid_crossing": 377,
+    "crossing_attempts": 377,
+    "empty_touch_steps": 0,
+    "cancel_clipped": 535,
+    "skipped_steps": 13,
+    "market_exhausted": 0,
+    "messages_written": 80000,
+    "snapped_cancels": 0
+  },
+  "invalid_rate": 0.009194118741857436,
+  "invalid_rate_by_reason": {
+    "invalid_cancel_at_empty": 0.004020100502512563,
+    "invalid_market_at_empty": 0.0,
+    "invalid_offset_beyond_k": 0.0004963087040138967,
+    "invalid_crossing": 0.004677709535330976
+  },
+  "crossing_attempts": 377,
+  "applied_crossed_books": 0,
+  "empty_touch_steps": 0,
+  "cancel_clipped": 535,
+  "skipped_steps": 13,
+  "skipped_rate": 0.00016277060613269562,
+  "exhausted_book": 0,
+  "latency": {
+    "wall_s_total": 44.74,
+    "messages": 80000,
+    "batch_windows": 200,
+    "ms_per_message": 0.5592,
+    "device": "cuda",
+    "note": "measured wall-clock of the rollout loop for all windows advanced together (the zero-intelligence emitter runs one window at a time on the CPU)"
+  },
+  "exploratory": "EXPLORATORY: added 2026-12-01 after the registered analysis; enters no registered correlation",
+  "short_rollouts": 0,
+  "drift_ticks_by_message_horizon": {
+    "50": {
+      "mean_abs_ticks": 0.2925,
+      "n_windows": 200
+    },
+    "100": {
+      "mean_abs_ticks": 0.5375,
+      "n_windows": 200
+    },
+    "200": {
+      "mean_abs_ticks": 0.725,
+      "n_windows": 200
+    },
+    "400": {
+      "mean_abs_ticks": 1.1575,
+      "n_windows": 200
+    }
+  },
+  "value_snaps": {
+    "snap_offset_low": 0,
+    "snap_offset_high": 0,
+    "snap_size_low": 48,
+    "snap_size_high": 0,
+    "snap_dt_low": 0,
+    "snap_dt_high": 0
+  },
+  "network_calls": {
+    "backbone_batches": 411,
+    "backbone_window_passes": 79867,
+    "flow_head_batches": 12624,
+    "flow_head_row_evals": 1289520,
+    "draws": 80595
+  },
+  "network_calls_per_message": {
+    "backbone_batches": 0.0051,
+    "backbone_window_passes": 0.9983,
+    "flow_head_batches": 0.1578,
+    "flow_head_row_evals": 16.119,
+    "draws": 1.0074
+  }
+}

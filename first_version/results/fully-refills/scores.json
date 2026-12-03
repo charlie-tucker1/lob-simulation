@@ -1,0 +1,280 @@
+{
+  "variant": "fully-refills",
+  "model": "fully-refills",
+  "period": "2020-01-30",
+  "real_dir": null,
+  "gen_dir": null,
+  "cond_dir": null,
+  "n_real": 200,
+  "n_gen": 0,
+  "L_seq": 500,
+  "lobbench_hash": "276baf3039bf7630b555891b9d04ad49a92b3356",
+  "wall_s": 0.0,
+  "scores": {
+    "spread": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "orderbook_imbalance": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "log_inter_arrival_time": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "log_time_to_cancel": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_volume_touch": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_volume_touch": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_volume": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_volume": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_ask_order_depth": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_bid_order_depth": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_cancellation_depth": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_cancellation_depth": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_ask_order_levels": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "limit_bid_order_levels": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ask_cancellation_levels": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "bid_cancellation_levels": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "vol_per_min": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi_up": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi_stay": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "ofi_down": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "message_type_mix": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    },
+    "returns": {
+      "l1": 1.0,
+      "l1_ci": [
+        1.0,
+        1.0
+      ],
+      "w1": null,
+      "w1_ci": null,
+      "l1_floor_units": null,
+      "w1_floor_units": null
+    }
+  },
+  "aggregate": {
+    "l1_mean": 1.0,
+    "l1_median": 1.0,
+    "l1_iqm": 1.0,
+    "w1_mean": null,
+    "w1_median": null,
+    "w1_iqm": null,
+    "l1_mean_floor_units": null
+  },
+  "impact": null,
+  "degenerate": "empty-stream",
+  "note": "the library's own empty-side rule: l1_by_group returns 1 when either side is empty; W1 undefined -> null; the loader was never invoked (directive \u00a710.2)"
+}

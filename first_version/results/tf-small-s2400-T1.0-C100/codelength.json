@@ -1,0 +1,115 @@
+{
+  "variant": "tf-small-s2400-T1.0-C100",
+  "run": "small",
+  "step": 2400,
+  "temperature": 1.0,
+  "context_messages": 100,
+  "no_prefix": false,
+  "checkpoint": "results/train/small/ckpt-2400.pt",
+  "days": {
+    "2019-12-30": {
+      "role": "val",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 9.038571583003685,
+        "se_bits_per_message": 0.02481882605911721,
+        "per_field_bits": {
+          "type": 1.0461887896257,
+          "side": 0.8615480364395602,
+          "offset": 2.0309350282092926,
+          "size": 1.7897500804266524,
+          "dt": 3.3101496483024806
+        },
+        "per_message_perplexity": 525.8733525085457
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 8.6768931688555,
+          "se_bits_per_message": 0.01805640173624384,
+          "per_field_bits": {
+            "type": 1.0442357752771956,
+            "side": 0.8136422753388679,
+            "offset": 1.9422462503060771,
+            "size": 1.7226127222814318,
+            "dt": 3.1541561456519274
+          },
+          "per_message_perplexity": 409.2654780297912
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 8.684196402520643,
+          "se_bits_per_message": 0.01806019151724703,
+          "per_field_bits": {
+            "type": 1.0451883370028412,
+            "side": 0.8145079277348666,
+            "offset": 1.943771582571814,
+            "size": 1.7242357549145475,
+            "dt": 3.1564928002965753
+          },
+          "per_message_perplexity": 411.3425209932257
+        }
+      }
+    },
+    "2020-01-30": {
+      "role": "test",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 8.167044065352195,
+        "se_bits_per_message": 0.023235289956165295,
+        "per_field_bits": {
+          "type": 1.0320799157703062,
+          "side": 0.8352810850059441,
+          "offset": 1.7598788297738035,
+          "size": 1.2740724066868017,
+          "dt": 3.265731828115341
+        },
+        "per_message_perplexity": 287.4254629753377
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 7.833328096156343,
+          "se_bits_per_message": 0.017275809765016973,
+          "per_field_bits": {
+            "type": 1.0286893829166166,
+            "side": 0.7994726113340109,
+            "offset": 1.6485833455974488,
+            "size": 1.2604422625692704,
+            "dt": 3.0961404937389965
+          },
+          "per_message_perplexity": 228.06924392040142
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 7.83954498247219,
+          "se_bits_per_message": 0.017278486255003753,
+          "per_field_bits": {
+            "type": 1.0297097574841296,
+            "side": 0.8003093560972165,
+            "offset": 1.6500949654702113,
+            "size": 1.261529270556431,
+            "dt": 3.097901632864203
+          },
+          "per_message_perplexity": 229.05416442813726
+        }
+      }
+    }
+  },
+  "check_against_training": {
+    "perplexity_json_per_message": 411.3425282720331,
+    "recomputed_per_message": 411.3425209932257,
+    "relative_difference": 1.769524642327015e-08
+  },
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "wall_s": 2.78,
+  "definition": "last_message: bits of the last message of each window of `context` messages under softmax(logits / temperature) restricted to each position's field, the distribution lobfid.sample.ModelBatchSampler draws from; all_positions: every message of the 400 windows of lobfid.train.evaluate",
+  "written": "Tue Nov 24 15:34:23 EST 2026",
+  "written_utc": "Tue Nov 24 20:34:23 UTC 2026",
+  "checkpoint_sha": "e6e8cda7279c818b5905b30b77769f96ff191d3f679e7935c535fe110b971507"
+}

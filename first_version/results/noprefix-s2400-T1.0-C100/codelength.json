@@ -1,0 +1,115 @@
+{
+  "variant": "noprefix-s2400-T1.0-C100",
+  "run": "noprefix",
+  "step": 2400,
+  "temperature": 1.0,
+  "context_messages": 100,
+  "no_prefix": true,
+  "checkpoint": "results/train/noprefix/ckpt-2400.pt",
+  "days": {
+    "2019-12-30": {
+      "role": "val",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 7.3617079721090235,
+        "se_bits_per_message": 0.027025085284133835,
+        "per_field_bits": {
+          "type": 0.9703118785513128,
+          "side": 0.6975126080418529,
+          "offset": 1.482394567601169,
+          "size": 1.4382870706327435,
+          "dt": 2.7732018472819466
+        },
+        "per_message_perplexity": 164.47311545640784
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 7.29334259422931,
+          "se_bits_per_message": 0.019091670758001226,
+          "per_field_bits": {
+            "type": 0.9717650649701467,
+            "side": 0.6941132971233362,
+            "offset": 1.5075814863815664,
+            "size": 1.3924738642781718,
+            "dt": 2.727408881476089
+          },
+          "per_message_perplexity": 156.86096755676266
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 7.2981671686528395,
+          "se_bits_per_message": 0.019091941959792108,
+          "per_field_bits": {
+            "type": 0.9724996917819695,
+            "side": 0.6946570096865471,
+            "offset": 1.5087720059065093,
+            "size": 1.3934616217192528,
+            "dt": 2.728776839558562
+          },
+          "per_message_perplexity": 157.38641070584694
+        }
+      }
+    },
+    "2020-01-30": {
+      "role": "test",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 6.979304858190474,
+        "se_bits_per_message": 0.025894425831818176,
+        "per_field_bits": {
+          "type": 0.9771451022834615,
+          "side": 0.7036359512130989,
+          "offset": 1.389745831638965,
+          "size": 1.1163860200898108,
+          "dt": 2.7923919529651373
+        },
+        "per_message_perplexity": 126.17697496923147
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 6.959657850822529,
+          "se_bits_per_message": 0.018548392087588097,
+          "per_field_bits": {
+            "type": 0.9784413091356149,
+            "side": 0.711561110284365,
+            "offset": 1.3761593025367782,
+            "size": 1.116972448290116,
+            "dt": 2.7765236805756532
+          },
+          "per_message_perplexity": 124.47031042192513
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 6.963392975736561,
+          "se_bits_per_message": 0.01855208652773951,
+          "per_field_bits": {
+            "type": 0.9789439440083141,
+            "side": 0.7120392026397492,
+            "offset": 1.3770158235253689,
+            "size": 1.1177686370222961,
+            "dt": 2.777625368540832
+          },
+          "per_message_perplexity": 124.79298048787666
+        }
+      }
+    }
+  },
+  "check_against_training": {
+    "perplexity_json_per_message": 157.38640423274086,
+    "recomputed_per_message": 157.38641070584694,
+    "relative_difference": 4.1128750063930325e-08
+  },
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "wall_s": 14.89,
+  "definition": "last_message: bits of the last message of each window of `context` messages under softmax(logits / temperature) restricted to each position's field, the distribution lobfid.sample.ModelBatchSampler draws from; all_positions: every message of the 400 windows of lobfid.train.evaluate",
+  "written": "Tue Nov 24 15:27:20 EST 2026",
+  "written_utc": "Tue Nov 24 20:27:20 UTC 2026",
+  "checkpoint_sha": "e610ef6978db4662eb1ef3158aeb371ce3ca82f9b901d54e257df99f32b923ee"
+}

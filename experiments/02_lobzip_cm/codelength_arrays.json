@@ -1,0 +1,35 @@
+{
+ "universal_is": "universal22",
+ "models": {
+  "cm_cold": {
+   "ok": 48,
+   "missing": [],
+   "bad": []
+  },
+  "cm_primed": {
+   "ok": 48,
+   "missing": [],
+   "bad": []
+  },
+  "cm_universal": {
+   "ok": 48,
+   "missing": [],
+   "bad": []
+  },
+  "cm_cold_A": {
+   "ok": 48,
+   "missing": [],
+   "bad": []
+  },
+  "cm_primed_A": {
+   "ok": 48,
+   "missing": [],
+   "bad": []
+  },
+  "cm_universal_A": {
+   "ok": 48,
+   "missing": [],
+   "bad": []
+  }
+ }
+}

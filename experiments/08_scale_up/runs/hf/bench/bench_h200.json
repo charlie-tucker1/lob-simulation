@@ -1,0 +1,400 @@
+{
+ "at": "2026-12-01 12:09:26",
+ "machine": {
+  "python": "3.12.16",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.5.5",
+  "cpus": 192,
+  "cuda": true,
+  "ram_gb": 2000.0,
+  "gpu": "NVIDIA H200",
+  "vram_gb": 139.8,
+  "cuda_runtime": "13.0",
+  "driver": "595.112.07"
+ },
+ "code": {
+  "sha256": "0a14dc7af184a6f24c05c0f510779adc99b58f0e89c4646321493b1f69276d16",
+  "modules": 13
+ },
+ "vram_cap_gb": null,
+ "budget_sec": 840.0,
+ "window": 128,
+ "day": "2019-07-30",
+ "schema": "v2",
+ "variant": "pcl",
+ "pos": "count",
+ "configs": [
+  {
+   "size": "M",
+   "batch": 128,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 7566838,
+   "steps": 135,
+   "steps_per_sec": 33.7,
+   "messages_per_sec": 552135,
+   "peak_allocated_gb": 3.01,
+   "peak_reserved_gb": 3.3
+  },
+  {
+   "size": "M",
+   "batch": 128,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 7566838,
+   "steps": 136,
+   "steps_per_sec": 33.87,
+   "messages_per_sec": 554994,
+   "peak_allocated_gb": 3.01,
+   "peak_reserved_gb": 3.17
+  },
+  {
+   "size": "M",
+   "batch": 512,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 7566838,
+   "steps": 46,
+   "steps_per_sec": 11.31,
+   "messages_per_sec": 741456,
+   "peak_allocated_gb": 10.83,
+   "peak_reserved_gb": 20.84
+  },
+  {
+   "size": "M",
+   "batch": 512,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 7566838,
+   "steps": 44,
+   "steps_per_sec": 10.95,
+   "messages_per_sec": 717752,
+   "peak_allocated_gb": 10.85,
+   "peak_reserved_gb": 15.89
+  },
+  {
+   "size": "L",
+   "batch": 128,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 31195894,
+   "steps": 84,
+   "steps_per_sec": 20.87,
+   "messages_per_sec": 341908,
+   "peak_allocated_gb": 6.56,
+   "peak_reserved_gb": 6.73
+  },
+  {
+   "size": "L",
+   "batch": 128,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 31195894,
+   "steps": 84,
+   "steps_per_sec": 20.85,
+   "messages_per_sec": 341613,
+   "peak_allocated_gb": 6.58,
+   "peak_reserved_gb": 9.27
+  },
+  {
+   "size": "L",
+   "batch": 512,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 31195894,
+   "steps": 25,
+   "steps_per_sec": 6.11,
+   "messages_per_sec": 400347,
+   "peak_allocated_gb": 23.83,
+   "peak_reserved_gb": 53.76
+  },
+  {
+   "size": "L",
+   "batch": 512,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 31195894,
+   "steps": 25,
+   "steps_per_sec": 6.03,
+   "messages_per_sec": 395022,
+   "peak_allocated_gb": 23.9,
+   "peak_reserved_gb": 44.66
+  },
+  {
+   "size": "XL",
+   "batch": 128,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 94835190,
+   "steps": 49,
+   "steps_per_sec": 12.02,
+   "messages_per_sec": 197008,
+   "peak_allocated_gb": 12.42,
+   "peak_reserved_gb": 12.6
+  },
+  {
+   "size": "XL",
+   "batch": 128,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 94835190,
+   "steps": 50,
+   "steps_per_sec": 12.32,
+   "messages_per_sec": 201850,
+   "peak_allocated_gb": 12.47,
+   "peak_reserved_gb": 19.0
+  },
+  {
+   "size": "XL",
+   "batch": 512,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 94835190,
+   "steps": 14,
+   "steps_per_sec": 3.45,
+   "messages_per_sec": 226110,
+   "peak_allocated_gb": 44.07,
+   "peak_reserved_gb": 104.33
+  },
+  {
+   "size": "XL",
+   "batch": 512,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 94835190,
+   "steps": 14,
+   "steps_per_sec": 3.44,
+   "messages_per_sec": 225316,
+   "peak_allocated_gb": 44.17,
+   "peak_reserved_gb": 88.47
+  },
+  {
+   "size": "XXL",
+   "batch": 128,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 215779574,
+   "steps": 33,
+   "steps_per_sec": 8.03,
+   "messages_per_sec": 131533,
+   "peak_allocated_gb": 20.55,
+   "peak_reserved_gb": 20.67
+  },
+  {
+   "size": "XXL",
+   "batch": 128,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 215779574,
+   "steps": 33,
+   "steps_per_sec": 8.04,
+   "messages_per_sec": 131719,
+   "peak_allocated_gb": 20.62,
+   "peak_reserved_gb": 28.28
+  },
+  {
+   "size": "XXL",
+   "batch": 512,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 215779574,
+   "steps": 9,
+   "steps_per_sec": 2.18,
+   "messages_per_sec": 142915,
+   "peak_allocated_gb": 70.51,
+   "peak_reserved_gb": 130.26
+  },
+  {
+   "size": "XXL",
+   "batch": 512,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 215779574,
+   "steps": 9,
+   "steps_per_sec": 2.17,
+   "messages_per_sec": 141891,
+   "peak_allocated_gb": 70.64,
+   "peak_reserved_gb": 110.28
+  },
+  {
+   "size": "H",
+   "batch": 128,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 412903414,
+   "steps": 22,
+   "steps_per_sec": 5.3,
+   "messages_per_sec": 86762,
+   "peak_allocated_gb": 31.31,
+   "peak_reserved_gb": 31.99
+  },
+  {
+   "size": "H",
+   "batch": 128,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 412903414,
+   "steps": 22,
+   "steps_per_sec": 5.27,
+   "messages_per_sec": 86416,
+   "peak_allocated_gb": 31.39,
+   "peak_reserved_gb": 38.38
+  },
+  {
+   "size": "H",
+   "batch": 512,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 412903414,
+   "steps": 6,
+   "steps_per_sec": 1.42,
+   "messages_per_sec": 93356,
+   "peak_allocated_gb": 103.51,
+   "peak_reserved_gb": 137.8
+  },
+  {
+   "size": "H",
+   "batch": 512,
+   "data": "memory-mapped",
+   "prefetch": 4,
+   "compiled": false,
+   "params": 412903414,
+   "steps": 6,
+   "steps_per_sec": 1.42,
+   "messages_per_sec": 93227,
+   "peak_allocated_gb": 103.7,
+   "peak_reserved_gb": 138.3
+  },
+  {
+   "size": "L",
+   "batch": 128,
+   "data": "memory-mapped",
+   "prefetch": 0,
+   "compiled": false,
+   "params": 31195894,
+   "steps": 82,
+   "steps_per_sec": 20.4,
+   "messages_per_sec": 334171,
+   "peak_allocated_gb": 6.58,
+   "peak_reserved_gb": 9.27
+  },
+  {
+   "size": "M",
+   "batch": 128,
+   "data": "gpu",
+   "prefetch": 0,
+   "compiled": true,
+   "compile_sec": 42.5,
+   "settled": true,
+   "steps_before_measuring": 4,
+   "settle_sec": 32.9,
+   "params": 7566838,
+   "steps": 5,
+   "steps_per_sec": 0.19,
+   "messages_per_sec": 3037,
+   "peak_allocated_gb": 2.39,
+   "peak_reserved_gb": 2.68
+  }
+ ],
+ "skipped": [
+  {
+   "size": "L",
+   "batch": 128,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "XL",
+   "batch": 128,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "XXL",
+   "batch": 128,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "H",
+   "batch": 128,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "M",
+   "batch": 512,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "L",
+   "batch": 512,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "XL",
+   "batch": 512,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "XXL",
+   "batch": 512,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  },
+  {
+   "size": "H",
+   "batch": 512,
+   "compiled": true,
+   "why": "torch.compile was slower than the plain model for M at batch 128: 3,037 against 552,135 messages per second"
+  }
+ ],
+ "pool": {
+  "messages": 18372195,
+  "bytes": 3968399304,
+  "build_sec": 21.0,
+  "tokenize_messages_per_cpu_sec": 502785,
+  "workers": 8,
+  "stage_and_build_sec": 34.3
+ },
+ "gpu_data_gb": 0.19,
+ "loader_messages_per_sec": {
+  "batch": 128,
+  "threads": 8,
+  "pool": "bench_u9000_1d_c34cb5ce_v2pcl",
+  "sequential_read_mb_per_sec": 1846,
+  "one_thread_numpy": {
+   "cold": 419333,
+   "first_touch": 8659999,
+   "mapped": 19099487
+  },
+  "gatherer_8_threads": {
+   "cold": 2266967,
+   "first_touch": 16222058,
+   "mapped": 19378479
+  }
+ },
+ "wall_sec": 299.7
+}

@@ -1,0 +1,1686 @@
+{
+ "what": "validation panel sample, bits per message; frozen final weights, bf16, ideal codelength",
+ "sample_messages": 4787911,
+ "cells": {
+  "S 1x v1": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 28.25831028389945,
+     "source": "experiments/09_tokenization/runs/score_V0_s0.json",
+     "intc_whole_day": 25.999834238595493,
+     "time": 20.376816594536347,
+     "type": 1.2056160418249617,
+     "side": 0.346279279144405,
+     "price": 2.1743262048475533,
+     "size": 1.37802458814202,
+     "ref": 2.7734865730160068,
+     "misc": 0.003761002388158162,
+     "id": 0.0
+    },
+    "1": {
+     "n": 4787911,
+     "total": 28.252185330285876,
+     "source": "experiments/09_tokenization/runs/score_V0_s1.json",
+     "intc_whole_day": 26.007366033500503,
+     "time": 20.375086842834122,
+     "type": 1.2075893769283428,
+     "side": 0.3459664774876349,
+     "price": 2.162145106918877,
+     "size": 1.3797981811747313,
+     "ref": 2.777794285886622,
+     "misc": 0.0038050590555413735,
+     "id": 0.0
+    },
+    "2": {
+     "n": 4787911,
+     "total": 28.256038354048922,
+     "source": "experiments/09_tokenization/runs/score_V0_s2.json",
+     "intc_whole_day": 25.992653517715425,
+     "time": 20.377781717821883,
+     "type": 1.2047934031461829,
+     "side": 0.3442864131497365,
+     "price": 2.1653408990700895,
+     "size": 1.3799718647300765,
+     "ref": 2.7799971359248876,
+     "misc": 0.003866920206067077,
+     "id": 0.0
+    }
+   },
+   "mean": {
+    "total": 28.255511322744752,
+    "time": 20.37656171839745,
+    "type": 1.2059996072998291,
+    "side": 0.3455107232605921,
+    "price": 2.167270736945507,
+    "size": 1.3792648780156094,
+    "ref": 2.7770926649425056,
+    "misc": 0.003810993883255538
+   },
+   "spread": {
+    "total": 0.006124953613575457,
+    "time": 0.0026948749877604428,
+    "type": 0.0027959737821598996,
+    "side": 0.001992865994668469,
+    "price": 0.012181097928676277,
+    "size": 0.0019472765880566012,
+    "ref": 0.006510562908880857,
+    "misc": 0.00010591781790891472
+   }
+  },
+  "S 1x v2": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 27.57302204999062,
+     "source": "experiments/09_tokenization/runs/score_V2_s0.json",
+     "intc_whole_day": 25.791050911495795,
+     "time": 20.37424845702145,
+     "type": 1.2021468211743358,
+     "side": 0.342116015111022,
+     "price": 1.6241827967748679,
+     "size": 1.3746659405758923,
+     "ref": 2.6519284201280517,
+     "misc": 0.0037335992049984373,
+     "id": 0.0
+    },
+    "1": {
+     "n": 4787911,
+     "total": 27.54375155859419,
+     "source": "experiments/09_tokenization/runs/score_V2_s1.json",
+     "intc_whole_day": 25.803375550026704,
+     "time": 20.36275962767608,
+     "type": 1.1996006430871258,
+     "side": 0.34145066263927837,
+     "price": 1.6141882630406714,
+     "size": 1.371275867586171,
+     "ref": 2.650760383419754,
+     "misc": 0.003716111145111748,
+     "id": 0.0
+    },
+    "2": {
+     "n": 4787911,
+     "total": 27.57880147666996,
+     "source": "experiments/09_tokenization/runs/score_V2_s2.json",
+     "intc_whole_day": 25.808824486761022,
+     "time": 20.37661738636391,
+     "type": 1.2014487635770286,
+     "side": 0.3431929511227806,
+     "price": 1.6211355957651654,
+     "size": 1.3756169362490989,
+     "ref": 2.6570636321805847,
+     "misc": 0.0037262114113917294,
+     "id": 0.0
+    }
+   },
+   "mean": {
+    "total": 27.565191695084923,
+    "time": 20.371208490353816,
+    "type": 1.2010654092794966,
+    "side": 0.3422532096243603,
+    "price": 1.6198355518602348,
+    "size": 1.3738529148037208,
+    "ref": 2.6532508119094635,
+    "misc": 0.003725307253833972
+   },
+   "spread": {
+    "total": 0.035049918075767295,
+    "time": 0.013857758687830568,
+    "type": 0.002546178087210027,
+    "side": 0.001742288483502219,
+    "price": 0.009994533734196454,
+    "size": 0.004341068662927938,
+    "ref": 0.006303248760830549,
+    "misc": 1.7488059886689323e-05
+   }
+  },
+  "S 1x v2c": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 27.51299,
+     "time": 20.34551,
+     "type": 1.19656,
+     "side": 0.33961,
+     "price": 1.60894,
+     "size": 1.37531,
+     "ref": 2.64344,
+     "misc": 0.00362,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.7712,
+     "params": 2042486,
+     "steps": 1988,
+     "lr": 0.001,
+     "seed": 0,
+     "train_sec": 73.9,
+     "calls": 1,
+     "peak_vram_gb": 0.71,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "count",
+     "last_check_val_minus_trainday_panel_spans": 0.3456,
+     "source": "data/08_bucket/scores/score_q_S_v2c_1x_s0_2019-12-30_every4_bf16.json"
+    },
+    "1": {
+     "n": 4787911,
+     "total": 27.50647,
+     "time": 20.34634,
+     "type": 1.19487,
+     "side": 0.33735,
+     "price": 1.61374,
+     "size": 1.36982,
+     "ref": 2.64067,
+     "misc": 0.00369,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.7657,
+     "params": 2042486,
+     "steps": 1988,
+     "lr": 0.001,
+     "seed": 1,
+     "train_sec": 76.3,
+     "calls": 1,
+     "peak_vram_gb": 0.71,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "count",
+     "last_check_val_minus_trainday_panel_spans": 0.3359,
+     "source": "data/08_bucket/scores/score_q_S_v2c_1x_s1_2019-12-30_every4_bf16.json"
+    },
+    "2": {
+     "n": 4787911,
+     "total": 27.49424,
+     "time": 20.33993,
+     "type": 1.18837,
+     "side": 0.33939,
+     "price": 1.60874,
+     "size": 1.37016,
+     "ref": 2.64399,
+     "misc": 0.00366,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.7502,
+     "params": 2042486,
+     "steps": 1988,
+     "lr": 0.001,
+     "seed": 2,
+     "train_sec": 81.2,
+     "calls": 1,
+     "peak_vram_gb": 0.71,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "count",
+     "last_check_val_minus_trainday_panel_spans": 0.3409,
+     "source": "data/08_bucket/scores/score_q_S_v2c_1x_s2_2019-12-30_every4_bf16.json"
+    }
+   },
+   "mean": {
+    "total": 27.504566666666665,
+    "time": 20.343926666666665,
+    "type": 1.1932666666666667,
+    "side": 0.3387833333333334,
+    "price": 1.6104733333333332,
+    "size": 1.3717633333333332,
+    "ref": 2.6427,
+    "misc": 0.003656666666666667
+   },
+   "spread": {
+    "total": 0.018749999999997158,
+    "time": 0.006410000000002469,
+    "type": 0.008190000000000142,
+    "side": 0.0022600000000000398,
+    "price": 0.004999999999999893,
+    "size": 0.005489999999999995,
+    "ref": 0.0033199999999999896,
+    "misc": 7.000000000000018e-05
+   }
+  },
+  "M 1x v1": {
+   "seeds": [
+    0,
+    1
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 28.17725,
+     "time": 20.34266,
+     "type": 1.19796,
+     "side": 0.33911,
+     "price": 2.15336,
+     "size": 1.37556,
+     "ref": 2.76493,
+     "misc": 0.00368,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.59888,
+      "size": 0.03235,
+      "ref": 0.17599,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.9067,
+     "params": 7392749,
+     "steps": 1988,
+     "lr": 0.0006,
+     "seed": 0,
+     "train_sec": 92.1,
+     "calls": 1,
+     "peak_vram_gb": 0.85,
+     "kept": "final weights",
+     "schema": "v1",
+     "variant": "",
+     "pos": "index",
+     "last_check_val_minus_trainday_panel_spans": 0.6514,
+     "source": "data/08_bucket/scores/score_q_M_v1_1x_s0_2019-12-30_every4_bf16.json"
+    },
+    "1": {
+     "n": 4787911,
+     "total": 28.15369,
+     "time": 20.34218,
+     "type": 1.19847,
+     "side": 0.34001,
+     "price": 2.13621,
+     "size": 1.37188,
+     "ref": 2.76121,
+     "misc": 0.00374,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.59888,
+      "size": 0.03235,
+      "ref": 0.17599,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.9174,
+     "params": 7392749,
+     "steps": 1988,
+     "lr": 0.0006,
+     "seed": 1,
+     "train_sec": 95.5,
+     "calls": 1,
+     "peak_vram_gb": 0.85,
+     "kept": "final weights",
+     "schema": "v1",
+     "variant": "",
+     "pos": "index",
+     "last_check_val_minus_trainday_panel_spans": 0.6253,
+     "source": "data/08_bucket/scores/score_q_M_v1_1x_s1_2019-12-30_every4_bf16.json"
+    }
+   },
+   "mean": {
+    "total": 28.16547,
+    "time": 20.342419999999997,
+    "type": 1.1982149999999998,
+    "side": 0.33956,
+    "price": 2.144785,
+    "size": 1.37372,
+    "ref": 2.76307,
+    "misc": 0.0037099999999999998
+   },
+   "spread": {
+    "total": 0.023559999999999803,
+    "time": 0.00047999999999959186,
+    "type": 0.0005100000000000104,
+    "side": 0.0008999999999999564,
+    "price": 0.01715,
+    "size": 0.0036799999999999056,
+    "ref": 0.0037199999999999456,
+    "misc": 5.9999999999999724e-05
+   }
+  },
+  "M 1x v2": {
+   "seeds": [
+    0,
+    1
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 27.48926,
+     "time": 20.34132,
+     "type": 1.1946,
+     "side": 0.33839,
+     "price": 1.60253,
+     "size": 1.36887,
+     "ref": 2.63989,
+     "misc": 0.00366,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.7011,
+     "params": 7599606,
+     "steps": 1988,
+     "lr": 0.0006,
+     "seed": 0,
+     "train_sec": 148.7,
+     "calls": 1,
+     "peak_vram_gb": 0.85,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "index",
+     "last_check_val_minus_trainday_panel_spans": 0.3664,
+     "source": "data/08_bucket/scores/score_q_M_v2_1x_s0_2019-12-30_every4_bf16.json"
+    },
+    "1": {
+     "n": 4787911,
+     "total": 27.50014,
+     "time": 20.34002,
+     "type": 1.19432,
+     "side": 0.33681,
+     "price": 1.60703,
+     "size": 1.37172,
+     "ref": 2.64646,
+     "misc": 0.0038,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.7467,
+     "params": 7599606,
+     "steps": 1988,
+     "lr": 0.0006,
+     "seed": 1,
+     "train_sec": 151.7,
+     "calls": 1,
+     "peak_vram_gb": 0.86,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "index",
+     "last_check_val_minus_trainday_panel_spans": 0.3651,
+     "source": "data/08_bucket/scores/score_q_M_v2_1x_s1_2019-12-30_every4_bf16.json"
+    }
+   },
+   "mean": {
+    "total": 27.4947,
+    "time": 20.34067,
+    "type": 1.19446,
+    "side": 0.3376,
+    "price": 1.6047799999999999,
+    "size": 1.370295,
+    "ref": 2.643175,
+    "misc": 0.00373
+   },
+   "spread": {
+    "total": 0.01087999999999667,
+    "time": 0.001300000000000523,
+    "type": 0.000280000000000058,
+    "side": 0.0015800000000000258,
+    "price": 0.0044999999999999485,
+    "size": 0.002850000000000019,
+    "ref": 0.006569999999999965,
+    "misc": 0.00013999999999999993
+   }
+  },
+  "M 1x v2c": {
+   "seeds": [
+    0,
+    1
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 27.387,
+     "time": 20.30173,
+     "type": 1.17998,
+     "side": 0.32958,
+     "price": 1.58839,
+     "size": 1.36441,
+     "ref": 2.61941,
+     "misc": 0.0035,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.636,
+     "params": 7566838,
+     "steps": 1988,
+     "lr": 0.0006,
+     "seed": 0,
+     "train_sec": 161.6,
+     "calls": 1,
+     "peak_vram_gb": 0.89,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "count",
+     "last_check_val_minus_trainday_panel_spans": 0.3748,
+     "source": "data/08_bucket/scores/score_q_M_v2c_1x_s0_2019-12-30_every4_bf16.json"
+    },
+    "1": {
+     "n": 4787911,
+     "total": 27.42716,
+     "time": 20.31591,
+     "type": 1.18329,
+     "side": 0.33627,
+     "price": 1.59233,
+     "size": 1.36739,
+     "ref": 2.62846,
+     "misc": 0.00352,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.6702,
+     "params": 7566838,
+     "steps": 1988,
+     "lr": 0.0006,
+     "seed": 1,
+     "train_sec": 154.7,
+     "calls": 1,
+     "peak_vram_gb": 0.89,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "count",
+     "last_check_val_minus_trainday_panel_spans": 0.3736,
+     "source": "data/08_bucket/scores/score_q_M_v2c_1x_s1_2019-12-30_every4_bf16.json"
+    }
+   },
+   "mean": {
+    "total": 27.40708,
+    "time": 20.308819999999997,
+    "type": 1.181635,
+    "side": 0.332925,
+    "price": 1.59036,
+    "size": 1.3659,
+    "ref": 2.623935,
+    "misc": 0.00351
+   },
+   "spread": {
+    "total": 0.040160000000000196,
+    "time": 0.014179999999999637,
+    "type": 0.003309999999999924,
+    "side": 0.006690000000000029,
+    "price": 0.003940000000000055,
+    "size": 0.0029800000000002047,
+    "ref": 0.009050000000000225,
+    "misc": 2.0000000000000052e-05
+   }
+  },
+  "M 4x v1": {
+   "seeds": [
+    0
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 27.55919,
+     "time": 20.2024,
+     "type": 1.15224,
+     "side": 0.31178,
+     "price": 1.99705,
+     "size": 1.30785,
+     "ref": 2.5852,
+     "misc": 0.00267,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.59888,
+      "size": 0.03235,
+      "ref": 0.17599,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.3629,
+     "params": 7392749,
+     "steps": 7953,
+     "lr": 0.0006,
+     "seed": 0,
+     "train_sec": 483.3,
+     "calls": 3,
+     "peak_vram_gb": 0.84,
+     "kept": "final weights",
+     "schema": "v1",
+     "variant": "",
+     "pos": "index",
+     "last_check_val_minus_trainday_panel_spans": 0.992,
+     "source": "data/08_bucket/scores/score_q_M_v1_4x_s0_2019-12-30_every4_bf16.json"
+    }
+   },
+   "mean": {
+    "total": 27.55919,
+    "time": 20.2024,
+    "type": 1.15224,
+    "side": 0.31178,
+    "price": 1.99705,
+    "size": 1.30785,
+    "ref": 2.5852,
+    "misc": 0.00267
+   },
+   "spread": {
+    "total": 0.0,
+    "time": 0.0,
+    "type": 0.0,
+    "side": 0.0,
+    "price": 0.0,
+    "size": 0.0,
+    "ref": 0.0,
+    "misc": 0.0
+   }
+  },
+  "M 4x v2": {
+   "seeds": [
+    0
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 26.87667,
+     "time": 20.18767,
+     "type": 1.14358,
+     "side": 0.30779,
+     "price": 1.48025,
+     "size": 1.30077,
+     "ref": 2.45398,
+     "misc": 0.00263,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.1617,
+     "params": 7599606,
+     "steps": 7953,
+     "lr": 0.0006,
+     "seed": 0,
+     "train_sec": 410.2,
+     "calls": 3,
+     "peak_vram_gb": 0.85,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "index",
+     "last_check_val_minus_trainday_panel_spans": 0.7048,
+     "source": "data/08_bucket/scores/score_q_M_v2_4x_s0_2019-12-30_every4_bf16.json"
+    }
+   },
+   "mean": {
+    "total": 26.87667,
+    "time": 20.18767,
+    "type": 1.14358,
+    "side": 0.30779,
+    "price": 1.48025,
+    "size": 1.30077,
+    "ref": 2.45398,
+    "misc": 0.00263
+   },
+   "spread": {
+    "total": 0.0,
+    "time": 0.0,
+    "type": 0.0,
+    "side": 0.0,
+    "price": 0.0,
+    "size": 0.0,
+    "ref": 0.0,
+    "misc": 0.0
+   }
+  },
+  "M 4x v2c": {
+   "seeds": [
+    0
+   ],
+   "runs": {
+    "0": {
+     "n": 4787911,
+     "total": 26.82072,
+     "time": 20.171,
+     "type": 1.13807,
+     "side": 0.30178,
+     "price": 1.47504,
+     "size": 1.30581,
+     "ref": 2.42647,
+     "misc": 0.00255,
+     "id": 0.0,
+     "raw": {
+      "time": 9.30512,
+      "type": 0.0,
+      "side": 0.0,
+      "price": 0.03987,
+      "size": 0.03235,
+      "ref": 0.05371,
+      "misc": 0.0,
+      "id": 0.0
+     },
+     "intc_whole_day": 25.0907,
+     "params": 7566838,
+     "steps": 7953,
+     "lr": 0.0006,
+     "seed": 0,
+     "train_sec": 317.2,
+     "calls": 2,
+     "peak_vram_gb": 0.89,
+     "kept": "final weights",
+     "schema": "v2",
+     "variant": "pcl",
+     "pos": "count",
+     "last_check_val_minus_trainday_panel_spans": 0.7449,
+     "source": "data/08_bucket/scores/score_q_M_v2c_4x_s0_2019-12-30_every4_bf16.json"
+    }
+   },
+   "mean": {
+    "total": 26.82072,
+    "time": 20.171,
+    "type": 1.13807,
+    "side": 0.30178,
+    "price": 1.47504,
+    "size": 1.30581,
+    "ref": 2.42647,
+    "misc": 0.00255
+   },
+   "spread": {
+    "total": 0.0,
+    "time": 0.0,
+    "type": 0.0,
+    "side": 0.0,
+    "price": 0.0,
+    "size": 0.0,
+    "ref": 0.0,
+    "misc": 0.0
+   }
+  }
+ },
+ "comparisons": {
+  "S 1x: v2 against v1": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "runs": "3 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.6903196276598264,
+     "per_seed": [
+      -0.6853,
+      -0.7084,
+      -0.6772
+     ],
+     "seed_spread": 0.035049918075767295,
+     "beyond_seed_spread": true
+    },
+    "time": {
+     "mean": -0.005353228043636212,
+     "per_seed": [
+      -0.0026,
+      -0.0123,
+      -0.0012
+     ],
+     "seed_spread": 0.013857758687830568,
+     "beyond_seed_spread": false
+    },
+    "type": {
+     "mean": -0.004934198020332421,
+     "per_seed": [
+      -0.0035,
+      -0.008,
+      -0.0033
+     ],
+     "seed_spread": 0.0027959737821598996,
+     "beyond_seed_spread": true
+    },
+    "side": {
+     "mean": -0.003257513636231816,
+     "per_seed": [
+      -0.0042,
+      -0.0045,
+      -0.0011
+     ],
+     "seed_spread": 0.001992865994668469,
+     "beyond_seed_spread": true
+    },
+    "price": {
+     "mean": -0.5474351850852718,
+     "per_seed": [
+      -0.5501,
+      -0.548,
+      -0.5442
+     ],
+     "seed_spread": 0.012181097928676277,
+     "beyond_seed_spread": true
+    },
+    "size": {
+     "mean": -0.005411963211888526,
+     "per_seed": [
+      -0.0034,
+      -0.0085,
+      -0.0044
+     ],
+     "seed_spread": 0.004341068662927938,
+     "beyond_seed_spread": true
+    },
+    "ref": {
+     "mean": -0.12384185303304192,
+     "per_seed": [
+      -0.1216,
+      -0.127,
+      -0.1229
+     ],
+     "seed_spread": 0.006510562908880857,
+     "beyond_seed_spread": true
+    },
+    "misc": {
+     "mean": -8.568662942156598e-05,
+     "per_seed": [
+      -0.0,
+      -0.0001,
+      -0.0001
+     ],
+     "seed_spread": 0.00010591781790891472,
+     "beyond_seed_spread": false
+    }
+   }
+  },
+  "S 1x: count positions against the learned table, on v2": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "runs": "3 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.06062502841825671,
+     "per_seed": [
+      -0.06,
+      -0.0373,
+      -0.0846
+     ],
+     "seed_spread": 0.035049918075767295,
+     "beyond_seed_spread": true
+    },
+    "time": {
+     "mean": -0.027281823687147266,
+     "per_seed": [
+      -0.0287,
+      -0.0164,
+      -0.0367
+     ],
+     "seed_spread": 0.013857758687830568,
+     "beyond_seed_spread": true
+    },
+    "type": {
+     "mean": -0.007798742612830016,
+     "per_seed": [
+      -0.0056,
+      -0.0047,
+      -0.0131
+     ],
+     "seed_spread": 0.008190000000000142,
+     "beyond_seed_spread": false
+    },
+    "side": {
+     "mean": -0.003469876291026982,
+     "per_seed": [
+      -0.0025,
+      -0.0041,
+      -0.0038
+     ],
+     "seed_spread": 0.0022600000000000398,
+     "beyond_seed_spread": true
+    },
+    "price": {
+     "mean": -0.009362218526901556,
+     "per_seed": [
+      -0.0152,
+      -0.0004,
+      -0.0124
+     ],
+     "seed_spread": 0.009994533734196454,
+     "beyond_seed_spread": false
+    },
+    "size": {
+     "mean": -0.0020895814703873286,
+     "per_seed": [
+      0.0006,
+      -0.0015,
+      -0.0055
+     ],
+     "seed_spread": 0.005489999999999995,
+     "beyond_seed_spread": false
+    },
+    "ref": {
+     "mean": -0.010550811909463498,
+     "per_seed": [
+      -0.0085,
+      -0.0101,
+      -0.0131
+     ],
+     "seed_spread": 0.006303248760830549,
+     "beyond_seed_spread": true
+    },
+    "misc": {
+     "mean": -6.864058716730482e-05,
+     "per_seed": [
+      -0.0001,
+      -0.0,
+      -0.0001
+     ],
+     "seed_spread": 7.000000000000018e-05,
+     "beyond_seed_spread": false
+    }
+   }
+  },
+  "S 1x: v2 + count positions against v1": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "runs": "3 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.750944656078083,
+     "per_seed": [
+      -0.7453,
+      -0.7457,
+      -0.7618
+     ],
+     "seed_spread": 0.018749999999997158,
+     "beyond_seed_spread": true
+    },
+    "time": {
+     "mean": -0.03263505173078348,
+     "per_seed": [
+      -0.0313,
+      -0.0287,
+      -0.0379
+     ],
+     "seed_spread": 0.006410000000002469,
+     "beyond_seed_spread": true
+    },
+    "type": {
+     "mean": -0.012732940633162437,
+     "per_seed": [
+      -0.0091,
+      -0.0127,
+      -0.0164
+     ],
+     "seed_spread": 0.008190000000000142,
+     "beyond_seed_spread": true
+    },
+    "side": {
+     "mean": -0.006727389927258798,
+     "per_seed": [
+      -0.0067,
+      -0.0086,
+      -0.0049
+     ],
+     "seed_spread": 0.0022600000000000398,
+     "beyond_seed_spread": true
+    },
+    "price": {
+     "mean": -0.5567974036121733,
+     "per_seed": [
+      -0.5654,
+      -0.5484,
+      -0.5566
+     ],
+     "seed_spread": 0.012181097928676277,
+     "beyond_seed_spread": true
+    },
+    "size": {
+     "mean": -0.007501544682275855,
+     "per_seed": [
+      -0.0027,
+      -0.01,
+      -0.0098
+     ],
+     "seed_spread": 0.005489999999999995,
+     "beyond_seed_spread": true
+    },
+    "ref": {
+     "mean": -0.13439266494250543,
+     "per_seed": [
+      -0.13,
+      -0.1371,
+      -0.136
+     ],
+     "seed_spread": 0.006510562908880857,
+     "beyond_seed_spread": true
+    },
+    "misc": {
+     "mean": -0.00015432721658887078,
+     "per_seed": [
+      -0.0001,
+      -0.0001,
+      -0.0002
+     ],
+     "seed_spread": 0.00010591781790891472,
+     "beyond_seed_spread": true
+    }
+   }
+  },
+  "M 1x: v2 against v1": {
+   "seeds": [
+    0,
+    1
+   ],
+   "runs": "2 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.670770000000001,
+     "per_seed": [
+      -0.688,
+      -0.6536
+     ],
+     "seed_spread": 0.023559999999999803,
+     "beyond_seed_spread": true
+    },
+    "time": {
+     "mean": -0.0017499999999994742,
+     "per_seed": [
+      -0.0013,
+      -0.0022
+     ],
+     "seed_spread": 0.001300000000000523,
+     "beyond_seed_spread": true
+    },
+    "type": {
+     "mean": -0.003754999999999842,
+     "per_seed": [
+      -0.0034,
+      -0.0041
+     ],
+     "seed_spread": 0.0005100000000000104,
+     "beyond_seed_spread": true
+    },
+    "side": {
+     "mean": -0.0019599999999999895,
+     "per_seed": [
+      -0.0007,
+      -0.0032
+     ],
+     "seed_spread": 0.0015800000000000258,
+     "beyond_seed_spread": true
+    },
+    "price": {
+     "mean": -0.5400050000000002,
+     "per_seed": [
+      -0.5508,
+      -0.5292
+     ],
+     "seed_spread": 0.01715,
+     "beyond_seed_spread": true
+    },
+    "size": {
+     "mean": -0.0034249999999999003,
+     "per_seed": [
+      -0.0067,
+      -0.0002
+     ],
+     "seed_spread": 0.0036799999999999056,
+     "beyond_seed_spread": false
+    },
+    "ref": {
+     "mean": -0.1198950000000003,
+     "per_seed": [
+      -0.125,
+      -0.1148
+     ],
+     "seed_spread": 0.006569999999999965,
+     "beyond_seed_spread": true
+    },
+    "misc": {
+     "mean": 2.0000000000000052e-05,
+     "per_seed": [
+      -0.0,
+      0.0001
+     ],
+     "seed_spread": 0.00013999999999999993,
+     "beyond_seed_spread": false
+    }
+   }
+  },
+  "M 1x: count positions against the learned table, on v2": {
+   "seeds": [
+    0,
+    1
+   ],
+   "runs": "2 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.08761999999999937,
+     "per_seed": [
+      -0.1023,
+      -0.073
+     ],
+     "seed_spread": 0.040160000000000196,
+     "beyond_seed_spread": true
+    },
+    "time": {
+     "mean": -0.03185000000000038,
+     "per_seed": [
+      -0.0396,
+      -0.0241
+     ],
+     "seed_spread": 0.014179999999999637,
+     "beyond_seed_spread": true
+    },
+    "type": {
+     "mean": -0.012825000000000086,
+     "per_seed": [
+      -0.0146,
+      -0.011
+     ],
+     "seed_spread": 0.003309999999999924,
+     "beyond_seed_spread": true
+    },
+    "side": {
+     "mean": -0.0046750000000000125,
+     "per_seed": [
+      -0.0088,
+      -0.0005
+     ],
+     "seed_spread": 0.006690000000000029,
+     "beyond_seed_spread": false
+    },
+    "price": {
+     "mean": -0.014419999999999988,
+     "per_seed": [
+      -0.0141,
+      -0.0147
+     ],
+     "seed_spread": 0.0044999999999999485,
+     "beyond_seed_spread": true
+    },
+    "size": {
+     "mean": -0.004395000000000038,
+     "per_seed": [
+      -0.0045,
+      -0.0043
+     ],
+     "seed_spread": 0.0029800000000002047,
+     "beyond_seed_spread": true
+    },
+    "ref": {
+     "mean": -0.019239999999999924,
+     "per_seed": [
+      -0.0205,
+      -0.018
+     ],
+     "seed_spread": 0.009050000000000225,
+     "beyond_seed_spread": true
+    },
+    "misc": {
+     "mean": -0.00021999999999999993,
+     "per_seed": [
+      -0.0002,
+      -0.0003
+     ],
+     "seed_spread": 0.00013999999999999993,
+     "beyond_seed_spread": true
+    }
+   }
+  },
+  "M 1x: v2 + count positions against v1": {
+   "seeds": [
+    0,
+    1
+   ],
+   "runs": "2 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.7583900000000003,
+     "per_seed": [
+      -0.7903,
+      -0.7265
+     ],
+     "seed_spread": 0.040160000000000196,
+     "beyond_seed_spread": true
+    },
+    "time": {
+     "mean": -0.03359999999999985,
+     "per_seed": [
+      -0.0409,
+      -0.0263
+     ],
+     "seed_spread": 0.014179999999999637,
+     "beyond_seed_spread": true
+    },
+    "type": {
+     "mean": -0.016579999999999928,
+     "per_seed": [
+      -0.018,
+      -0.0152
+     ],
+     "seed_spread": 0.003309999999999924,
+     "beyond_seed_spread": true
+    },
+    "side": {
+     "mean": -0.006635000000000002,
+     "per_seed": [
+      -0.0095,
+      -0.0037
+     ],
+     "seed_spread": 0.006690000000000029,
+     "beyond_seed_spread": false
+    },
+    "price": {
+     "mean": -0.5544250000000002,
+     "per_seed": [
+      -0.565,
+      -0.5439
+     ],
+     "seed_spread": 0.01715,
+     "beyond_seed_spread": true
+    },
+    "size": {
+     "mean": -0.007819999999999938,
+     "per_seed": [
+      -0.0111,
+      -0.0045
+     ],
+     "seed_spread": 0.0036799999999999056,
+     "beyond_seed_spread": true
+    },
+    "ref": {
+     "mean": -0.13913500000000023,
+     "per_seed": [
+      -0.1455,
+      -0.1328
+     ],
+     "seed_spread": 0.009050000000000225,
+     "beyond_seed_spread": true
+    },
+    "misc": {
+     "mean": -0.00019999999999999987,
+     "per_seed": [
+      -0.0002,
+      -0.0002
+     ],
+     "seed_spread": 5.9999999999999724e-05,
+     "beyond_seed_spread": true
+    }
+   }
+  },
+  "M 4x: v2 against v1": {
+   "seeds": [
+    0
+   ],
+   "runs": "1 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.6825200000000002,
+     "per_seed": [
+      -0.6825
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.023559999999999803
+    },
+    "time": {
+     "mean": -0.014730000000000132,
+     "per_seed": [
+      -0.0147
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.001300000000000523
+    },
+    "type": {
+     "mean": -0.00865999999999989,
+     "per_seed": [
+      -0.0087
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.0005100000000000104
+    },
+    "side": {
+     "mean": -0.0039899999999999936,
+     "per_seed": [
+      -0.004
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.0015800000000000258
+    },
+    "price": {
+     "mean": -0.5167999999999999,
+     "per_seed": [
+      -0.5168
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.01715
+    },
+    "size": {
+     "mean": -0.007079999999999975,
+     "per_seed": [
+      -0.0071
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.0036799999999999056
+    },
+    "ref": {
+     "mean": -0.1312199999999999,
+     "per_seed": [
+      -0.1312
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.006569999999999965
+    },
+    "misc": {
+     "mean": -4.0000000000000105e-05,
+     "per_seed": [
+      -0.0
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.00013999999999999993
+    }
+   }
+  },
+  "M 4x: count positions against the learned table, on v2": {
+   "seeds": [
+    0
+   ],
+   "runs": "1 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.05594999999999928,
+     "per_seed": [
+      -0.0559
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.040160000000000196
+    },
+    "time": {
+     "mean": -0.016670000000001295,
+     "per_seed": [
+      -0.0167
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.014179999999999637
+    },
+    "type": {
+     "mean": -0.005510000000000126,
+     "per_seed": [
+      -0.0055
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.003309999999999924
+    },
+    "side": {
+     "mean": -0.006010000000000015,
+     "per_seed": [
+      -0.006
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.006690000000000029
+    },
+    "price": {
+     "mean": -0.005210000000000159,
+     "per_seed": [
+      -0.0052
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.0044999999999999485
+    },
+    "size": {
+     "mean": 0.005039999999999933,
+     "per_seed": [
+      0.005
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.0029800000000002047
+    },
+    "ref": {
+     "mean": -0.027509999999999923,
+     "per_seed": [
+      -0.0275
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.009050000000000225
+    },
+    "misc": {
+     "mean": -7.999999999999978e-05,
+     "per_seed": [
+      -0.0001
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.00013999999999999993
+    }
+   }
+  },
+  "M 4x: v2 + count positions against v1": {
+   "seeds": [
+    0
+   ],
+   "runs": "1 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.7384699999999995,
+     "per_seed": [
+      -0.7385
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.040160000000000196
+    },
+    "time": {
+     "mean": -0.03140000000000143,
+     "per_seed": [
+      -0.0314
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.014179999999999637
+    },
+    "type": {
+     "mean": -0.014170000000000016,
+     "per_seed": [
+      -0.0142
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.003309999999999924
+    },
+    "side": {
+     "mean": -0.010000000000000009,
+     "per_seed": [
+      -0.01
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.006690000000000029
+    },
+    "price": {
+     "mean": -0.5220100000000001,
+     "per_seed": [
+      -0.522
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.01715
+    },
+    "size": {
+     "mean": -0.0020400000000000418,
+     "per_seed": [
+      -0.002
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.0036799999999999056
+    },
+    "ref": {
+     "mean": -0.15872999999999982,
+     "per_seed": [
+      -0.1587
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 0.009050000000000225
+    },
+    "misc": {
+     "mean": -0.00011999999999999988,
+     "per_seed": [
+      -0.0001
+     ],
+     "seed_spread_of_the_same_arms_at_1x": 5.9999999999999724e-05
+    }
+   }
+  },
+  "M v1: 4x against 1x": {
+   "seeds": [
+    0
+   ],
+   "runs": "1 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.6180599999999998,
+     "per_seed": [
+      -0.6181
+     ]
+    },
+    "time": {
+     "mean": -0.14025999999999783,
+     "per_seed": [
+      -0.1403
+     ]
+    },
+    "type": {
+     "mean": -0.04571999999999998,
+     "per_seed": [
+      -0.0457
+     ]
+    },
+    "side": {
+     "mean": -0.02733000000000002,
+     "per_seed": [
+      -0.0273
+     ]
+    },
+    "price": {
+     "mean": -0.15631000000000017,
+     "per_seed": [
+      -0.1563
+     ]
+    },
+    "size": {
+     "mean": -0.06770999999999994,
+     "per_seed": [
+      -0.0677
+     ]
+    },
+    "ref": {
+     "mean": -0.17973000000000017,
+     "per_seed": [
+      -0.1797
+     ]
+    },
+    "misc": {
+     "mean": -0.00101,
+     "per_seed": [
+      -0.001
+     ]
+    }
+   }
+  },
+  "M v2 pcl: 4x against 1x": {
+   "seeds": [
+    0
+   ],
+   "runs": "1 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.6125900000000009,
+     "per_seed": [
+      -0.6126
+     ]
+    },
+    "time": {
+     "mean": -0.15364999999999895,
+     "per_seed": [
+      -0.1536
+     ]
+    },
+    "type": {
+     "mean": -0.051020000000000065,
+     "per_seed": [
+      -0.051
+     ]
+    },
+    "side": {
+     "mean": -0.030600000000000016,
+     "per_seed": [
+      -0.0306
+     ]
+    },
+    "price": {
+     "mean": -0.12227999999999994,
+     "per_seed": [
+      -0.1223
+     ]
+    },
+    "size": {
+     "mean": -0.06810000000000005,
+     "per_seed": [
+      -0.0681
+     ]
+    },
+    "ref": {
+     "mean": -0.1859099999999998,
+     "per_seed": [
+      -0.1859
+     ]
+    },
+    "misc": {
+     "mean": -0.00103,
+     "per_seed": [
+      -0.001
+     ]
+    }
+   }
+  },
+  "M v2 pcl + count positions: 4x against 1x": {
+   "seeds": [
+    0
+   ],
+   "runs": "1 seed-paired difference(s)",
+   "fields": {
+    "total": {
+     "mean": -0.566279999999999,
+     "per_seed": [
+      -0.5663
+     ]
+    },
+    "time": {
+     "mean": -0.1307299999999998,
+     "per_seed": [
+      -0.1307
+     ]
+    },
+    "type": {
+     "mean": -0.041910000000000114,
+     "per_seed": [
+      -0.0419
+     ]
+    },
+    "side": {
+     "mean": -0.02779999999999999,
+     "per_seed": [
+      -0.0278
+     ]
+    },
+    "price": {
+     "mean": -0.11335000000000006,
+     "per_seed": [
+      -0.1134
+     ]
+    },
+    "size": {
+     "mean": -0.058599999999999985,
+     "per_seed": [
+      -0.0586
+     ]
+    },
+    "ref": {
+     "mean": -0.19293999999999967,
+     "per_seed": [
+      -0.1929
+     ]
+    },
+    "misc": {
+     "mean": -0.0009499999999999999,
+     "per_seed": [
+      -0.0009
+     ]
+    }
+   }
+  }
+ },
+ "missing_runs": [],
+ "path_check_q_S_v2_1x_s0": {
+  "n": 4787911,
+  "total": 27.57527,
+  "time": 20.37603,
+  "type": 1.202,
+  "side": 0.34182,
+  "price": 1.62379,
+  "size": 1.37524,
+  "ref": 2.65273,
+  "misc": 0.00367,
+  "id": 0.0,
+  "raw": {
+   "time": 9.30512,
+   "type": 0.0,
+   "side": 0.0,
+   "price": 0.03987,
+   "size": 0.03235,
+   "ref": 0.05371,
+   "misc": 0.0,
+   "id": 0.0
+  },
+  "intc_whole_day": 25.7887,
+  "params": 2058870,
+  "steps": 1988,
+  "lr": 0.001,
+  "seed": 0,
+  "train_sec": 59.6,
+  "calls": 1,
+  "peak_vram_gb": 0.71,
+  "kept": "final weights",
+  "schema": "v2",
+  "variant": "pcl",
+  "pos": "index",
+  "last_check_val_minus_trainday_panel_spans": 0.337,
+  "source": "data/08_bucket/scores/score_q_S_v2_1x_s0_2019-12-30_every4_bf16.json"
+ }
+}

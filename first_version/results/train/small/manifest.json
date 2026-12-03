@@ -1,0 +1,239 @@
+{
+  "run": "small",
+  "config": {
+    "train_dates": [
+      "2019-07-30",
+      "2019-08-30",
+      "2019-10-30"
+    ],
+    "val_date": "2019-12-30",
+    "test_date": "2020-01-30",
+    "K": 15,
+    "ctx_msgs": 100,
+    "steps": 4000,
+    "ckpt_every": 800,
+    "lr": 0.0003,
+    "warmup": 500,
+    "batch": 32,
+    "seed": 20261030,
+    "run": "small",
+    "resume": false,
+    "probe_batch": false,
+    "no_prefix": false,
+    "layers": 2,
+    "d_model": 128,
+    "heads": 4,
+    "ffn": 512,
+    "build_only": false,
+    "rebuild": false
+  },
+  "git_sha": "b8bbcc296738df2e98ca6aceac8b0dde90f93796",
+  "git_dirty": true,
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "device": "cuda",
+  "vram_total_gib": 7.61627197265625,
+  "n_params_non_embedding": 396800,
+  "vocab": 69,
+  "dataset": {
+    "2019-07-30": {
+      "rows": 691654,
+      "kept": 661212,
+      "clipped_beyond_k": 24889,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 5552,
+      "no_pre_state": 1,
+      "replace_pairs": 28993,
+      "pre_states_rebuilt": 24150,
+      "tokenize_wall_s": 7.4
+    },
+    "2019-08-30": {
+      "rows": 860660,
+      "kept": 822778,
+      "clipped_beyond_k": 29893,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 7988,
+      "no_pre_state": 1,
+      "replace_pairs": 45858,
+      "pre_states_rebuilt": 38718,
+      "tokenize_wall_s": 9.4
+    },
+    "2019-10-30": {
+      "rows": 862534,
+      "kept": 754830,
+      "clipped_beyond_k": 98916,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 8787,
+      "no_pre_state": 1,
+      "replace_pairs": 47695,
+      "pre_states_rebuilt": 36756,
+      "tokenize_wall_s": 9.0
+    },
+    "2019-12-30": {
+      "rows": 662733,
+      "kept": 639446,
+      "clipped_beyond_k": 15765,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 7521,
+      "no_pre_state": 1,
+      "replace_pairs": 33616,
+      "pre_states_rebuilt": 28407,
+      "tokenize_wall_s": 7.0
+    },
+    "2020-01-30": {
+      "rows": 1517200,
+      "kept": 1438917,
+      "clipped_beyond_k": 66732,
+      "crossing_in_real_data": 0,
+      "empty_level_in_real_data": 11550,
+      "no_pre_state": 1,
+      "replace_pairs": 84297,
+      "pre_states_rebuilt": 67197,
+      "tokenize_wall_s": 16.2
+    }
+  },
+  "dataset_files": {
+    "tokens-2019-07-30.npy": "2c6a81a4f16a75cc2fd20dc38b66e96f5a648236204bbbef3a10a2d40a6b4ca9",
+    "prefix-2019-07-30.npy": "8151b6a344ecbd3ab5504b03e2717a5498dd9978666b2e8bc8fc4a3d97d6abc9",
+    "keep-2019-07-30.npy": "2705495a5ddb23eab103db318ce305b72ec9cb90670e2d3009e6a11d6ee6e576",
+    "tokens-2019-08-30.npy": "ad6397aab71b527771af022a43e4c01c386712e34fb05c8f98ddc73594838a2e",
+    "prefix-2019-08-30.npy": "c985663059459815e38feade00a522d365ed44dc38eb80a48d7ffb9b1dc15985",
+    "keep-2019-08-30.npy": "f221ed1cb5f22a395d9a5821c9da8ce586941143f57d0757305df94088cdad78",
+    "tokens-2019-10-30.npy": "29e71d40e0a5d04366e20ce25c90c127341a481f3f378d2c219bdb5d68fa029c",
+    "prefix-2019-10-30.npy": "1cdbda96666903545a1e53514fc95bdedb495de1e2fd82a3b9a187004709df1c",
+    "keep-2019-10-30.npy": "7b43d8ec668d56e7edbd7ace2c7908bf575ecd0a05769d528403f6faba2ed842",
+    "tokens-2019-12-30.npy": "4f1b8bc2f59635e439795b474e483bb6bd86766c5c790cd7d0b53b94682c716f",
+    "prefix-2019-12-30.npy": "11e7842bc32be42eb629b14e56c29f16d7121f2446409568fa0db52e11f41ac3",
+    "keep-2019-12-30.npy": "5289d92dd308f57ce01601b54afd91c23b7a739b3f8215f39bfa03f5b1f40a6b",
+    "tokens-2020-01-30.npy": "be7ba0af3979aa3899f323b653ad5a7c82ced342eaf639f5170487131d48c4cc",
+    "prefix-2020-01-30.npy": "2d68a58f28f2bb5630f65215a15c76104aed52efb89c16d97458ff214b5c868f",
+    "keep-2020-01-30.npy": "4b24cbaf15459e2879576d898527d5080dfc3ffc46b7d0ce014585fb64f790e3",
+    "bins.pkl": "337b910c5e33443adcc9f30d2011f4d49b8af218490bda0a887fd111854e0359"
+  },
+  "bin_edges": {
+    "size": [
+      13.6542315226956,
+      20.358132124461797,
+      30.35348733527426,
+      45.25632252408872,
+      67.47609280546065,
+      100.60523803867818,
+      150.0,
+      223.64640687346485,
+      333.45143538274255,
+      497.1681026009981,
+      741.265731725409,
+      1105.2094495921162,
+      1647.8408149591771,
+      2456.891182433747,
+      3663.165900202706
+    ],
+    "dt": [
+      0.5,
+      642.6913624146733,
+      1803.7213420193402,
+      5062.166492221977,
+      14207.033535615938,
+      39872.2172003317,
+      111901.87596058931,
+      314054.0136151481,
+      881396.514769065,
+      2473650.3358274023,
+      6942330.587207106,
+      19483737.56954233,
+      54681353.02838042,
+      153463900.7706879,
+      430698355.75451374
+    ]
+  },
+  "train_windows_available": 2238523,
+  "started_step": 0,
+  "checkpoints": {
+    "800": {
+      "path": "results/train/small/ckpt-800.pt",
+      "sha256": "c1647aff37ee0048de745079d1d1ce33b52c5215af810416527906832e919bc7",
+      "val_perplexity": {
+        "token_level": 3.6397361450812356,
+        "type": 2.1674655833055065,
+        "side": 1.8171272678999462,
+        "offset": 4.245725325028151,
+        "size": 3.727398945421231,
+        "dt": 10.24835757392279,
+        "per_message": 638.7773489946195,
+        "n_windows": 400
+      },
+      "loss": 1.2263941764831543
+    },
+    "1600": {
+      "path": "results/train/small/ckpt-1600.pt",
+      "sha256": "494a279f6f2483cdb75a50b0bbe8564483b2eb809ef9e06eb9b21646291a5841",
+      "val_perplexity": {
+        "token_level": 3.460365295241664,
+        "type": 2.104683192880637,
+        "side": 1.7672318110447554,
+        "offset": 4.028252527905249,
+        "size": 3.5342365326991967,
+        "dt": 9.369516546456547,
+        "per_message": 496.1462790978313,
+        "n_windows": 400
+      },
+      "loss": 1.2057985067367554
+    },
+    "2400": {
+      "path": "results/train/small/ckpt-2400.pt",
+      "sha256": "e6e8cda7279c818b5905b30b77769f96ff191d3f679e7935c535fe110b971507",
+      "val_perplexity": {
+        "token_level": 3.3330415113758,
+        "type": 2.063635737231083,
+        "side": 1.7586981797216659,
+        "offset": 3.847100700522799,
+        "size": 3.304050558380217,
+        "dt": 8.916594897314344,
+        "per_message": 411.3425282720331,
+        "n_windows": 400
+      },
+      "loss": 1.2141804695129395
+    },
+    "3200": {
+      "path": "results/train/small/ckpt-3200.pt",
+      "sha256": "2e348d3b1c29c7ed7fae35de413d793a9d15332577d373a279abde896b3af335",
+      "val_perplexity": {
+        "token_level": 3.2379193805537065,
+        "type": 2.0523051463415163,
+        "side": 1.7469783641197767,
+        "offset": 3.6940588233069773,
+        "size": 3.2321864828328204,
+        "dt": 8.313816947786414,
+        "per_message": 355.9017768850486,
+        "n_windows": 400
+      },
+      "loss": 1.174400806427002
+    },
+    "4000": {
+      "path": "results/train/small/ckpt-4000.pt",
+      "sha256": "4c457e5267c1f158576d75500cbb09bb8ad8af3a2cdd22df5f3ca8722a547181",
+      "val_perplexity": {
+        "token_level": 3.1620945139686922,
+        "type": 2.045223236829435,
+        "side": 1.7365386240918517,
+        "offset": 3.561542892186233,
+        "size": 3.1784782714516084,
+        "dt": 7.863061620962966,
+        "per_message": 316.13620352345964,
+        "n_windows": 400
+      },
+      "loss": 1.135976791381836
+    }
+  },
+  "started": "2026-11-24 12:42:53 EST",
+  "started_utc": "2026-11-24 17:42:53",
+  "steps_done": 4000,
+  "wall_s": 23.8,
+  "steps_per_s": 168.144,
+  "peak_vram_gib": 0.5054817199707031,
+  "ended": "2026-11-24 12:43:17 EST",
+  "files": {
+    "perplexity.json": "800d33167208a4858c3e7bc707dc716551e0a5cf34e2e3f4683c1a6224403eeb"
+  },
+  "manifest_amended": "2026-11-24: files (the sha256 of perplexity.json) added after the run; no file was regenerated"
+}

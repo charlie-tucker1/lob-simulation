@@ -1,0 +1,577 @@
+{
+ "made": "2026-12-01 20:43:20",
+ "script": "experiments/16_demo/make_demo.py",
+ "symbol": "INTC",
+ "date": "2019-12-30",
+ "how_to_read": "Both panels start from the real book at g0 and advance by ONE MESSAGE per frame on each side: equal message counts, not equal wall-clock time. A message is a stream message (a replace is one message; the scorecard's files count it as two rows, so its 400 rows are slightly fewer messages). Elapsed time runs from t0, the time of the last real message before the start, to the timestamp of the last message applied. Clock readouts are cut (not rounded) to the millisecond; elapsed seconds are rounded to 0.01 s.",
+ "colours": {
+  "bids": "#1F5FC4",
+  "asks": "#d9730d"
+ },
+ "label": "ctx2048_L_5d_2p_seed0",
+ "model": {
+  "parameters": 31195894,
+  "config": {
+   "n_ctx": 2048,
+   "d_model": 512,
+   "n_layer": 8,
+   "n_head": 8,
+   "schema": "v2",
+   "variant": "pcl",
+   "pos": "count",
+   "n_symbols": 0
+  },
+  "checkpoint_sha256": "5a8aef2dac5bf6af5ba01d7c5617f91e0b9dffee141a3ccaa89f67dca6bb4cad",
+  "checkpoint": "ctx2048_L_5d_2p.pt"
+ },
+ "sampler": {
+  "seed": 0,
+  "temperature": 1.0,
+  "time_tilt": 0.0,
+  "time_long_bias": 0.0,
+  "clock_governor": false,
+  "context_messages": 1024,
+  "when": "2026-12-02 00:30:25",
+  "script": "cloud_sample.py"
+ },
+ "rollouts": {
+  "from": "<bucket>/sim/out/ctx2048_L_5d_2p_seed0/INTC/rollouts.npz",
+  "sha256": "87e8b3c690cc735f08161d6cec5fdca04ee9b146347a54218593c66d575217b2",
+  "windows": 200,
+  "messages_per_rollout": 400
+ },
+ "window": {
+  "real_id": 71,
+  "g0": 277997,
+  "t0_ns": 39146199304111,
+  "start_clock": "10:52:26.199",
+  "split_replace": false,
+  "messages": 400,
+  "real_elapsed_s": 6.073862033,
+  "sim_elapsed_s": 3.414259101,
+  "sim_over_real": 0.5621232557555527,
+  "real_end_clock": "10:52:32.273",
+  "sim_end_clock": "10:52:29.613",
+  "share_of_the_200_windows_with_a_smaller_ratio": 0.5,
+  "share_of_the_200_windows_with_a_shorter_real_elapsed_time": 0.24,
+  "real_message_types": {
+   "add": 190,
+   "delete": 181,
+   "cancel": 4,
+   "execution": 6,
+   "replace": 19
+  },
+  "sim_message_types": {
+   "add": 182,
+   "delete": 171,
+   "execution": 21,
+   "replace": 26
+  },
+  "real_best_bid_range": [
+   "59.60",
+   "59.62"
+  ],
+  "sim_best_bid_range": [
+   "59.59",
+   "59.60"
+  ],
+  "real_mid_changes": 8,
+  "sim_mid_changes": 4
+ },
+ "ratio_over_the_200_windows": {
+  "windows": 200,
+  "what": "simulated elapsed / real elapsed over 400 messages, one value per window",
+  "percentiles": "numpy.percentile, linear interpolation",
+  "min": 0.00302196749908113,
+  "p05": 0.06169085072224938,
+  "q1": 0.2945631740615471,
+  "median": 0.5602618642757945,
+  "q3": 1.0308347693269715,
+  "p95": 2.356150525408827,
+  "max": 8.158301244256496,
+  "share_of_windows_below_1": 0.735,
+  "share_within_0.67_to_1.5": 0.295,
+  "real_elapsed_s": {
+   "q1": 6.2475577609999995,
+   "median": 9.343192141,
+   "q3": 15.9346140245
+  },
+  "sim_elapsed_s": {
+   "q1": 3.1965042095,
+   "median": 5.255621661499999,
+   "q3": 9.45893598825
+  }
+ },
+ "shown": {
+  "first_frame_text": "Start, 10:52:26.199: both panels show the same real order book",
+  "last_frame_text": "After 400 messages: real 6.07 s, simulated 3.41 s (0.56 of the real time)",
+  "last_frame_readouts": {
+   "real": {
+    "clock": "10:52:32.273",
+    "since_start": "6.07 s",
+    "messages": 400
+   },
+   "simulated": {
+    "clock": "10:52:29.613",
+    "since_start": "3.41 s",
+    "messages": 400
+   }
+  },
+  "panel_subtitles": [
+   "INTC, 30 December 2019",
+   "31M-parameter model"
+  ],
+  "price_rows": [
+   "59.56",
+   "59.57",
+   "59.58",
+   "59.59",
+   "59.60",
+   "59.61",
+   "59.62",
+   "59.63",
+   "59.64",
+   "59.65",
+   "59.66"
+  ],
+  "size_axis_ticks": [
+   0.0,
+   1000.0,
+   2000.0,
+   3000.0,
+   4000.0
+  ],
+  "time_axis_ticks_s": [
+   0.0,
+   2.0,
+   4.0,
+   6.0
+  ],
+  "time_axis_end_s": 6.347185824485,
+  "mid_axis_ticks": [
+   "59.60",
+   "59.61",
+   "59.62"
+  ]
+ },
+ "animation": {
+  "frames_per_second": 15,
+  "frames": 467,
+  "seconds": 31.13,
+  "start_hold_frames": 22,
+  "end_hold_frames": 45,
+  "messages_per_frame": 1,
+  "pixels": [
+   1600,
+   832
+  ],
+  "gif_loops": true
+ },
+ "files": {
+  "demo.gif": {
+   "bytes": 1903837,
+   "duration_s": 31.14,
+   "codec": "gif",
+   "pix_fmt": "bgra",
+   "width": 1600,
+   "height": 832,
+   "frames": 467,
+   "frame_rate": "15/1"
+  },
+  "demo.mp4": {
+   "bytes": 3058749,
+   "duration_s": 31.13,
+   "codec": "h264",
+   "pix_fmt": "yuv420p",
+   "width": 1600,
+   "height": 832,
+   "frames": 934,
+   "frame_rate": "30/1",
+   "encoder": "libopenh264",
+   "bit_rate_cap": "8000k",
+   "qmax": 14,
+   "note": "each drawn frame twice (30 frames per second); stops on the last frame"
+  },
+  "demo_first_frame.png": {
+   "bytes": 89288,
+   "width": 1600,
+   "height": 832
+  },
+  "demo_last_frame.png": {
+   "bytes": 97980,
+   "width": 1600,
+   "height": 832
+  }
+ },
+ "checks": {
+  "1_start_book": {
+   "sim_frame0_equals_real_book_at_g0": true,
+   "equals_last_context_row_of_the_lob_fidelity_segment_file": true,
+   "t0_equals_the_time_of_that_row": true,
+   "pass": true
+  },
+  "2_real_end_book": {
+   "real_frame400_equals_DayBook_at_g0_plus_400": true,
+   "segment_file_rows_compared": 400,
+   "segment_file_rows_differing": 0,
+   "real_messages_covered_by_those_rows": 381,
+   "pass": true
+  },
+  "3_sim_books_vs_convert": {
+   "convert_info": {
+    "windows": 1,
+    "messages_used": 374,
+    "rows": 400,
+    "replace_cut_at_end": 0
+   },
+   "file_rows_compared": 400,
+   "file_rows_differing": 0,
+   "messages_covered_by_the_file": 374,
+   "rollout_rows_in_all": 426,
+   "all_400_messages_against_rows_from_stream_differing": 0,
+   "spot": {
+    "first": {
+     "message": 1,
+     "row": 1,
+     "against": "convert.py file",
+     "equal": true
+    },
+    "middle": {
+     "message": 200,
+     "row": 214,
+     "against": "convert.py file",
+     "equal": true
+    },
+    "last": {
+     "message": 400,
+     "row": 426,
+     "against": "lobster.rows_from_stream (row beyond convert.py's cut at 400 rows)",
+     "equal": true
+    }
+   },
+   "pass": true
+  },
+  "4_no_crossed_book": {
+   "frames_per_panel": 401,
+   "crossed_or_locked_frames": {
+    "real": 0,
+    "real_one_sided": 0,
+    "sim": 0,
+    "sim_one_sided": 0
+   },
+   "clock_steps_backwards": 0,
+   "pass": true
+  },
+  "3b_drawn_frames_vs_reference": {
+   "what": "read back from the drawn bars and texts of every frame and compared with reference book rows and times: bid and ask shares at every price row, the two labelled touch sizes, clock, seconds since the start, message count. Reference: frame 0 the last context row of the first_version segment files; real side the segment files' 400 real rows; simulated side the files convert.py wrote for this rollout; beyond those files' 400 rows lobster.rows_from_stream",
+   "frames_compared_per_panel": 401,
+   "frames_differing": 0,
+   "real_frames_with_reference_from_files": 382,
+   "sim_frames_with_reference_from_convert_py_files": 375,
+   "pass": true
+  },
+  "5_layout": {
+   "frames_checked": 401,
+   "texts_per_frame": 75,
+   "frames_with_overlapping_or_clipped_text": 0,
+   "examples": [],
+   "pass": true,
+   "what": "the bounding boxes of all texts, in every frame: none overlap, none leave the picture; the first, a middle and the last frame were also looked at by eye, as drawn and as decoded from the gif and the mp4"
+  }
+ },
+ "selection": {
+  "rule": "Among the 200 INTC windows of 2019-12-30: ratio = simulated elapsed time / real elapsed time over the 400 messages after the start (each from t0 to the timestamp of the 400th message). Take the median of the 200 ratios; choose the window whose ratio is closest to it, skipping windows with split_replace true; ties go to the lowest real_id. With 200 windows the median lies midway between the 100th and 101st ratio, so those two are exactly tied and the lower real_id of the two is taken. Exact integer arithmetic. The rule was fixed beforehand; it was applied to the elapsed times alone, before the book or the price path of any window was looked at.",
+  "median_ratio": 0.5602618642757945,
+  "chosen_real_id": 71,
+  "chosen_rank_of_200_by_ratio": 101,
+  "windows": 200,
+  "skipped_split_replace": 11,
+  "tied_at_the_median": [
+   {
+    "real_id": 71,
+    "ratio": 0.5621232557555527,
+    "rank": 101
+   },
+   {
+    "real_id": 111,
+    "ratio": 0.5584004727960363,
+    "rank": 100
+   }
+  ],
+  "note": "Reading 'the median of 200' as the lower of the two middle windows instead would give the other tied window; the two ratios differ in the third decimal.",
+  "chosen_rank_of_200_by_real_elapsed_time": 49
+ },
+ "repaired": {
+  "label": "ctx2048_L_5d_2p_tiltfit_seed0",
+  "model": {
+   "parameters": 31195894,
+   "config": {
+    "n_ctx": 2048,
+    "d_model": 512,
+    "n_layer": 8,
+    "n_head": 8,
+    "schema": "v2",
+    "variant": "pcl",
+    "pos": "count",
+    "n_symbols": 0
+   },
+   "checkpoint_sha256": "5a8aef2dac5bf6af5ba01d7c5617f91e0b9dffee141a3ccaa89f67dca6bb4cad",
+   "checkpoint": "ctx2048_L_5d_2p.pt"
+  },
+  "sampler": {
+   "seed": 0,
+   "temperature": 1.0,
+   "time_tilt": 0.074,
+   "time_long_bias": 0.0,
+   "clock_governor": false,
+   "context_messages": 1024,
+   "when": "2026-12-02 00:41:09",
+   "script": "cloud_sample.py"
+  },
+  "rollouts": {
+   "from": "<bucket>/sim/out/ctx2048_L_5d_2p_tiltfit_seed0/INTC/rollouts.npz",
+   "sha256": "7ea89c0b2f54c0b7668fa1b3d17c8cb931cd2f2b8bd40127061f176156827b3b",
+   "windows": 200,
+   "messages_per_rollout": 400
+  },
+  "window": {
+   "real_id": 71,
+   "g0": 277997,
+   "t0_ns": 39146199304111,
+   "start_clock": "10:52:26.199",
+   "split_replace": false,
+   "messages": 400,
+   "real_elapsed_s": 6.073862033,
+   "sim_elapsed_s": 26.466812919,
+   "sim_over_real": 4.357493267908082,
+   "real_end_clock": "10:52:32.273",
+   "sim_end_clock": "10:52:52.666",
+   "share_of_the_200_windows_with_a_smaller_ratio": 0.815,
+   "share_of_the_200_windows_with_a_shorter_real_elapsed_time": 0.24,
+   "real_message_types": {
+    "add": 190,
+    "delete": 181,
+    "cancel": 4,
+    "execution": 6,
+    "replace": 19
+   },
+   "sim_message_types": {
+    "add": 191,
+    "delete": 165,
+    "execution": 16,
+    "replace": 28
+   },
+   "real_best_bid_range": [
+    "59.60",
+    "59.62"
+   ],
+   "sim_best_bid_range": [
+    "59.58",
+    "59.60"
+   ],
+   "real_mid_changes": 8,
+   "sim_mid_changes": 4
+  },
+  "ratio_over_the_200_windows": {
+   "windows": 200,
+   "what": "simulated elapsed / real elapsed over 400 messages, one value per window",
+   "percentiles": "numpy.percentile, linear interpolation",
+   "min": 0.008478863791649615,
+   "p05": 0.2978354136134672,
+   "q1": 0.9290529689504702,
+   "median": 1.7311424259176877,
+   "q3": 3.6205284800390656,
+   "p95": 7.662340447966931,
+   "max": 73.04251438630662,
+   "share_of_windows_below_1": 0.285,
+   "share_within_0.67_to_1.5": 0.295,
+   "real_elapsed_s": {
+    "q1": 6.2475577609999995,
+    "median": 9.343192141,
+    "q3": 15.9346140245
+   },
+   "sim_elapsed_s": {
+    "q1": 9.17575386725,
+    "median": 15.6188330165,
+    "q3": 32.41973931125
+   }
+  },
+  "shown": {
+   "first_frame_text": "Start, 10:52:26.199: both panels show the same real order book",
+   "last_frame_text": "After 400 messages: real 6.07 s, simulated 26.47 s (4.36 of the real time)",
+   "last_frame_readouts": {
+    "real": {
+     "clock": "10:52:32.273",
+     "since_start": "6.07 s",
+     "messages": 400
+    },
+    "simulated": {
+     "clock": "10:52:52.666",
+     "since_start": "26.47 s",
+     "messages": 400
+    }
+   },
+   "panel_subtitles": [
+    "INTC, 30 December 2019",
+    "31M-parameter model, clock repaired"
+   ],
+   "price_rows": [
+    "59.55",
+    "59.56",
+    "59.57",
+    "59.58",
+    "59.59",
+    "59.60",
+    "59.61",
+    "59.62",
+    "59.63",
+    "59.64",
+    "59.65",
+    "59.66"
+   ],
+   "size_axis_ticks": [
+    0.0,
+    2000.0,
+    4000.0,
+    6000.0
+   ],
+   "time_axis_ticks_s": [
+    0.0,
+    10.0,
+    20.0
+   ],
+   "time_axis_end_s": 27.657819500354996,
+   "mid_axis_ticks": [
+    "59.59",
+    "59.61"
+   ]
+  },
+  "animation": {
+   "frames_per_second": 15,
+   "frames": 467,
+   "seconds": 31.13,
+   "start_hold_frames": 22,
+   "end_hold_frames": 45,
+   "messages_per_frame": 1,
+   "pixels": [
+    1600,
+    832
+   ],
+   "gif_loops": true
+  },
+  "files": {
+   "demo_repaired.gif": {
+    "bytes": 2021605,
+    "duration_s": 31.14,
+    "codec": "gif",
+    "pix_fmt": "bgra",
+    "width": 1600,
+    "height": 832,
+    "frames": 467,
+    "frame_rate": "15/1"
+   },
+   "demo_repaired.mp4": {
+    "bytes": 3153748,
+    "duration_s": 31.13,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1600,
+    "height": 832,
+    "frames": 934,
+    "frame_rate": "30/1",
+    "encoder": "libopenh264",
+    "bit_rate_cap": "8000k",
+    "qmax": 14,
+    "note": "each drawn frame twice (30 frames per second); stops on the last frame"
+   },
+   "demo_repaired_first_frame.png": {
+    "bytes": 89025,
+    "width": 1600,
+    "height": 832
+   },
+   "demo_repaired_last_frame.png": {
+    "bytes": 97242,
+    "width": 1600,
+    "height": 832
+   }
+  },
+  "checks": {
+   "1_start_book": {
+    "sim_frame0_equals_real_book_at_g0": true,
+    "equals_last_context_row_of_the_lob_fidelity_segment_file": true,
+    "t0_equals_the_time_of_that_row": true,
+    "pass": true
+   },
+   "2_real_end_book": {
+    "real_frame400_equals_DayBook_at_g0_plus_400": true,
+    "segment_file_rows_compared": 400,
+    "segment_file_rows_differing": 0,
+    "real_messages_covered_by_those_rows": 381,
+    "pass": true
+   },
+   "3_sim_books_vs_convert": {
+    "convert_info": {
+     "windows": 1,
+     "messages_used": 373,
+     "rows": 400,
+     "replace_cut_at_end": 0
+    },
+    "file_rows_compared": 400,
+    "file_rows_differing": 0,
+    "messages_covered_by_the_file": 373,
+    "rollout_rows_in_all": 428,
+    "all_400_messages_against_rows_from_stream_differing": 0,
+    "spot": {
+     "first": {
+      "message": 1,
+      "row": 1,
+      "against": "convert.py file",
+      "equal": true
+     },
+     "middle": {
+      "message": 200,
+      "row": 203,
+      "against": "convert.py file",
+      "equal": true
+     },
+     "last": {
+      "message": 400,
+      "row": 428,
+      "against": "lobster.rows_from_stream (row beyond convert.py's cut at 400 rows)",
+      "equal": true
+     }
+    },
+    "pass": true
+   },
+   "4_no_crossed_book": {
+    "frames_per_panel": 401,
+    "crossed_or_locked_frames": {
+     "real": 0,
+     "real_one_sided": 0,
+     "sim": 0,
+     "sim_one_sided": 0
+    },
+    "clock_steps_backwards": 0,
+    "pass": true
+   },
+   "3b_drawn_frames_vs_reference": {
+    "what": "read back from the drawn bars and texts of every frame and compared with reference book rows and times: bid and ask shares at every price row, the two labelled touch sizes, clock, seconds since the start, message count. Reference: frame 0 the last context row of the first_version segment files; real side the segment files' 400 real rows; simulated side the files convert.py wrote for this rollout; beyond those files' 400 rows lobster.rows_from_stream",
+    "frames_compared_per_panel": 401,
+    "frames_differing": 0,
+    "real_frames_with_reference_from_files": 382,
+    "sim_frames_with_reference_from_convert_py_files": 374,
+    "pass": true
+   },
+   "5_layout": {
+    "frames_checked": 401,
+    "texts_per_frame": 71,
+    "frames_with_overlapping_or_clipped_text": 0,
+    "examples": [],
+    "pass": true,
+    "what": "the bounding boxes of all texts, in every frame: none overlap, none leave the picture; the first, a middle and the last frame were also looked at by eye, as drawn and as decoded from the gif and the mp4"
+   }
+  },
+  "note": "Same window as demo.gif (chosen by the rule on the as-trained label, not on this one). See window.share_of_the_200_windows_with_a_smaller_ratio for where this window sits in the repaired label's own distribution."
+ },
+ "seconds_to_make": 77.6
+}

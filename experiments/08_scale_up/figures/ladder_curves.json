@@ -1,0 +1,53 @@
+{
+ "drawn": {
+  "ladder_M_5d_2p": {
+   "points": 25,
+   "finished": true,
+   "last": [
+    3.245,
+    16.302
+   ]
+  },
+  "ladder_L_5d_2p": {
+   "points": 49,
+   "finished": true,
+   "last": [
+    3.245,
+    15.6882
+   ]
+  },
+  "ladder_XL_5d_2p": {
+   "points": 49,
+   "finished": true,
+   "last": [
+    3.245,
+    15.3785
+   ]
+  },
+  "ladder_XL_5d_2p_s1": {
+   "points": 49,
+   "finished": true,
+   "last": [
+    3.245,
+    15.3295
+   ]
+  },
+  "ladder_XXL_5d_2p": {
+   "points": 49,
+   "finished": true,
+   "last": [
+    3.245,
+    15.1986
+   ]
+  },
+  "ladder_H_5d_2p": {
+   "points": 49,
+   "finished": true,
+   "last": [
+    3.245,
+    15.1153
+   ]
+  }
+ },
+ "y": "val_bpm of each check: validation day, panel spans, the model's part of the bits (the bits sent raw are not in it)"
+}

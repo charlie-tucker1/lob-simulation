@@ -1,0 +1,15 @@
+{
+  "files": {
+    "between-day.json": "6cb0918e8eb08b3b757b107240567a32acff3eaef3d223255cde9ee8f69c8923",
+    "own-bound.json": "c6fb57d52ea0f7cdeef37c5fc68e339926318032d6f3db236dec61ec6ec10709",
+    "between-day.before-returns-fix.json": "c3653fe165d4f8a2b0fa2abac70407f04bfe3376fd37b3b79abd9c2d26828964"
+  },
+  "n_pairs": 10,
+  "days": [
+    "2019-07-30",
+    "2019-08-30",
+    "2019-10-30",
+    "2019-12-30",
+    "2020-01-30"
+  ]
+}

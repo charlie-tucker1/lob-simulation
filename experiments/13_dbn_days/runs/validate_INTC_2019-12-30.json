@@ -1,0 +1,549 @@
+{
+ "symbol": "INTC",
+ "date": "2019-12-30",
+ "dbn": "data/dbn/xnas-itch-2019-12-30-INTC.mbo.dbn.zst",
+ "reference": "data/streams/2019-12-30/INTC.npz",
+ "seq_offset_assumed": 0,
+ "file_counts": {
+  "instrument_id": 8565,
+  "records_read": 831813,
+  "snapshot_records": 180,
+  "outside_the_day": 0,
+  "records_of_the_symbol": 831633
+ },
+ "census": {
+  "records": 831633,
+  "sequence_groups": 752835,
+  "distinct_sequences": 752835,
+  "sequence_backsteps": 0,
+  "first_record": "03:09:14.434309203",
+  "last_record": "20:00:00.091220639",
+  "by_action_and_side": {
+   "AA": 203686,
+   "AB": 188128,
+   "CA": 206701,
+   "CB": 191125,
+   "FA": 9296,
+   "FB": 10109,
+   "RN": 1,
+   "TA": 9957,
+   "TB": 9285,
+   "TN": 3345
+  },
+  "by_flags": {
+   "0": 11,
+   "4": 187320,
+   "8": 1,
+   "128": 172,
+   "132": 644129
+  },
+  "groups": {
+   "A": {
+    "count": 351663,
+    "first": [
+     {
+      "time": "04:05:42.473605633",
+      "sequence": 345830,
+      "action": "A",
+      "side": "B",
+      "price": 60250000000,
+      "size": 200,
+      "order_id": 118530,
+      "flags": 132
+     }
+    ]
+   },
+   "C": {
+    "count": 338270,
+    "first": [
+     {
+      "time": "04:05:42.499707646",
+      "sequence": 345838,
+      "action": "C",
+      "side": "B",
+      "price": 60250000000,
+      "size": 200,
+      "order_id": 118530,
+      "flags": 132
+     }
+    ]
+   },
+   "C,A": {
+    "count": 40151,
+    "first": [
+     {
+      "time": "09:29:59.998809833",
+      "sequence": 6695965,
+      "action": "C",
+      "side": "B",
+      "price": 55460000000,
+      "size": 100,
+      "order_id": 5392606,
+      "flags": 4
+     },
+     {
+      "time": "09:29:59.998809833",
+      "sequence": 6695965,
+      "action": "A",
+      "side": "B",
+      "price": 55470000000,
+      "size": 100,
+      "order_id": 5675286,
+      "flags": 132
+     }
+    ]
+   },
+   "T,F,C": {
+    "count": 19242,
+    "first": [
+     {
+      "time": "07:53:38.200721820",
+      "sequence": 3098997,
+      "action": "T",
+      "side": "A",
+      "price": 60100000000,
+      "size": 26,
+      "order_id": 0,
+      "flags": 4
+     },
+     {
+      "time": "07:53:38.200721820",
+      "sequence": 3098997,
+      "action": "F",
+      "side": "B",
+      "price": 60100000000,
+      "size": 26,
+      "order_id": 1808018,
+      "flags": 4
+     },
+     {
+      "time": "07:53:38.200721820",
+      "sequence": 3098997,
+      "action": "C",
+      "side": "B",
+      "price": 60100000000,
+      "size": 26,
+      "order_id": 1808018,
+      "flags": 132
+     }
+    ]
+   },
+   "T": {
+    "count": 3345,
+    "first": [
+     {
+      "time": "09:27:28.072158424",
+      "sequence": 5162797,
+      "action": "T",
+      "side": "N",
+      "price": 60020000000,
+      "size": 100,
+      "order_id": 0,
+      "flags": 132
+     }
+    ]
+   },
+   "F,C": {
+    "count": 163,
+    "first": [
+     {
+      "time": "09:30:16.906953832",
+      "sequence": 8053637,
+      "action": "F",
+      "side": "B",
+      "price": 60000000000,
+      "size": 100,
+      "order_id": 6809234,
+      "flags": 4
+     },
+     {
+      "time": "09:30:16.906953832",
+      "sequence": 8053637,
+      "action": "C",
+      "side": "B",
+      "price": 59990000000,
+      "size": 100,
+      "order_id": 6809234,
+      "flags": 4
+     }
+    ]
+   },
+   "R": {
+    "count": 1,
+    "first": [
+     {
+      "time": "03:09:14.434309203",
+      "sequence": 0,
+      "action": "R",
+      "side": "N",
+      "price": 9223372036854775807,
+      "size": 0,
+      "order_id": 0,
+      "flags": 8
+     }
+    ]
+   }
+  },
+  "actions_seen": [
+   "A",
+   "C",
+   "F",
+   "R",
+   "T"
+  ]
+ },
+ "records": {
+  "expected_records": 831632,
+  "actual_records": 831633,
+  "by_action_and_side": {
+   "AA": {
+    "expected": 203686,
+    "actual": 203686
+   },
+   "AB": {
+    "expected": 188128,
+    "actual": 188128
+   },
+   "CA": {
+    "expected": 206701,
+    "actual": 206701
+   },
+   "CB": {
+    "expected": 191125,
+    "actual": 191125
+   },
+   "FA": {
+    "expected": 9296,
+    "actual": 9296
+   },
+   "FB": {
+    "expected": 10109,
+    "actual": 10109
+   },
+   "RN": {
+    "expected": 0,
+    "actual": 1
+   },
+   "TA": {
+    "expected": 9957,
+    "actual": 9957
+   },
+   "TB": {
+    "expected": 9285,
+    "actual": 9285
+   },
+   "TN": {
+    "expected": 3345,
+    "actual": 3345
+   }
+  },
+  "fields": {},
+  "first_difference": {
+   "record": 0,
+   "expected": [
+    {
+     "time": "04:05:42.473605633",
+     "sequence": 345830,
+     "action": "A",
+     "side": "B",
+     "price": 60250000000,
+     "size": 200,
+     "order_id": 118530,
+     "last_flag": true
+    },
+    {
+     "time": "04:05:42.499707646",
+     "sequence": 345838,
+     "action": "C",
+     "side": "B",
+     "price": 60250000000,
+     "size": 200,
+     "order_id": 118530,
+     "last_flag": true
+    },
+    {
+     "time": "04:35:03.897501343",
+     "sequence": 764235,
+     "action": "A",
+     "side": "B",
+     "price": 60080000000,
+     "size": 3,
+     "order_id": 324054,
+     "last_flag": true
+    },
+    {
+     "time": "06:20:21.696579852",
+     "sequence": 2099364,
+     "action": "C",
+     "side": "B",
+     "price": 60080000000,
+     "size": 3,
+     "order_id": 324054,
+     "last_flag": true
+    }
+   ],
+   "actual": [
+    {
+     "time": "03:09:14.434309203",
+     "sequence": 0,
+     "action": "R",
+     "side": "N",
+     "price": 9223372036854775807,
+     "size": 0,
+     "order_id": 0,
+     "last_flag": false
+    },
+    {
+     "time": "04:05:42.473605633",
+     "sequence": 345830,
+     "action": "A",
+     "side": "B",
+     "price": 60250000000,
+     "size": 200,
+     "order_id": 118530,
+     "last_flag": true
+    },
+    {
+     "time": "04:05:42.499707646",
+     "sequence": 345838,
+     "action": "C",
+     "side": "B",
+     "price": 60250000000,
+     "size": 200,
+     "order_id": 118530,
+     "last_flag": true
+    },
+    {
+     "time": "04:35:03.897501343",
+     "sequence": 764235,
+     "action": "A",
+     "side": "B",
+     "price": 60080000000,
+     "size": 3,
+     "order_id": 324054,
+     "last_flag": true
+    }
+   ]
+  },
+  "identical": false,
+  "hidden_trades_expected": true
+ },
+ "converter_counters": {
+  "records": 831633,
+  "messages": 749489,
+  "add": 351663,
+  "delete": 336548,
+  "partial_cancel": 1722,
+  "execution": 18892,
+  "execution_price_printable": 350,
+  "execution_price_nonprintable": 163,
+  "replace": 40151,
+  "trade_alone": 3345,
+  "trade_alone_with_side": 0,
+  "trade_alone_with_order_id": 0,
+  "clear_on_empty_book": 1,
+  "cancel_side_differs": 0,
+  "cancel_price_differs": 0,
+  "cancel_price_undefined": 0,
+  "fill_side_differs": 0,
+  "trade_side_not_aggressor": 0,
+  "trade_side_none": 0,
+  "trade_price_differs_from_fill": 0,
+  "trade_size_differs_from_fill": 0,
+  "trade_order_id_nonzero": 0,
+  "replace_cancel_size_not_remaining": 0,
+  "group_ts_differs": 0,
+  "group_without_last_flag": 108533,
+  "last_flag_inside_group": 0,
+  "maybe_bad_book_records": 831449,
+  "live_at_end": 0,
+  "none_records": 0,
+  "records_out_of_sequence": 0,
+  "clear_after_first_record": 0
+ },
+ "documented_differences": {
+  "attribution": 1401,
+  "mpid_nonzero": 1401,
+  "cancel_to_zero": 0,
+  "c_at_resting_price": 0
+ },
+ "streams": {
+  "aligned": "row by row",
+  "reference_rows": 749489,
+  "converted_rows": 749489,
+  "rows_compared": 749489,
+  "rows_only_in_reference": 0,
+  "rows_only_in_converted": 0,
+  "only_in_reference_by_type": {},
+  "only_in_converted_by_type": {},
+  "first_only_in_reference": [],
+  "first_only_in_converted": [],
+  "seq_minus_reference_seq": {
+   "0": 749489
+  },
+  "kinds": {},
+  "identical": true
+ },
+ "assumptions": [
+  [
+   "S1",
+   "two ITCH messages never share a sequence number (so Cancel+Add = one replace, etc.)",
+   "CONFIRMED",
+   "rows without a partner: 0; type differences: none"
+  ],
+  [
+   "S2",
+   "sequence + 0 is the position in Nasdaq's file (seq)",
+   "CONFIRMED",
+   "seq minus reference seq: {'0': 749489}"
+  ],
+  [
+   "S3",
+   "ts_event is the ITCH timestamp",
+   "CONFIRMED",
+   "no ts difference"
+  ],
+  [
+   "S4",
+   "price / 100,000 is the ITCH price",
+   "CONFIRMED",
+   "no price difference outside C rows"
+  ],
+  [
+   "S5",
+   "the Cancel of a delete has size = shares left (how D and X are told apart)",
+   "CONFIRMED",
+   "reference has 336,548 D and 1,722 X; all told apart correctly"
+  ],
+  [
+   "S6",
+   "the execution price of a non-printable C is on its Fill record",
+   "CONFIRMED",
+   "reference has 163 non-printable C; all equal"
+  ],
+  [
+   "S7",
+   "the instrument id does not change inside the Eastern day (records after 00:00 UTC are found)",
+   "CONFIRMED",
+   "rows after 00:00 UTC: reference 183, converted 183; live at end 0"
+  ],
+  [
+   "S8",
+   "records with the snapshot flag are repeats and are dropped",
+   "CONFIRMED",
+   "snapshot records in the file: 180"
+  ]
+ ],
+ "open_points": {
+  "Trade record of an execution, side": {
+   "aggressor (as documented)": 19242,
+   "N": 0,
+   "other": 0
+  },
+  "Trade record of an execution, order_id not 0": 0,
+  "Trade price differs from the Fill price": 0,
+  "Trade size differs from the Fill size": 0,
+  "Cancel records, price": {
+   "the order's limit price": 397826,
+   "undefined": 0,
+   "another price": 0
+  },
+  "Cancel records with a side that is not the order's": 0,
+  "Fill records with a side that is not the order's": 0,
+  "Cancel of a replace with size not the shares left": 0,
+  "groups whose last record lacks the F_LAST flag": 108533,
+  "F_LAST on a record that is not the last of its group": 0,
+  "groups whose records differ in ts_event": 0,
+  "records flagged F_MAYBE_BAD_BOOK": 831449,
+  "action N records": 0,
+  "records out of sequence order in the file": 0,
+  "Trade records alone (hidden-order trades and crosses; dropped)": 3345,
+  "... of those with a side": 0,
+  "... of those with an order id": 0,
+  "printable C in the reference (told from E only by a price off the order's limit)": 350
+ },
+ "tokens": {
+  "v1": {
+   "identical": true,
+   "messages": 749489,
+   "arrays_that_differ": {},
+   "against_the_unreduced_reference": {
+    "tok": {
+     "rows": 1401,
+     "columns": [
+      0,
+      17
+     ]
+    }
+   },
+   "slot_names": [
+    "type",
+    "dt_oct",
+    "dt_m1",
+    "dt_m2",
+    "side",
+    "ptr",
+    "rside",
+    "level",
+    "lesc",
+    "rank",
+    "resc",
+    "szeq",
+    "size",
+    "size_m",
+    "poff",
+    "pesc",
+    "sub",
+    "mpid",
+    "print"
+   ]
+  },
+  "v2 pcl": {
+   "identical": true,
+   "messages": 749489,
+   "arrays_that_differ": {},
+   "against_the_unreduced_reference": {
+    "tok": {
+     "rows": 1401,
+     "columns": [
+      0,
+      21
+     ]
+    }
+   },
+   "slot_names": [
+    "type",
+    "dt_oct",
+    "dt_m1",
+    "dt_m2",
+    "side",
+    "ptr",
+    "rside",
+    "level",
+    "lcache",
+    "lesc",
+    "rank",
+    "resc",
+    "szeq",
+    "size",
+    "size_m",
+    "pmove",
+    "poff",
+    "pcache",
+    "pesc",
+    "pcents",
+    "sub",
+    "mpid",
+    "print"
+   ]
+  }
+ },
+ "contract": {
+  "derivable": "ok",
+  "live_at_end": 0,
+  "c_at_resting_price": 4,
+  "tokens_decode_to_the_stream": true,
+  "ok": true
+ },
+ "verdict": "identical apart from the documented differences"
+}

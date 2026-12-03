@@ -1,0 +1,115 @@
+{
+  "variant": "tf-s1600-T0.8-C100",
+  "run": "run1",
+  "step": 1600,
+  "temperature": 0.8,
+  "context_messages": 100,
+  "no_prefix": false,
+  "checkpoint": "results/train/run1/ckpt-1600.pt",
+  "days": {
+    "2019-12-30": {
+      "role": "val",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 7.918467659037227,
+        "se_bits_per_message": 0.03157737003698771,
+        "per_field_bits": {
+          "type": 1.0139179869431427,
+          "side": 0.7562409905880315,
+          "offset": 1.686454000409188,
+          "size": 1.5610252586519608,
+          "dt": 2.9008294224449034
+        },
+        "per_message_perplexity": 241.9336541627678
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 7.913542850661732,
+          "se_bits_per_message": 0.022281789631415503,
+          "per_field_bits": {
+            "type": 1.019542341214622,
+            "side": 0.7517144164457441,
+            "offset": 1.6891093452108268,
+            "size": 1.5711171574945466,
+            "dt": 2.8820595902959933
+          },
+          "per_message_perplexity": 241.10919331570562
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 7.733691921599744,
+          "se_bits_per_message": 0.018942830664866475,
+          "per_field_bits": {
+            "type": 1.0083128933783283,
+            "side": 0.743531673668815,
+            "offset": 1.6518289644793676,
+            "size": 1.4963991743838039,
+            "dt": 2.833619215689431
+          },
+          "per_message_perplexity": 212.84979960222952
+        }
+      }
+    },
+    "2020-01-30": {
+      "role": "test",
+      "last_message": {
+        "n_windows": 20000,
+        "n_messages": 20000,
+        "bits_per_message": 7.273700922890152,
+        "se_bits_per_message": 0.030110611590093254,
+        "per_field_bits": {
+          "type": 0.9934368850789942,
+          "side": 0.7417907904792217,
+          "offset": 1.5055019940084422,
+          "size": 1.1502329127036182,
+          "dt": 2.8827383406198748
+        },
+        "per_message_perplexity": 154.7398449221677
+      },
+      "all_positions": {
+        "n_windows": 400,
+        "as_sampled": {
+          "n_messages": 40000,
+          "bits_per_message": 7.278851716002947,
+          "se_bits_per_message": 0.021413138394827523,
+          "per_field_bits": {
+            "type": 0.9991301325364685,
+            "side": 0.7404753936754714,
+            "offset": 1.4742928273496991,
+            "size": 1.1706010815464494,
+            "dt": 2.894352280894859
+          },
+          "per_message_perplexity": 155.29329343770794
+        },
+        "unrestricted_T1": {
+          "n_messages": 40000,
+          "bits_per_message": 7.1788426329116595,
+          "se_bits_per_message": 0.018309530824433748,
+          "per_field_bits": {
+            "type": 0.991775812764914,
+            "side": 0.7323962068557552,
+            "offset": 1.4646068149560567,
+            "size": 1.137409384712198,
+            "dt": 2.8526544136227354
+          },
+          "per_message_perplexity": 144.89285390522744
+        }
+      }
+    }
+  },
+  "check_against_training": {
+    "perplexity_json_per_message": 212.8498031785397,
+    "recomputed_per_message": 212.84979960222952,
+    "relative_difference": 1.680203657401391e-08
+  },
+  "device": "cuda",
+  "torch": "2.14.1+cu130",
+  "wall_s": 14.89,
+  "definition": "last_message: bits of the last message of each window of `context` messages under softmax(logits / temperature) restricted to each position's field, the distribution lobfid.sample.ModelBatchSampler draws from; all_positions: every message of the 400 windows of lobfid.train.evaluate",
+  "written": "Tue Nov 24 15:29:35 EST 2026",
+  "written_utc": "Tue Nov 24 20:29:35 UTC 2026",
+  "checkpoint_sha": "ba4ad2da2404dcf3c885fb15a8044fc60832115ac5a8db628ecafde8f0a81b8f"
+}

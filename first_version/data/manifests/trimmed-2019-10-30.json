@@ -1,0 +1,27 @@
+{
+  "T_seconds": 21600.0,
+  "date": "2019-10-30",
+  "filter": {
+    "dropped_by_type": {
+      "5": 2568
+    },
+    "keep": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "kept": 862534
+  },
+  "rows_final": 862534,
+  "trim": {
+    "dropped_at_or_after_t_hi": 48036,
+    "dropped_before_t_lo": 61751,
+    "rows_after": 865102,
+    "rows_before": 974889,
+    "t_hi": 56700.0,
+    "t_lo": 35100.0
+  },
+  "written": "Wed Oct 28 07:37:04 EDT 2026",
+  "written_utc": "Wed Oct 28 11:37:04 UTC 2026"
+}
