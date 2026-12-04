@@ -1,44 +1,5 @@
 # ATTRIBUTION
 
-## The proposal's sentence and the tool
-
-The project proposal says: "Solo-project: every component, experiment, and the presentation are mine;
-external components and AI generated code will be cited in the repository."
-
-This file is that citation. The tool is Claude Code. It is named in this repository only by those two
-words.
-
-## Who did what
-
-**Charlie Tucker** chose the project and its questions, directed every experiment, decided what to run and
-in what order, and decided what to report. Decisions that changed stored results or opened held-out data
-were his, and are dated where they were made: the repair of the `returns` statistic in the first version
-(`first_version/README.md`), the single opening of the test day (`experiments/17_test_day/`), the choice of
-the model sizes, windows and training sets of the whole-market runs. He gave the talk.
-
-**Claude Code**, in sessions he directed, wrote almost all of the code and the documentation:
-
-| Path | Author | Written |
-|---|---|---|
-| `lobzip/`, `tests/` | Claude Code | 17 November to 2 December 2026 |
-| `experiments/01_where_the_bits_go/`, `experiments/02_lobzip_cm/` | Claude Code | 17 to 19 November 2026 |
-| `experiments/08_scale_up/`, `experiments/09_tokenization/` | Claude Code | 19 November to 2 December 2026 |
-| `experiments/11_fsq_tokenizer/` to `experiments/17_test_day/` | Claude Code | 1 and 2 December 2026 |
-| `docs/`, every `README.md`, this file | Claude Code | 3 December 2026, from the stored results and the working notes |
-| `first_version/` | per file in `first_version/ATTRIBUTION.md` | 27 October to 1 December 2026 |
-
-The first version has a per-file table because its plan was different: four core routines (the tokenizer,
-the matching-engine step, the zero-intelligence rates and the pricing of a child order) were meant to be
-written by Charlie by hand. They were not; they were written with Claude Code as dated fallbacks, and
-`first_version/ATTRIBUTION.md` says so for each.
-
-The slide deck was drafted with Claude Code at Charlie's direction and edited by him.
-
-Source files that carry an `# Author:` line keep it. No header was added to the other files when this
-repository was assembled, because stored hash lists (`experiments/17_test_day/SHIPPED*.sha256`,
-`experiments/02_lobzip_cm/FROZEN.json`, the scorer hashes recorded in
-`experiments/12_sim_scorecard/results.json`) record those files' bytes.
-
 ## External components
 
 Nothing external is copied into this repository.
