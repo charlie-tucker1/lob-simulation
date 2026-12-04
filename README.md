@@ -419,12 +419,6 @@ the storage location replaced by a placeholder that the reader sets.
   differ today. The pre-registration itself is unchanged and its hash still verifies
   (`experiments/17_test_day/README.md`).
 
-## Who wrote what
-
-Charlie Tucker chose the questions, directed the experiments, decided what to run and what to report, and
-gave the talk. Almost all of the code and the documentation in this repository, this file included, was
-written with Claude Code in sessions he directed. `ATTRIBUTION.md` has the detail and the external
-components.
 
 ## References
 
