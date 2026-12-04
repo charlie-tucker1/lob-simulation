@@ -184,7 +184,6 @@ folder's 200 validation-day windows through this folder's LOB-Bench wrapper.
 | `reports/` | validation of each day, the engine replay of each day, and two reports on how the tokenizer and engine tests were hardened |
 | `docs/SPEC.md` | every default and convention; code comments cite it as S-1, S-2 and as "directive §n" |
 | `env/` | requirements and lock files of the two environments |
-| `ATTRIBUTION.md` | who wrote each file, and the inherited components |
 | `reproduce.sh` | checks the LOB-Bench commit and the hashes; with `--day` it fetches and parses one day |
 
 ## Run
@@ -224,7 +223,7 @@ The flow-matching commands are at the end of `results/fm-README.md`.
 
 - One stock and one test day. Rollouts of 400 messages. Sizes and time gaps are one of 16 bins each. A simulator is
   started from a 10-level book, so depth beyond the tenth level is unknown to it.
-- Almost all of the code was written with Claude Code in sessions Charlie directed (`ATTRIBUTION.md`).
+- Most of the code was written in Claude Code sessions.
 - In the stored JSON files the absolute paths of the working machine were replaced by paths relative to this folder,
   and the sha256 values that manifests and `rulers/runs/returns_exact.json` record for those files were computed
   again. No number was changed.
